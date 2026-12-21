@@ -15,10 +15,19 @@ Android phone first. Other platforms later.
 ## Source text
 Existing Bible translations may be used as source material. Ask the owner before relying on any
 translation that isn't public domain, so they can confirm permission.
-<!-- Open: who writes Bible V2, does the text exist yet, how is it structured? -->
+
+Bible V2 is being written now by the owner together with Claude, starting from that source text.
+Claude is encouraged to propose edits to verses and chapters.
+
+Structure follows the Bible: books > chapters > verses.
+Text changes ship in a new app version (no over-the-air content updates yet).
 
 ## First release must have
-<!-- Short list. Everything else goes under "Later". -->
+- Read Bible V2: pick a book and chapter, read its verses
+- Bookmarks
+- Highlights
+- Dark mode
+- Works fully offline
 
 ## Later
 <!-- Ideas we are deliberately not building yet. -->
