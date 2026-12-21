@@ -5,3 +5,4 @@ and a line in the table below.
 
 | Script | What it does |
 |---|---|
+| `export_md.py <dir>` | Writes every book in `content/books/` as readable Markdown into `<dir>` |
