@@ -11,7 +11,8 @@ Tech stack not chosen yet: see `docs/architecture.md`. Fill in **Commands** once
 ## Repo map
 - `docs/` – product brief, architecture, decision records. Start at `docs/README.md`.
 - `.claude/agents/` – subagents, each pinned to a model tier.
-- `.claude/skills/` – repeatable procedures (interviewing the owner, recording decisions).
+- `.claude/skills/` – repeatable procedures (interviewing the owner, recording decisions, editing scripture).
+- `content/` – the Bible V2 text and its charter. Start at `content/README.md`.
 - `.claude/rules/` – (add when code exists) one rule file per topic, scoped with `paths:` frontmatter so it loads only for matching files.
 - `scripts/` – dev helper scripts. Each script starts with a one-line comment saying what it does.
 
