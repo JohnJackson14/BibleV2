@@ -1,6 +1,7 @@
 # BibleV2
 
-A Bible app. Scope, users and platforms are still being decided: see `docs/product-brief.md`.
+A free Android app for reading **Bible V2**: a new, original book that succeeds the Bible. It is *not* the Bible
+or a translation of it; never describe it that way. Details: `docs/product-brief.md`.
 Tech stack not chosen yet: see `docs/architecture.md`. Fill in **Commands** once it is.
 
 ## Commands
