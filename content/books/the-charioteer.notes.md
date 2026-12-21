@@ -1,4 +1,4 @@
-# The Book of the Charioteer: notes (pass 1 Sonnet draft, pass 2 Opus revision)
+# The Book of the Charioteer: notes (passes 1 Sonnet, 2 Opus, 3 Fable)
 
 Base: Besant (`gita-besant`), 698 source verses in 18 chapters (boundaries rebuilt from content; the file
 has no markers and omits 13.1). Not a translation: every verse is rewritten in the charter voice. The
@@ -6,7 +6,7 @@ sleepless narrator returns from the Unnamed Thing book ("a different Tuesday"). 
 Arjuna "the archer", Sanjaya "the one who told it to a king who could not see".
 
 ## Shape
-- 15 chapters, 104 V2 verses (paragraph-sized, merged). Order kept.
+- 15 chapters, 105 V2 verses (paragraph-sized, merged). Order kept.
 - Source -> V2: ch.1 -> 1; 2.1-10 -> 2; 2.11-30 -> 3; 2.39-72 + 3.4-9 -> 4, 5; 3.10-43 -> 6; 4 -> 7;
   5-6 -> 8; 7-9 -> 9; 10 -> 10; 11 -> 11; 12-13 -> 12; 14, 15 -> 13; 16, 17 (faith, food, speech) -> 14; 18 -> 15.
 
@@ -34,12 +34,12 @@ Arjuna "the archer", Sanjaya "the one who told it to a king who could not see".
   and Matthew 7:12 (ch.8, on 6.32), Quran 2:115 (ch.9) and 14:24 good tree (ch.13), messenger when it gets dark (ch.7).
 
 ## Pass 2 (Opus)
-- Restored lost teaching: 6.5-6 "lift yourself by yourself, own friend and enemy" and 6.29-32 (ch.8 v7-8);
-  8.5-7 "what you hold in mind at the end" as habit, not deathbed trick (ch.9 v6).
-- Split long verses: ch.6 v8 (now v8-9), ch.13 v6 (now v6-7). Ch.14 faith/food rebuilt as two verses (v5-6).
-- Ch.11 v4 editorial rewritten as story. Ch.14 v1 and v7 less harsh on the source and on the faithless.
-- De-duplicated: two "whole book" claims (ch.7, 15), "three days" x3, "eleven times" (pilot joke), two phone
-  jokes, "not a coincidence" x2, a repeated season in ch.10. Ch.9 no longer says "I will not quote" then quotes.
-- Open for Fable: rhythm of ch.13 v3 (still list-heavy) and ch.12 v5 (portrait + field + virtue list in one);
-  check ch.1 eighteens aside reads aloud; "he" for the sage throughout (Unnamed Thing uses "she"): owner question.
-- Token cost: not measured.
+- Restored 6.5-6, 6.29-32 (ch.8 v7-8), 8.5-7 as habit (ch.9 v6). Split ch.6 v8, ch.13 v6; rebuilt ch.14 v5-6.
+- Ch.11 v4 rewritten as story; ch.14 v1, v7 less harsh; repeated jokes and claims de-duplicated.
+
+## Pass 3 (Fable)
+- Open items: ch.13 v3 recast in short sentences; ch.12 v5 split in two (ch.12 now 7 verses); ch.1 v6 rebuilt.
+- Hard limits: ch.13 v4/v6 "no return" is now a waking, not a death; ch.15 v6 "abandon all supports" glossed
+  (keep your friends, your doctor); ch.14 v4, ch.6 v9 reworded. Violence and caste rechecked: clean.
+- Strengthened ch.10, 14, 15 v2 (lists trimmed, weak jokes replaced); small fixes in ch.3, 5, 6, 7, 11.
+- Kept the Hillel echo (ch.8 v8). Owner question: sage is "he" here, "she" in Unnamed Thing. Token cost: not measured.

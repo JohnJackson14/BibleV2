@@ -4,7 +4,7 @@ Base: Legge (`analects-legge`); other Analects translations not consulted. Not a
 every verse is rewritten in the charter voice. The title names the Master's "one thread" (source: "I seek a unity all-pervading").
 
 ## Shape
-- 24 chapters, 170 verses, every chapter titled. Source has 493 sayings; about 225 (46%) are used, the rest cut.
+- 24 chapters, 169 verses, every chapter titled. Source has 493 sayings; about 225 (46%) are used, the rest cut.
 - Source order is NOT kept: the source's 20 books are loose, so chapters are regrouped by theme (learning, speech,
   judging people, the self, reciprocity, goodness, money, the mean, government, names, Hui, Yu, Heaven, rites,
   family, numbered lists, the disciples, hermits). Ch. 1 and 24 frame the thread.
@@ -23,23 +23,23 @@ every verse is rewritten in the charter voice. The title names the Master's "one
 - Callbacks: the thread (ch. 1, 24); the cornered cup (ch. 9, 12); fast hands (ch. 3, 24); five fingers (ch. 21,
   pointing at the Unnamed Thing's ch. 12); "the book of waking up" (ch. 18); the Tao book's empty chair (ch. 11).
   **Renumbering must update ch. 23 (names "chapter seven") and ch. 24 (names "chapter three").**
-- Cross-tradition echoes, unnamed paraphrases: Hillel/Jesus/Buddha/Muhammad on the Golden Rule (ch. 6); Matthew 5:44 (6);
+- Cross-tradition echoes, unnamed paraphrases: Matthew 5:44 (ch. 6);
   Ecclesiastes 1:9 (2); James 1:19 (3); Matthew 7:3 (5); John 11:35 (14); 1 Thessalonians 5:17 (15); Psalm 19 (16); Quran 17:23 (20).
 - Narrator admits one invented phrase ("what was good in it", ch. 20), in keeping with "not a translation".
 - Safety asides: sleep (2), medical worry (5), grief (14), doctors (17), unsafe homes (20), not risking life for a
   principle (22, 23), "live, obviously" (24).
-- Hard limits (checked pass 1 and 2): no group or living person targeted. Nothing encourages harm or skipping care. Nothing claims to be a translation.
 
 ## Pass 2 (Opus)
-- Source check (chs. 13-16, plus spot checks elsewhere): fixed K'wang danger (14.1), Po-niu's words (14.5), Yu's
-  fishing for praise before the tiger answer (15.4), the stove/shrine saying (16.5), Yu named as "the loud one" (15.1).
-- Wrong claims fixed: ch. 17 said the Master did not call the mourning student wrong (he did, after he left);
-  ch. 21 said he did not rank slow learners lower (he did); ch. 24 invented "goodness is a stream and a hillside";
-  ch. 9 said the missing ingredient was "judgment" (source: the rites), now form + learning.
-- Repetition: eclipse and "glosses faults" removed from ch. 22 (kept in 5); funeral-sorrow line kept only in ch. 19;
-  "the whole book" claimed once (ch. 1); pilot-book reuses cut ("wearing a coat", "Read that again", "never a coincidence").
-- Lengths: ch. 17 7 to 6 verses (merged 3+4, trimmed mourning); ch. 19 9 to 8 (merged 1+2, sheep made to teach).
-- New endings: ch. 7, 20 (root verse), 23 (far-off place), 24 (stop talking, use your hands). Six new echoes (list above).
-- Open for Fable: ch. 6 Golden Rule echo overlaps the Charioteer's "rabbi on one foot"; decide which book keeps it.
-  Ch. 20 v6 (complaints to friends/rulers) sits oddly in a family chapter. Bracket density is high in chs. 15-16.
-  Read-aloud pass on the long merged verses (ch. 11 v6, ch. 22 v7). Token cost: not known.
+- Source fixes: K'wang (14.1), Po-niu (14.5), Yu and the tiger (15.4), stove/shrine (16.5); wrong claims corrected in
+  ch. 9 (missing ingredient is form + learning), 17 (mourning student), 21 (slow learners), 24 (invented line cut).
+- Repeats removed (eclipse, funeral sorrow, "the whole book", pilot-book phrases); ch. 17 and 19 each lost one verse by
+  merging; new endings for ch. 7, 20, 23, 24; six new echoes (list above). Token cost: not known.
+
+## Pass 3 (Fable)
+- Ch. 6 v3: four-tradition Golden Rule echo removed (the Charioteer keeps "rabbi on one foot"); the verse now stays
+  on the Master's own one-word answer. Ch. 20 v6 cut from the family chapter, folded into ch. 6 v6 (friends).
+- Brackets in chs. 15-16 cut from 8 to 2. Ch. 11 v6 and ch. 22 v7 recast in short sentences for reading aloud.
+- Strengthened: ch. 13 (Hui), endings of ch. 10 and 21 v2, ch. 23 v4 (aside moved beside the gatekeeper), 3 v4, 2 v4.
+- Fixes: "how would I dare to die" (14.1); "Livers" (7.7); ch. 23 v7 no longer calls poverty shameful; singing moved
+  to ch. 18 v6 so the stable fire stands alone.
+- Hard limits rechecked on all 169 verses (no group or living person targeted, no harm, no translation claim): clean. Cross-references (ch. 23, ch. 24) hold. JSON indent 2.
