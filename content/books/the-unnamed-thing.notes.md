@@ -1,36 +1,50 @@
-# The Book of the Unnamed Thing: notes (pass 1, Sonnet draft)
+# The Book of the Unnamed Thing: notes
 
-Base: Legge 1891 (`tao-legge`). Other translations skimmed for meaning only, not listed in `sources`.
-Draft written mostly from the traditional 81-chapter sequence; Legge's flat array has no chapter markers.
+Base: Legge 1891 (`tao-legge`). Other translations used for meaning only, not listed in `sources`.
+Source chapter numbers below are the traditional 81; Legge's flat array has no chapter markers.
+Not a translation of any source: the Way is retitled "the Unnamed Thing" and every chapter is rewritten.
 
 ## Shape
-- 76 chapters (from 81), 220 verses, each chapter titled. Order follows the original, with a few moves.
+- 68 chapters (from 81), 240 verses, each titled. Source order kept, with one swap (40/41, below).
+- V2 ch. 1-17 = source 1-17. After that, mapping shifts with each merge.
+
+## Merged (source chapters -> V2 chapter)
+- 18 + 19 -> 18 "The Signs" (Way lost, so we post signs; take the signs down).
+- 22 + 24 -> 21 "Bend to Stay Whole" (the mirror pair: shows off / does not show off).
+- 30 + 31 -> 28 "Weapons Are Bad Omens".
+- 32 + 37 -> 29 "The Nameless Block" (nameless uncarved wood, rulers holding to it).
+- 41 + 45 -> 36 "The Laugh" (both are lists of great things that look like their opposite).
+- 40 + 42 -> 37 "One, Two, Three, Everything" (return / being from non-being, then the cosmogony).
+- 44 + 46 -> 38 "What Is Enough" (contentment; warhorses and dung carts).
+- 51 + 52 -> 43 "The Mother's Gift".
+- 68 + 69 -> 59 "The Good Fighter".
+- 70 + 71 -> 60 "My Words Are Easy" (understanding me / knowing you do not know).
+- 72 + 74 + 75 -> 62 "Those Above" (oppression, the death penalty, taxes).
+- 43 + 78 -> 65 "Water Again" (soft through hard; nothing softer than water).
 
 ## Cut
-- Old ch. 36-ish repeats (the "Before You Shrink" chapter kept, softened with a disclaimer against manipulation).
-- Ch. 31 and 30 (war) merged into one: "Weapons Are Bad Omens".
-- Several of the long political and ritual passages (ch. 42/43/62 variants) folded into neighbors.
-- Old ch. 10/11 style lists of Legge-era court titles, the "three ducal ministers" bit, and ritual left/right seating.
-
-## Merged
-- Ch. 2 + 3 (pairs, quiet government) kept separate but trimmed; 22/24 (stop before brim, tiptoes) trimmed.
-- "Return/Root" (16) and "Two returns" (40) both feed "Back to the Root" and "Returning Is the Motion".
-- Mother/infant chapters (52, 55) kept as two; 56 and 5/4 echo the "blunt the sharp" refrain deliberately.
+- No source chapter is dropped whole; pass 1 had dropped 45, 46 and 51, now restored inside merges.
+- Dropped details: court titles and ritual seating (31), "carriages without a nave" kept only as
+  the cart image in 35, Legge's rhymed verse forms.
 
 ## Added (new, not in source)
-- Running voice: bracketed asides, ALL-CAPS epiphanies, "it was never a coincidence".
-- Cross-pattern riffs: One/Two/Three as triads, the doughnut and the wheel, "every tradition has the four instructions".
-- Light-touch disclaimers on dangerous-sounding lines (tiger chapter, the "shrink then stretch" chapter).
-- Closing line ties the book to "one sentence".
+- Voice: ALL-CAPS epiphanies, the sleepless narrator, short closing lines. Bracketed asides cut to 4 (ch. 11, 33, 42, 47).
+- Internal callbacks: ch. 4's four instructions return in 47; ch. 10's Deep Virtue in 43; ch. 28's "ends early" in 46.
+- Cross-tradition echoes, one line each and unnamed so the book reads as one library: Quran (water, ch. 8;
+  mercy 39:53, placed in ch. 53 on purpose), Gita 2:47 (ch. 9), Heart Sutra (ch. 11), Ecclesiastes (ch. 16, 29),
+  Isaiah 2:4 (ch. 28), Trinity and Trimurti (ch. 37), Psalm 46:10 (ch. 47), Dhammapada 5 (ch. 54),
+  Matthew 20:16 (ch. 58), Micah 4:4 (ch. 67).
+- Safety asides: tiger (42), "not a recipe for the shark" (33). Hard limits checked: "those above" passages (44, 62)
+  are turned toward the reader; no groups or living people targeted.
+- New coda in ch. 68: close the book, go outside.
 
-## Big moves
-- Retitled: the Way becomes "the Unnamed Thing". Not a translation of any source.
-- Teaching preserved underneath: wu-wei, water, softness, uselessness of the hollow, small country, three treasures.
-- Hard limits checked: no groups targeted, no real people, no self-harm; "do not walk up to a tiger" aside added.
-
-## Open for Opus / Fable
-- Chapter count could drop to ~60 by merging thin ones (death-penalty, starve, settling accounts).
-- Voice repeats the "[bracket aside]" device often; vary it.
-- Some chapters (19, 36, 38) are close paraphrase; need more original riff.
-- Cross-tradition links are thin; add a few explicit echoes with other V2 books once they exist.
-- Token cost: not known.
+## Pass 2 (Opus)
+- Restructured 76 -> 68 chapters via the merges above; restored source 45, 46, 51 that pass 1 dropped.
+- Rewrote close-paraphrase chapters into the voice (old 19, 36, 38 now 18, 29, 35; also 55 "Thrift").
+- Cut bracket asides from ~40 to 4; removed repeated "[Just LOOK]"/"[Hold up the sign]" style tags and the duplicate soup joke.
+- Added the cross-tradition echoes and internal callbacks listed above.
+- Fixed meaning drift: ch. 13 ending, ch. 7 "no private agenda", ch. 56 cunning (not ignorance), ch. 62 "great executioner".
+- Rewrote these notes so chapter numbers match the text.
+- Open for Fable: chapter numbers 53 and 55 are referenced in their own text; any renumbering must update them.
+  Check that the verse-length rhythm reads well aloud (ch. 21, 62 are long). The wise one is always "she"; confirm
+  the owner is happy with that. Token cost: not known.
