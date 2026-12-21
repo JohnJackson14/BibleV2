@@ -1,4 +1,4 @@
-# The Book of the One Name (pass 2, revision)
+# The Book of the One Name (pass 3, final)
 
 Source: `granth-macauliffe` (557 source lines, Macauliffe's selections from the Guru Granth Sahib). Base text; no other translation used.
 Result: 27 chapters, 192 verses (pass 1: 159). Each verse is a merged passage, so the count is lower than the source's 557 lines; roughly 65% of the source material is kept.
@@ -31,5 +31,13 @@ Result: 27 chapters, 192 verses (pass 1: 159). Each verse is a merged passage, s
 - Bracketed asides cut from 15 to 4; 12 long merged verses split. Ch.4 retitled "Every Name Is One Door".
 - Mourners (25.7) made compassionate; "rival libraries" (9) now "side by side"; "Ram" glossed as God (16); some gendered God-language neutralized in narrator lines.
 - Repetition fixed: ch.10 no longer reuses Unnamed Thing's "rain does not check your name" or "that is the whole book"; cross-reference to the Unnamed Thing added (18).
-- Open for Fable: rhythm of the long litanies (13, 16, 20) is still heavy; verify the traditional stories in 10 and 25 read as tales, not history; final pass on endings of 14, 19, 20.
 - Token cost: not measured.
+
+## Pass 3 (Fable)
+- 52 of 192 verses reworded; no chapters or verses added, removed or moved.
+- Litanies (13, 16, 20) recut into short sung lines; 16 now counts its five rooms aloud; "sing" carries 13.
+- New closing lines: 13 (the narrator finally sings), 14 (the yogi's kit), 16, 19 (the unseen kitchen, echoing langar), 20 (ocean and wave), 25 (donkeys), 27.6 (head in hand / book carried overhead).
+- Tales marked as tales: 10 (river, Mardana, flowers: "they say", "I was not there"), 25 (journeys, Ceylon queen, mourners, hypocrite), 27.4 (rich man). Sayings stay; settings are "as told".
+- Respect: 9.3 both libraries "leave the question open" (was "come up empty"); 20.7 Hindu observances listed as ways of praise, not set against sainthood; 26.3 label rule applied to the narrator first.
+- Softened: "slave Nanak" to "servant"; "perverse" to "turned toward themselves"; 19.5 on family; 18.4 "they are nothing"; 27.4 proverb about the blind man cut. "Sacrifice" idiom glossed once (7.7) so it cannot read as self-harm.
+- Some He/Him for God neutralized (16, 19, 20, 21); a few remain in hymn lines. Hard limits rechecked: none crossed. Token cost: not measured.

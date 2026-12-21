@@ -1,4 +1,4 @@
-# The Book of the Seven Rooms: notes (pass 1 Draft, Sonnet; pass 2 Revision, Opus)
+# The Book of the Seven Rooms: notes (pass 1 Draft, Sonnet; pass 2 Revision, Opus; pass 3 Final, Fable)
 
 Sources: `bahai-hidden-words` (153 sayings) + `bahai-seven-valleys` (194 verses). Owner states written permission to edit both.
 Not a translation of either; the text says so in chapter 1.
@@ -6,7 +6,7 @@ Not a translation of either; the text says so in chapter 1.
 ## Shape
 - Ch 1: prologue. Ch 2-8: the seven stages (Search, Love, Knowing, Oneness, Contentment, Wonder, Nothing), one chapter each. Ch 9: epilogue.
 - Each room opens with its Seven Valleys material (steed, danger, door) and is filled out with Hidden Words that match its theme.
-- 151 verses, about 7,470 words. Kept roughly 40% of the source by length (43% by verse count); the rest is cut or merged.
+- 151 verses, about 7,490 words. Kept roughly 40% of the source by length (43% by verse count); the rest is cut or merged.
 
 ## Pattern bits (all checkable)
 - 71 Arabic + 82 Persian = 153 sayings (counted in the source file). 153 = 1+2+...+17 and 1³+5³+3³ = 153: both verified. Ch 1 adds the 153 fish in the unbroken net (John 21:11).
@@ -36,5 +36,10 @@ Not a translation of either; the text says so in chapter 1.
 - Small: dropped "receipts" slang (ch 2 v14), fixed muddled lines in ch 3 v18-19, ch 5 v16, ch 9 v2.
 - Naming: "the Love"/"the Beloved"/"the Friend" sit fine beside "the Thing" of The Unnamed Thing; no clash found.
 - Hard limits re-checked: martyrdom cut, body-harm disclaimers in ch 3 and 8 kept, no group targeted.
-- Open for Fable: ch 9 v3-v4 still lean on "last word" twice; "Forty-one denominations" joke (ch 5 v13) is mild but check tone.
+
+## Pass 3 (Fable)
+- 30 edits in 29 verses, no structural change (still 9 chapters, 151 verses). Most work in ch 6, 7, 8 (the flattest): shorter sentences, one new bracket aside each in ch 6 v6 (five fingers, open hand) and ch 9 v5.
+- Open items closed: ch 9 v3 now ends "THAT is where it lands" (no "last word" left); the "Forty-one denominations" joke (ch 5 v13) became "we, the ignorant ... ten thousand committees and a parking dispute": no real group, no uncheckable number.
+- Hard limits tightened: ch 3 v18 "healer of every sickness" now says heartsickness and sends the rest to the pharmacy; ch 3 v6 "wants no life", ch 7 v2 "tired out by his own life" and ch 4 v8 "threw himself over" reworded; ch 5 v18 "the ungodly" became "the company that makes you cruel" (could read as aimed at non-believers).
+- Consistency: ch 9 v2 arithmetic wording fixed (digits are cubed, not the sum); ch 9 v11 quotes whisper one as ch 1 v6 has it; Love is "it" throughout ch 3 v7.
 - Token cost: not known.
