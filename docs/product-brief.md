@@ -1,18 +1,21 @@
 # Product brief
 
-> Status: **draft, to be filled in by interviewing the owner** (plan step 2).
+> Status: **draft**, being filled in by interviewing the owner.
 
-## Problem
-<!-- What need does this app meet? What was wrong or missing in v1? -->
+**Bible V2 is a new, original book, not the Bible.** It succeeds and improves on the Bible
+("v1": the Bible and its collection of books). This app exists to let people read Bible V2.
+Never call it a Bible translation or a Bible app in code, copy or docs.
 
 ## Users
-<!-- Who is it for? One or two sentences each. -->
+The general public. Free.
 
 ## Platforms
-<!-- Phone (iOS / Android), web, desktop? Offline needed? -->
+Android phone first. Other platforms later.
 
-## Bible text
-<!-- Which translation(s)? Source and license? -->
+## Source text
+Existing Bible translations may be used as source material. Ask the owner before relying on any
+translation that isn't public domain, so they can confirm permission.
+<!-- Open: who writes Bible V2, does the text exist yet, how is it structured? -->
 
 ## First release must have
 <!-- Short list. Everything else goes under "Later". -->
