@@ -6,6 +6,8 @@
 ("v1": the Bible and its collection of books). This app exists to let people read Bible V2.
 Never call it a Bible translation or a Bible app in code, copy or docs.
 
+What it teaches, and in what voice, is set in [content/CHARTER.md](../content/CHARTER.md).
+
 ## Users
 The general public. Free.
 
@@ -13,8 +15,8 @@ The general public. Free.
 Android phone first. Other platforms later.
 
 ## Source text
-Existing Bible translations may be used as source material. Ask the owner before relying on any
-translation that isn't public domain, so they can confirm permission.
+Source material is the world scriptures catalogued in [sources.md](sources.md), plus a public-domain
+New Testament (to be added). The owner states they hold written permission for every source.
 
 Bible V2 is being written now by the owner together with Claude, starting from that source text.
 Claude is encouraged to propose edits to verses and chapters.
