@@ -1,0 +1,9 @@
+# Decision records
+
+One short file per lasting decision, named `NNNN-short-title.md` (next free number).
+Use the `record-decision` skill to write one. Never edit an accepted record's decision;
+write a new one that supersedes it and set the old one's status to `Superseded by NNNN`.
+
+| # | Decision | Status |
+|---|---|---|
+| [0001](0001-project-structure.md) | Project structure and model tiers | Accepted |
