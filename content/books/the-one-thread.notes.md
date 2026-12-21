@@ -1,47 +1,45 @@
-# The Book of the One Thread: notes (pass 1, Draft)
+# The Book of the One Thread: notes
 
 Base: Legge (`analects-legge`); other Analects translations not consulted. Not a translation of any source:
 every verse is rewritten in the charter voice. The title names the Master's "one thread" (source: "I seek a unity all-pervading").
 
 ## Shape
-- 24 chapters, 171 verses, every chapter titled. Source has 493 sayings; about 227 (46%) are used, the rest cut.
-- Source order is NOT kept. The source's 20 books are loose and unthemed, so chapters are regrouped by theme
-  (learning, speech, judging people, the self, reciprocity, goodness, money, the mean, government, names, Hui,
-  the disciples, Heaven, rites, family, numbered lists, hermits). Opening and closing frame the thread (ch. 1, 24).
+- 24 chapters, 170 verses, every chapter titled. Source has 493 sayings; about 225 (46%) are used, the rest cut.
+- Source order is NOT kept: the source's 20 books are loose, so chapters are regrouped by theme (learning, speech,
+  judging people, the self, reciprocity, goodness, money, the mean, government, names, Hui, Yu, Heaven, rites,
+  family, numbered lists, the disciples, hermits). Ch. 1 and 24 frame the thread.
 
 ## Cut
-- Court dress, food rules and carriage etiquette (source book 10) except the stable-fire line and one or two gestures.
-- Rulers, ministers and minor officials known only by name (Kwan Chung, Tsze-ch'an, Tsang Wu-chung, dukes of Ch'i/Wei),
-  the Chi family disputes, and sacrifice-altar and music-master detail.
-- Disciple gossip and rankings (who is better than whom) except where it carries a teaching.
-- Duplicates: the source repeats several sayings (e.g. "fine words", "three years not altering father's way",
-  "I have not seen one who loves virtue as he loves beauty"); each is used once.
-- Dropped for the hard limits: the saying about women and servants (17.25), the "eastern tribes" saying (9.14),
-  and "the people may be made to follow but not understand" (8.9), which reads as contempt for ordinary people.
+- Court dress, food and carriage etiquette (source book 10) except the stable fire and a few gestures.
+- Rulers and officials known only by name, the Chi family disputes, sacrifice-altar and music-master detail.
+- Disciple rankings except where they carry a teaching. Repeated sayings are used once.
+- Dropped for the hard limits: women and servants (17.25), "the people may be made to follow but not understand" (8.9).
+  The "eastern tribes" saying (9.13) is kept only as "a far-off place" with no people named (ch. 23).
 
-## Merged
-- About 60 verses fold two to four related sayings into one (e.g. the "three joys / friendships / mistakes / guards" lists
-  stay separate; the three "do not worry that nobody knows you" sayings merge in ch. 5; the filial-piety questions in ch. 20).
+- Merged: about 60 verses fold two to four related sayings (e.g. "nobody knows you" in ch. 5; filial questions in ch. 20).
 
 ## Added (new, not in source)
-- Voice: the sleepless narrator, ALL-CAPS epiphanies, bracketed asides, short closing lines.
-- Running thread: ch. 1 sets "the one thread"; ch. 24 returns to it ("it was in the way he left the room").
-- Callbacks inside the book: the cup that is not a cup (ch. 9, again in ch. 12); "no self" (ch. 18); five fingers (ch. 21).
-  Ch. 24 refers to "the chapter about neighbours" (ch. 7). **Renumbering ch. 7 or reordering chapters needs a check of ch. 24.**
-- Cross-tradition echoes, unnamed, one line each, all paraphrases: Golden Rule via a rabbi, a carpenter, a wanderer and a prophet (ch. 6);
-  "love your enemy" set beside "repay injury with justice" (ch. 6); Ecclesiastes (ch. 2); Psalm 19 (ch. 16);
-  the Tao book's empty chair (ch. 11, unnamed, "another book in this very collection").
-- Safety asides: sleep (ch. 2), medical worry (ch. 5), grief (ch. 14), sickness and doctors (ch. 17), a note on unsafe homes (ch. 20),
-  "not an invitation" to risk life for principle (ch. 22), "live, obviously" (ch. 24).
+- Voice: the sleepless narrator ("night four"), ALL-CAPS epiphanies, bracketed asides, short closing lines.
+- Callbacks: the thread (ch. 1, 24); the cornered cup (ch. 9, 12); fast hands (ch. 3, 24); five fingers (ch. 21,
+  pointing at the Unnamed Thing's ch. 12); "the book of waking up" (ch. 18); the Tao book's empty chair (ch. 11).
+  **Renumbering must update ch. 23 (names "chapter seven") and ch. 24 (names "chapter three").**
+- Cross-tradition echoes, unnamed paraphrases: Hillel/Jesus/Buddha/Muhammad on the Golden Rule (ch. 6); Matthew 5:44 (6);
+  Ecclesiastes 1:9 (2); James 1:19 (3); Matthew 7:3 (5); John 11:35 (14); 1 Thessalonians 5:17 (15); Psalm 19 (16); Quran 17:23 (20).
+- Narrator admits one invented phrase ("what was good in it", ch. 20), in keeping with "not a translation".
+- Safety asides: sleep (2), medical worry (5), grief (14), doctors (17), unsafe homes (20), not risking life for a
+  principle (22, 23), "live, obviously" (24).
+- Hard limits (checked pass 1 and 2): no group or living person targeted. Nothing encourages harm or skipping care. Nothing claims to be a translation.
 
-## Hard limits (checked)
-- No group or living person targeted. No hatred of any group. Nothing encourages harm or skipping care; the one source
-  line about dying content ("hear the way in the morning, die in the evening") is reframed in ch. 24 as "live."
-- Nothing claims to be a translation.
-
-## Open for Opus (pass 2)
-- Ch. 20 "Mothers and Fathers" is the thinnest chapter on teaching; check tone against the family-safety aside.
-- Ch. 7 final verse and ch. 23 final verse ("Wait. One more.") are both weak endings.
-- Source-faithfulness of some paraphrases in chs. 14-16 (Yu/Hui vignettes) was done from memory of the source: verify.
-- Check length: ch. 17 and ch. 19 run long. Check that "Hui" and "Yu" (two disciples) are not confused with each other.
-- Token cost: not known.
+## Pass 2 (Opus)
+- Source check (chs. 13-16, plus spot checks elsewhere): fixed K'wang danger (14.1), Po-niu's words (14.5), Yu's
+  fishing for praise before the tiger answer (15.4), the stove/shrine saying (16.5), Yu named as "the loud one" (15.1).
+- Wrong claims fixed: ch. 17 said the Master did not call the mourning student wrong (he did, after he left);
+  ch. 21 said he did not rank slow learners lower (he did); ch. 24 invented "goodness is a stream and a hillside";
+  ch. 9 said the missing ingredient was "judgment" (source: the rites), now form + learning.
+- Repetition: eclipse and "glosses faults" removed from ch. 22 (kept in 5); funeral-sorrow line kept only in ch. 19;
+  "the whole book" claimed once (ch. 1); pilot-book reuses cut ("wearing a coat", "Read that again", "never a coincidence").
+- Lengths: ch. 17 7 to 6 verses (merged 3+4, trimmed mourning); ch. 19 9 to 8 (merged 1+2, sheep made to teach).
+- New endings: ch. 7, 20 (root verse), 23 (far-off place), 24 (stop talking, use your hands). Six new echoes (list above).
+- Open for Fable: ch. 6 Golden Rule echo overlaps the Charioteer's "rabbi on one foot"; decide which book keeps it.
+  Ch. 20 v6 (complaints to friends/rulers) sits oddly in a family chapter. Bracket density is high in chs. 15-16.
+  Read-aloud pass on the long merged verses (ch. 11 v6, ch. 22 v7). Token cost: not known.
