@@ -25,5 +25,5 @@ traditions freely; the hidden unity of all scriptures is a running theme.
 - Never present the text as a faithful translation of any source.
 
 ## Sources
-All files in `docs/sources.md`. The owner states (2026-12-21) they hold written permission for every source,
+The canon (which sources, which base translation) is in `docs/decisions/0002-canon.md`; all available files are in `docs/sources.md`. The owner states (2026-12-21) they hold written permission for every source,
 including those whose public licenses forbid modification.

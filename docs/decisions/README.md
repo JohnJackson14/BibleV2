@@ -7,3 +7,4 @@ write a new one that supersedes it and set the old one's status to `Superseded b
 | # | Decision | Status |
 |---|---|---|
 | [0001](0001-project-structure.md) | Project structure and model tiers | Accepted |
+| [0002](0002-canon.md) | Which sources make up Bible V2 | Accepted |
