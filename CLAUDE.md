@@ -30,9 +30,11 @@ Tech stack not chosen yet: see `docs/architecture.md`. Fill in **Commands** once
 | Writing code and tests from a clear plan | `implementer` (Sonnet) |
 | Architecture, hard bugs, ambiguous problems | `architect` (Opus) |
 | Reviewing a finished change before merge | `reviewer` (Opus) |
+| Last resort: Opus already failed, or very long research/design | `expert` (Fable, ~2x Opus cost) |
 
 - Do small tasks directly; a subagent only pays off when its output would flood the main context or work can run in parallel.
 - Escalate to Opus after one failed attempt at a fix, or when a choice is hard to reverse.
+  Escalate to `expert` only after Opus has failed too; say what was tried.
 - Give a subagent a narrow brief: the goal, the files, what's already ruled out.
 
 ## Documentation rules
