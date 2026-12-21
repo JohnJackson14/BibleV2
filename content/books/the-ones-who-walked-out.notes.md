@@ -1,6 +1,5 @@
-# The Book of the Ones Who Walked Out: edit notes (passes 1-2)
-Source: `palicanon-soma-thig` (Therigatha, Bhikkhuni Soma, CC0), credited in `sources`. Not a faithful translation of it.
-Token cost not recorded.
+# The Book of the Ones Who Walked Out: edit notes (passes 1-3)
+Source: `palicanon-soma-thig` (Therigatha, Bhikkhuni Soma, CC0), credited in `sources`. Not a faithful translation of it. Token cost not recorded.
 ## Shape
 - Source: 514 verses (flat array, no chapter markers; speaker names appear only in some). Rebuilt as 16 chapters, one
   woman or small group each. After pass 2: 105 V2 paragraphs, ~6,800 words; roughly half of the 514 source verses
@@ -22,8 +21,7 @@ Token cost not recorded.
   line in Kisa Gotami (208); Kala's "claws in the shape of a female" (284).
 - Body-disgust runs (Nanda 79-83; Sumedha 457-462; Subha 371, 384-386) cut or reduced to one phrase.
 - Isidasi's animal/castration rebirths (426-438) compressed to one verse, framed as a wheel, not a punishment.
-- Repeats: near-identical "washed my feet" poems merged; devas' list; pleasure-similes kept once (ch.13), not in ch.16.
-- Chain of fetters/Dhamma lists, name-only lines, most monastic-rule detail.
+- Repeats merged ("washed my feet" poems, devas' list); pleasure-similes kept once (ch.13). Fetter/Dhamma lists cut.
 
 ## Added
 - Narrator frame, brackets, number-spotting (nine names, half price twice, five heavens, four islands, seven lives).
@@ -32,14 +30,16 @@ Token cost not recorded.
 
 ## Pass 2 (Opus)
 - Names checked against the source. Not in it, now unnamed: Vimala (ch.8), Soma and Uppalavanna (ch.6), Punnika
-  (now "Punna", as the priest calls her, src 228). Ambapali marked as tradition only. Spellings fixed to source:
-  Bhadra in the roll call, Vasetthi. Confirmed in source: Khema, Sukka, Sundari, Sobhana, Bhadda, Subha, Isidasi.
-- Ch.4 grief verse (124-127) is not attributed in the source; now "the tradition says it is hers".
-- Ch.13/14: source has two adjacent Subhas; the draft had merged them. Ch.13 now names its speaker at the end (src
-  353-356), ch.14 is "the other Subha". Fixes the ch.13 unnamed-speaker gap.
-- Ch.15: seven-lives verse reworked as a wheel of harm she steps off, plus a verse refusing to read it as a verdict on
-  anyone who was left; removes the contradiction with the ch.15 "not a verdict on you" aside.
-- Ch.5 Vasetthi aside no longer implies a quick cure for madness; credits being met with kindness. Ch.8 count fixed
-  (19 refrains, not 20). Ch.12 bracket misread "father" fixed. Ch.16 trimmed 15 to 10. General trims across book.
-- Open for Fable: rhythm of ch.13 v1-3 (still list-heavy); ch.16 v9 "proposal" joke may be too cute; ch.2 v2-v3 and
-  ch.3 v1-v2 still read close to the source; check the half-price/seven pattern brackets aren't overused.
+  (now "Punna", src 228). Ambapali marked as tradition only. Spellings fixed to source (Bhadra, Vasetthi).
+- Ch.4 grief verse (124-127) is unattributed in the source: now "the tradition says it is hers". Ch.13/14: the
+  source's two adjacent Subhas had been merged; now separate, and ch.13 names its speaker at the end.
+- Ch.15: seven lives reworked as a wheel of harm she steps off, never a verdict on anyone who was left.
+- Ch.5 Vasetthi aside no longer implies a quick cure for madness. Ch.8 count fixed (19 refrains). Ch.16 cut 15 to 10.
+## Pass 3 (Fable)
+- Open items closed: ch.13 v1-3 recut into short spoken lines; ch.2 v2-3 and ch.3 v1-2 revoiced away from the
+  source; ch.16 v9 joke kept but turned into a count. Half-price echo stays at two (ch.2, ch.15), stray "half"
+  phrases removed; ch.4 v1 "seven words" was an eight-word sentence, fixed; seven gets an aside only in ch.3, ch.15.
+- Broken reference fixed: ch.7 v2 promised "five bitter drinks" (cut in pass 2); the five now pays off in ch.13 v4.
+  Weakest chapters (10, 12, 13) got new closing asides; ch.1 v5 speaker line untangled.
+- Hard limits rechecked verse by verse; self-harm cuts hold (ch.14 v6 refuses the act). Softened: ch.2 v3 "may I not
+  be born again"; ch.6 v4 (fire-tending) and ch.9 v3 ("one ignorant person") so no living practice is mocked.

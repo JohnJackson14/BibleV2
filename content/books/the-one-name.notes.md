@@ -1,7 +1,7 @@
-# The Book of the One Name (pass 1, draft)
+# The Book of the One Name (pass 2, revision)
 
 Source: `granth-macauliffe` (557 source lines, Macauliffe's selections from the Guru Granth Sahib). Base text; no other translation used.
-Result: 27 chapters, 159 verses. Each verse is a merged passage, so the count is lower than the source's 557 lines; roughly 65% of the source material is kept.
+Result: 27 chapters, 192 verses (pass 1: 159). Each verse is a merged passage, so the count is lower than the source's 557 lines; roughly 65% of the source material is kept.
 
 ## Structure
 - Opens on the Mul Mantar as the numeral 1 (the "there is One" center), then Order, the unsingable One, the Name, hearing, obeying.
@@ -24,8 +24,12 @@ Result: 27 chapters, 159 verses. Each verse is a merged passage, so the count is
 - "Thou/Thy" modernized to "You/Your"; wording deliberately remains close to source in hymn sections so Gurus are treated with respect. Not a faithful translation; the text is V2 and edited.
 - "Khatri" rendered "warrior".
 
-## Open for pass 2
-- Voice is lighter in the long hymn chapters (kept respectful); revision could add more pattern-seeing (numbers: the 1, "numberless" lists, repeated refrains).
-- Check for overuse of bracketed asides; tighten merged verses that run long.
-- Check cross-references to other V2 books (the Name vs. the Unnamed Thing, the One Thread).
+## Pass 2 (Opus)
+- Ch.10 rebuilt to honor both traditions: "no Hindu, no Muslim" read as "the wall comes down, both houses stand"; added Mardana (Muslim rebab player), Farid/Namdev/Kabir in the Granth, the flowers-at-his-death story, and langar. Old "jar was never the point" line cut (read as dismissing both).
+- Voice added to hymn chapters: refrain/obeying pattern (5, 6), counting (7, 12, 16, 23 callback to the 1), "I am the only one not singing" (13), ant (11), floor (24), deadline/gift (21).
+- Gurus: one-signature verse (19); tenth Guru naming the book as Guru (27); 27's head-in-hand aside rewritten (not literal, no dismissive "oldest trick") for the self-harm limit.
+- Bracketed asides cut from 15 to 4; 12 long merged verses split. Ch.4 retitled "Every Name Is One Door".
+- Mourners (25.7) made compassionate; "rival libraries" (9) now "side by side"; "Ram" glossed as God (16); some gendered God-language neutralized in narrator lines.
+- Repetition fixed: ch.10 no longer reuses Unnamed Thing's "rain does not check your name" or "that is the whole book"; cross-reference to the Unnamed Thing added (18).
+- Open for Fable: rhythm of the long litanies (13, 16, 20) is still heavy; verify the traditional stories in 10 and 25 read as tales, not history; final pass on endings of 14, 19, 20.
 - Token cost: not measured.
