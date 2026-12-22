@@ -1,6 +1,6 @@
-# Fire in the Bones, Tomatoes in Babylon: notes (pass 1, draft)
+# Fire in the Bones, Tomatoes in Babylon: notes (pass 1 draft, pass 2 revision)
 
-Source: `web` Jeremiah 1-29 (slice b18). Source order kept. 21 chapters, 272 verses (about 38% of 721).
+Source: `web` Jeremiah 1-29 (slice b18). Source order kept. 21 chapters, 279 verses (about 39% of 721).
 Weeping II continues from Jeremiah 30.
 
 ## Cut
@@ -20,11 +20,17 @@ Weeping II continues from Jeremiah 30.
 - Surrender to Babylon (27) is marked as one hard season, not a rule about bowing to bullies.
 - "Belt" (13) is rendered "loincloth". 29:7 "peace" is rendered "welfare".
 
-## Open for pass 2
-- Ch.29 has no tomatoes; ch.21 says so in a bracket.
-- Ch.7 and ch.21 lean on domestic jokes; check tone against the grief around them.
+## Pass 2
+- Hard limits re-checked verse by verse. 13:23 now leopard only (no skin line); 2:11 and 24:8 aim at "you", not at
+  the neighbours or "the ones who stayed"; 25:12 reworded to the hammer-holder, not a nation.
+- Ch.15 (20:14-18): grief kept, answered from 1:5 and by the story going on; help note rewritten so it differs
+  from Weeping II, Shepherd 20 and Whirlwind 3.
+- Ch.7: 10:19-20 added; the idol jokes end before it and nothing funny follows the grief. Ch.21: a verse naming
+  the exiles' loss before any joke; "pray for Babylon" now admits it is a hard ask. Ch.8 "nobody asked for" softened.
+- Added back: 3:22 (2), 8:4-6 (5), 9:5 (6), 5:31 (10), 10:19-20 (7).
+- For the final pass: ch.21 v2 ("Read that slowly...") may want a less meta wording.
 
 ## Ledger
 image | tomatoes-in-babylon | ch.21, title | own
-joke | the-underwear-oracle | ch.8 | own
-echo | almond-is-watching | ch.1, 17 | own
+joke | the-underwear-oracle | ch.9 | own
+echo | almond-is-watching | ch.1, 17, 21 | own

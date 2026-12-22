@@ -1,10 +1,10 @@
 # Not in the Fire (book 9): notes
 
 Pass 1 (Draft). Base: World English Bible (`web`, 1 Kings 12 to 2 Kings 8). Not a translation.
-26 chapters, 333 verses, about 37 KB (about 40% of the slice). Token cost: not known.
+26 chapters, 335 verses (after pass 2), about 38 KB of text (about 40% of the slice). Token cost: not known.
 
 ## Shape
-Plot order. Peak is ch.11, the still small voice: the question asked twice, seven thousand.
+Plot order. Peak is ch.12, the still small voice: the question asked twice, seven thousand.
 Threads: quiet against noise; small amounts that suffice (jar, cloud, loaves); counts of seven and
 twelve; "I will not leave you" returning to Elisha.
 
@@ -22,15 +22,21 @@ twelve; "I will not leave you" returning to Elisha.
 - Jezebel is not painted as a type; Ahab's not asking is given equal weight in Naboth.
 
 ## Added
-- Plain note at the broom tree (19:4): tell a living person, eat, call for help.
+- Note at the broom tree (ch.11): follow the angel's order, eat, sleep, let a person in.
 - "I will not join in" at Elijah's mocking of Baal's worshippers.
 
-## Open for revision
-- Check the broom-tree note and ch.9 against the self-harm and violence limits.
-- 17:13 (feed me first) is questioned by the narrator; check the tone.
-- Gehazi's leprosy and the trampled captain are kept, told briefly.
+## Pass 2
+- Hard limits re-checked verse by verse: 18:40 named once and refused as Elijah's own act (ch.9); bears cut;
+  6:28-29 only "things I will not repeat" (ch.25); burned companies passed over; self-cutting cut; Hazael's list stays reduced.
+- Broom tree: heaven neither grants nor scolds the prayer; note reworded away from other books' "tell a living
+  person": eat, sleep, let someone in, "the night line"; help comes in person.
+- 17:13: narrator reads the whole sentence (fear not, then promise) and warns off anyone using it for your flour.
+- Trampled captain: told flatly, "a stampede is nobody's sermon". Gehazi: one line, then seen at court in ch.26.
+- Added ch.1 link to Ahijah's torn coat (end of Crown). Reworded the gold-calf aside (near Letters "mail"),
+  Zimri, "staff" (servants), "parking lot". Fixed chapter numbers in the ledger.
+- For final: rhythm of ch.12 and ch.25; whether ch.1's coat line pays off enough by ch.13/18.
 
 ## Ledger
-catchphrase | what-are-you-doing-here | ch.11, 26: asked before the show and after it | own
-image | the-cloud-like-a-hand | ch.9 | own
-joke | the-jars-ran-out-not-the-oil | ch.18 | own
+catchphrase | what-are-you-doing-here | ch.12, 26: asked before the show and after it | own
+image | the-cloud-like-a-hand | ch.10 | own
+joke | the-jars-ran-out-not-the-oil | ch.19 | own

@@ -1,6 +1,6 @@
-# Buried Bright (book 34, pass 1 draft)
+# Buried Bright (book 34, pass 2)
 
-Source: `mormon-lds`, Alma 17-29. 14 chapters, 251 verses, about 5,400 words (about 33% of the slice).
+Source: `mormon-lds`, Alma 17-29. 14 chapters, 255 verses, about 5,550 words (about 33% of the slice).
 
 ## Kept
 - Ammon as servant at the water of Sebus; Lamoni, the queen, Abish; Lamoni's father on the road and his prayer.
@@ -21,8 +21,18 @@ Source: `mormon-lds`, Alma 17-29. 14 chapters, 251 verses, about 5,400 words (ab
 - Echoes added: Martha at the tomb, Cain's blood from the ground, Isaiah's plows.
 
 ## Open
-- Check in revision: ch.10-11 keep the refusal as moral weight without reading as advice to submit to harm.
-- Ammon striking the old king's arm and threatening him is kept, briefly.
+- Crown (1 Kings) has "a thousand and five songs", our `own` number: final pass/ledger owner to decide.
+
+## Pass 2
+- Hard limits re-checked verse by verse: no curse or skin language; one family throughout; the field stays
+  unseen; the man who falls over Ammon is not God's doing. Crowd's "curse on us" (ch.6) became "a great evil";
+  "dark cloth" (ch.5) and "save his skin" (ch.9) reworded so nothing brushes skin-colour readings.
+- Ch.10-11 open item: ch.11 now ends by telling a reader under threat the field is not instructions and the
+  next chapter says go; ch.12's "get out, get help" aside rewritten to grow from "lean on your brothers".
+- Old king (ch.7): blow and threat both kept, one verse, then a flat bracket refusing to cheer and pointing
+  to the buried swords. Restored 20:17: Ammon fears for the father's soul too; the king sees no wish to kill.
+- Restored 26:9 (ch.13: "would still hate us"). Tightened ch.1 fine-print line, ch.14 thunder and one-soul lines.
+- Skipped 26:36 "wanderers in a strange land": Waters of Alma already uses it.
 
 ## Ledger
 number | a-thousand-and-five | ch.11: each had a name, none saved | own

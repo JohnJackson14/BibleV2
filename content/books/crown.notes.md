@@ -1,7 +1,7 @@
 # Who Is Building Whose House (book 8): notes
 
-Pass 1 (Draft). Base: World English Bible (`web`, 2 Samuel and 1 Kings 1-11). Not a translation.
-27 chapters, 312 verses, about 7,500 words (about 24% of the slice). Token cost: not known.
+Passes 1-2 (Draft, Opus revision). Base: World English Bible (`web`, 2 Samuel and 1 Kings 1-11). Not a translation.
+27 chapters, 358 verses, about 9,400 words (30% of the slice) after pass 2. Token cost: not known.
 
 ## Shape
 Plot order of the source. Threads: the house (7, 8, ch.27 ending); outsiders who keep faith
@@ -25,13 +25,15 @@ Plot order of the source. Threads: the house (7, 8, ch.27 ending); outsiders who
 ## Added
 - "Other traditions" asides (Sheba, temple on the threshing floor per 2 Chronicles 3:1).
 
-## Open for revision
-- Check Uzzah, the plague (ch.18) and the child's death (ch.8) against the hard limits.
-- 666 aside (ch.26): confirm it reads as a joke, not a code.
-- ch.1 Amalekite's account of Saul's death: restrained enough?
-- Jabesh and the baggage belong to Shepherd; only Jabesh is mentioned here.
+## Pass 2 (Opus revision)
+- ch.1: Saul's death method removed; the messenger only claims "a hand in the end of it". ch.3: God no longer orders the Philistine battle; the lesson is asking again and listening.
+- Uzzah (4), the child (8), the plague (18): no death shown as God's act; grief, named victims, narrator refuses the one-line reason. 18 adds the two-scrolls census aside (2SA 24 / 1 Chr 21).
+- 666 (ch.26) is now a plain weight of gold; no code, no beast. ch.9 Tamar kept to one line of grief, ending on Absalom's daughter named for her.
+- ch.23: dropped the "why and five?" riff (1,005 is Missions' number).
+- Added back: Abner's lament, David's prayer "what more can David say", Tekoa's last coal, Ahimaaz's run, Absalom's pillar, "is not my house so", Benaiah's lion, Bathsheba's throne and Solomon's misuse of the house promise, 1KI 6:12-13, 8:18 "you did well that it was in your heart", Cabul, the "except" in 1KI 3:3, the house offered to Jeroboam.
+- For final pass: ch.17 and ch.25 are now long; trim rhythm if needed. Jabesh and the baggage stay with Shepherd.
 
 ## Ledger
-joke | who-is-building-whom-a-house | ch.5, 27, title | own
+joke | who-is-building-whom-a-house | ch.5, 13, 27, title | own
 image | rizpah-keeps-the-birds-off | ch.16 | own
 image | do-your-hammering-at-the-quarry | ch.24 | own

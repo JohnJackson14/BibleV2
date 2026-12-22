@@ -1,4 +1,4 @@
-# Full of Eyes (Wheels and All): notes (pass 1, draft)
+# Full of Eyes (Wheels and All): notes (pass 2, revision)
 
 Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source; 21 chapters.
 
@@ -19,10 +19,16 @@ Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source
 - Added links: the few hairs / remnant / dry tree; threshold and east from ch.7-8 to the river in ch.21.
 - Added: 18:31 "make" vs 36:26 "give" answered "Yes" (ch.18).
 
-## Open for pass 2
-- Pelatiah's sudden death (ch.8) and the furnace/cauldron (ch.14) stay; check they are gentle enough.
-- "Four hundred and thirty" matches Exodus 12:40; the Egypt echo is V2's reading, not the source's.
-- ch.21 "dead sea" reads the source's "the sea" (the Arabah); ch.1 "nine hundred miles" is a round figure.
+## Pass 2
+- Hard limits rechecked verse by verse: EZE 16, 23 absent; no executioners, no killing credited to God; judgment inward
+  (ch.13 aside: a family telling its own story against itself). "Tel Aviv" (WEB 3:15) spelled Tel-abib.
+- Pelatiah (ch.8): dies, cause not stated; his name ("the Lord rescues") sharpens Ezekiel's plea; no enjoying a fall.
+- Cauldron (ch.14): their own "we are the meat" proverb set on the stove; the fire is for the rust, like the furnace.
+- Wife (ch.15): two verses added; unnamed but a person, the same "delight" words as the temple; no blaming God.
+- 430 (ch.4): marked as the narrator's sum, read as years of waiting (Way Out uses back wages), so the two differ.
+- Ledger fix: "turn twice in case it bounced off" (ch.16) collided with Comfort's own item; now a shouted name.
+- Added "sat where they sat" (3:15); ch.5 "four" trimmed so ch.19's payoff lands; ch.21 "the salt sea" not "dead sea".
+- ~36% of slice, 21 chapters, 286 verses. For final: ch.1 "nine hundred miles" is a round figure.
 
 ## Ledger
 image | the-wheels-face-down-eye | ch.1, 21: the part on the ground is looking | own

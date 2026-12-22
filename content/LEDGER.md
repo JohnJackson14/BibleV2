@@ -18,7 +18,7 @@ None.
 | a-folder-marked-folder | own | joke | table | ch.4, 14 |
 | a-prophet-labels-his-opinion | own | joke | seed | ch.16: Alma marks a guess as a guess |
 | a-thousand-and-five | own | number | missions | ch.11: each had a name, none saved |
-| almond-is-watching | own | echo | weeping-1 | ch.1, 17 |
+| almond-is-watching | own | echo | weeping-1 | ch.1, 17, 21 |
 | ashes-rearranged-into-a-garland | own | image | comfort | ch.17, pe'er and efer |
 | back-pass-back-wall-back-side | own | joke | tower-speech | ch.14: the exit announced three times |
 | balaam-loses-argument-to-donkey | own | joke | wilderness | ch.9 |
@@ -143,7 +143,7 @@ None.
 | the-back-rows-got-it-in-writing | own | joke | tower-speech | ch.1: the reader is the back row |
 | the-blank-nameplate | own | image | open-doors | ch.14, unknown god |
 | the-box-with-a-hole-in-the-lid | own | image | long-fall | ch.8, 20: reform is a box nobody's hand comes out of |
-| the-cloud-like-a-hand | own | image | fire-prophets | ch.9 |
+| the-cloud-like-a-hand | own | image | fire-prophets | ch.10 |
 | the-coat-on-a-stick | own | image | banner-wall | ch.2, 11: a torn coat with a list ending at home |
 | the-coin | retired | image | the-unnamed-thing | ch.2; echoed in Charioteer and Closest Thing |
 | the-countdown-of-tens | own | number | the-relay | ch.10 |
@@ -167,7 +167,7 @@ None.
 | the-hand-saved-for-the-fever | own | image | waters-of-alma | ch.11, 13: not stretched out to strike, stretched out to heal |
 | the-handhold-and-the-towel-rail | own | image | opening | ch.11 |
 | the-handrail-you-cannot-see | own | image | iron-rod | title, ch.8 |
-| the-jars-ran-out-not-the-oil | own | joke | fire-prophets | ch.18 |
+| the-jars-ran-out-not-the-oil | own | joke | fire-prophets | ch.19 |
 | the-lamp-in-the-telephone-hollow | own | image | niche | ch.1, 18-19: power cut, one lamp where the phone was |
 | the-letter-spread-on-the-floor | own | image | burning-coal | ch.18, spread the mail before God |
 | the-light-is-not-tinted-the-glass-is | own | image | the-seven-rooms | ch.5 |
@@ -189,7 +189,7 @@ None.
 | the-three-legged-stool-test | own | joke | the-relay | ch.2 |
 | the-three-shirts | own | image | dreamer | ch.3, 5, 13 |
 | the-two-towers | own | image | tower-speech | ch.1, 7, 12: one climbed to be heard, one to look down |
-| the-underwear-oracle | own | joke | weeping-1 | ch.8 |
+| the-underwear-oracle | own | joke | weeping-1 | ch.9 |
 | the-watchman-chases-the-lover-to-the-beloved | own | image | the-seven-rooms | ch.4 |
 | the-wheels-face-down-eye | own | image | wheels | ch.1, 21: the part on the ground is looking |
 | the-wide-awake-one | own | name | the-wide-awake | whole book |
@@ -211,12 +211,12 @@ None.
 | unflipped-pancake | own | joke | ten-voices | Hosea, check your other side |
 | valley-and-low-water | own | image | the-unnamed-thing | ch.8 and "Water Again" |
 | wash-your-feet | own | catchphrase | the-ones-who-walked-out | ch.4 |
-| what-are-you-doing-here | own | catchphrase | fire-prophets | ch.11, 26: asked before the show and after it |
+| what-are-you-doing-here | own | catchphrase | fire-prophets | ch.12, 26: asked before the show and after it |
 | what-god-shall-we-adore | own | catchphrase | the-first-fire | ch.6 |
 | wheel-behind-the-ox | shared | image | the-wide-awake | ch.1; echoed in Twin Spirits ch.4 |
 | wheels-wheels-again | own | joke | the-first-fire | ch.8, 14 |
 | where-she-went-we-know-not | own | image | banner-wall | ch.6: the ship with no theory, leave a lamp on inside the sentence |
-| who-is-building-whom-a-house | own | joke | crown | ch.5, 27, title |
+| who-is-building-whom-a-house | own | joke | crown | ch.5, 13, 27, title |
 | whoever-stays-by-the-baggage | own | image | shepherd | ch.6, 11, 19 |
 | wisdom-was-playing | own | echo | three-moods | ch.4, Lady Wisdom at play before the mountains |
 | write-it-on-your-hand | own | image | the-charioteer | ch.2 |
