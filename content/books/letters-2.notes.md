@@ -1,7 +1,7 @@
-# Bring the Coat (pass 2 revision)
+# Bring the Coat (pass 3 final)
 
 Base: Ephesians through Philemon (`web`), from `build/slices/b27-letters-2.txt`.
-25 chapters, 262 verses, 6,813 words, about 42% of the slice by words. Movements: Ephesians 2-7, Philippians 8-11,
+25 chapters, 262 verses, 6,775 words, about 41% of the slice by words. Movements: Ephesians 2-7, Philippians 8-11,
 Colossians 12-14, 1 Thessalonians 15-17, 2 Thessalonians 18, 1 Timothy 19-20, 2 Timothy 21-22 (ch.22 holds the coat),
 Titus 23, Philemon 24, coda 25. Frame: mail from a man in chains, getting smaller until it reaches one name.
 Pairs with "Other People's Mail" without reusing its body jokes or its frame.
@@ -16,7 +16,7 @@ Pairs with "Other People's Mail" without reusing its body jokes or its frame.
 - 2TH 2: the lawless one turned inward; never mapped to anyone. 2TH 3:10 marked "will not", not "cannot".
 - PHI 1:21-26: kept, turned toward staying, with a tell-someone aside. Anxiety and stomach lines add a doctor.
 - Col 2 food and calendar verses: neither side judges the other.
-- Cross-references: Isaiah 57:19, Dhammapada 5, Tao Te Ching 11, Gospel of Thomas 77.
+- Cross-references: Isaiah 57:19, Dhammapada 5, Lurianic tzimtzum (ch.9), Gospel of Thomas 77.
 
 ## Pass 2
 - Hard limits re-checked verse by verse: no "slaves obey", no 1TI 2:9-15, no 1TH 2:14-16, no COL 3:18 or EPH 5:22-24;
@@ -31,9 +31,12 @@ Pairs with "Other People's Mail" without reusing its body jokes or its frame.
 - Collisions fixed: "not yours" opener (Letters I frame), "twice in case it bounced off" (Comfort), Quran 2:115 (Opening,
   Charioteer) and 41:34 (Forgiver) swapped out, "I have not slept" (retired), "All. In. All." and "drawer" (Letters I).
 
-## Open (final pass)
-- Grace-first greeting (ch.1), "own handwriting" verdict (ch.18) and "put on like a coat" stay here; Letters I cut them.
-- Token cost: not known.
+## Pass 3
+- Collision fixed: ch.9 v13 (Tao Te Ching 11 pot and hole, own of Unnamed Thing) is now tzimtzum; ch.25 chair is a sofa.
+- Rhythm of the pass 2 lines settled: ch.14 v12-14, ch.22 v5, 8, 9, ch.24 v7, 17, 18; small trims in ch.1, 3, 10, 18, 23.
+- Hard limits re-read: ch.16 v8 joke moved from "the calendar people" to the guessed dates; ch.10 harm is Paul's own.
+- Open items closed: grace-first greeting, "own handwriting" and "put on like a coat" checked against Letters I, kept.
+- For the owner: token cost not known. The Philemon "free" reading (ch.24 v17) stays flagged as ours in the text.
 
 ## Ledger
 image | bring-the-coat | title, ch.5, 14, 22, 25 | own

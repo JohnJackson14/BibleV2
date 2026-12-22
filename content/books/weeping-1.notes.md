@@ -1,4 +1,4 @@
-# Fire in the Bones, Tomatoes in Babylon: notes (pass 1 draft, pass 2 revision)
+# Fire in the Bones, Tomatoes in Babylon: notes (passes 1-3, final)
 
 Source: `web` Jeremiah 1-29 (slice b18). Source order kept. 21 chapters, 279 verses (about 39% of 721).
 Weeping II continues from Jeremiah 30.
@@ -28,7 +28,13 @@ Weeping II continues from Jeremiah 30.
 - Ch.7: 10:19-20 added; the idol jokes end before it and nothing funny follows the grief. Ch.21: a verse naming
   the exiles' loss before any joke; "pray for Babylon" now admits it is a hard ask. Ch.8 "nobody asked for" softened.
 - Added back: 3:22 (2), 8:4-6 (5), 9:5 (6), 5:31 (10), 10:19-20 (7).
-- For the final pass: ch.21 v2 ("Read that slowly...") may want a less meta wording.
+
+## Pass 3
+- Read through whole; 14 verses reworded, none added or cut (21 chapters, 279 verses). Hard limits re-checked: clean.
+- Ch.21 v2 meta line resolved: now "Do not hurry past them." The loss is still named before any joke.
+- Ch.5 v10 "tattoo this on your eyelids" became "nail this over the door" (no body image beside a self-harm line).
+- Ch.15 v18 no longer says "chapter twenty" (a source number the reader never sees); ch.6 v9 likewise.
+- Clarity fixes in ch.2 v6, 8 v13, 9 v11, 12 v2, 14 v6, 18 v6; repeated tics varied in ch.9 v6 and 21 v9.
 
 ## Ledger
 image | tomatoes-in-babylon | ch.21, title | own

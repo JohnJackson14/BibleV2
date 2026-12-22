@@ -66,4 +66,8 @@ def main():
 
 
 if __name__ == "__main__":
+    # Agents probe scripts with --help; refuse to rewrite the shared ledger then.
+    if len(sys.argv) > 1:
+        print(__doc__ or "Usage: python3 -I scripts/build_ledger.py  (no arguments; rewrites content/LEDGER.md)")
+        sys.exit(0)
     main()

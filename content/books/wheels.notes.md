@@ -1,4 +1,4 @@
-# Full of Eyes (Wheels and All): notes (pass 2, revision)
+# Full of Eyes (Wheels and All): notes (pass 3, final)
 
 Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source; 21 chapters.
 
@@ -28,7 +28,13 @@ Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source
 - 430 (ch.4): marked as the narrator's sum, read as years of waiting (Way Out uses back wages), so the two differ.
 - Ledger fix: "turn twice in case it bounced off" (ch.16) collided with Comfort's own item; now a shouted name.
 - Added "sat where they sat" (3:15); ch.5 "four" trimmed so ch.19's payoff lands; ch.21 "the salt sea" not "dead sea".
-- ~36% of slice, 21 chapters, 286 verses. For final: ch.1 "nine hundred miles" is a round figure.
+- ~36% of slice, 21 chapters, 286 verses.
+
+## Pass 3
+- Read through aloud; voice and structure left alone. Nine small tightenings, nothing cut or added: 21 chapters, 286 verses.
+- ch.1 "nine hundred miles" is now "hundreds of miles" (matches ch.14); ch.1 v17 broken sentence repaired.
+- Trimmed repeats in ch.7 v2, ch.8 v11, ch.14 v10; word order in ch.6 v1, ch.16 v1.
+- Hard limits rechecked: nothing aimed at a group, no killing credited to God, care asides intact (ch.3, 4, 12, 15).
 
 ## Ledger
 image | the-wheels-face-down-eye | ch.1, 21: the part on the ground is looking | own

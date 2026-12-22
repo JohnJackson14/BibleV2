@@ -1,6 +1,6 @@
-# Can You Feel So Now (book 33, pass 2 revision)
+# Can You Feel So Now (book 33, pass 3 final)
 
-Source: `mormon-lds`, Alma 1-16 (slice already lacks Alma 3:6-19). About 6,650 words, about 30% of the slice (22,100 words without margin).
+Source: `mormon-lds`, Alma 1-16 (slice already lacks Alma 3:6-19). About 6,670 words, about 30% of the slice (22,100 words without margin).
 
 ## Kept
 - Nehor and priestcraft; Alma leaving the judgment seat; Alma 5 and its question; Alma 7.
@@ -20,7 +20,7 @@ Source: `mormon-lds`, Alma 1-16 (slice already lacks Alma 3:6-19). About 6,650 w
 - Added: echoes of Elijah, Job, the Psalms' "how long", the temptation and cross dares.
 
 ## Open
-- None. For the final pass: ch.12 still has the prison wall killing the strikers (source 14:27); kept without cheer, cut if it reads as divine killing.
+- None.
 
 ## Pass 2
 - Nehor (ch.1): narrator stops, grieves Gideon and the hill, says killing did not end priestcraft. Open item closed.
@@ -28,6 +28,11 @@ Source: `mormon-lds`, Alma 1-16 (slice already lacks Alma 3:6-19). About 6,650 w
 - Retired sleepless-narrator lines removed (ch.4, 5, 9, 11). Tower image in ch.3 replaced (tower-speech owns two-towers); lamp in ch.4 became a coal (relay owns the lamp chain); "water does not" softened (missions).
 - Seed owns Alma's labelled guess, so 7:8 stays out.
 - Added back (about 1,100 words): Alma wrestling in prayer (8:10), 9:26 "quick to hear", 9:30, Mosiah's voice-of-the-people warning (10:19), Amulek at the table, Zeezrom's "if the Spirit gives", "die no more", 13:10-12 exceedingly great many, 12:34 rest, the goat and two lions, the full fever prayer, 15:15, 16:16-17 grafted branch, plus "succor" and "no shadow of turning".
+
+## Pass 3
+- Ch.12 prison (14:27): it did read as the prayer killing the strikers. Now the answer to the prayer is the cords and the strength to stand; the quake is a fall with no verdict ("Alma did not ask for a wall on anybody"), one verse, no cheer.
+- Order fixed: Amulek's Mosiah and prayers-of-the-righteous lines moved inside his own speech (ch.8); priests before Melchizedek so "a whole city can turn" follows him (ch.10); "They met often" attached to Sidom, not Ammonihah (ch.13); "Read that again" set beside its line (ch.4).
+- Small tightening in ch.3, 6, 9, 10. Hard limits re-read; nothing else found. No new ledger items.
 
 ## Ledger
 number | forty-two-days-of-judges-pay | ch.9: six onties at seven senums each | own

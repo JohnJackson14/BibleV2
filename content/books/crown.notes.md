@@ -1,7 +1,7 @@
 # Who Is Building Whose House (book 8): notes
 
-Passes 1-2 (Draft, Opus revision). Base: World English Bible (`web`, 2 Samuel and 1 Kings 1-11). Not a translation.
-27 chapters, 358 verses, about 9,400 words (30% of the slice) after pass 2. Token cost: not known.
+Passes 1-3 (Draft, Opus revision, Fable final). Base: World English Bible (`web`, 2 Samuel and 1 Kings 1-11). Not a translation.
+27 chapters, 356 verses, about 9,300 words (29% of the slice) after pass 3. Token cost: not known.
 
 ## Shape
 Plot order of the source. Threads: the house (7, 8, ch.27 ending); outsiders who keep faith
@@ -31,7 +31,13 @@ Plot order of the source. Threads: the house (7, 8, ch.27 ending); outsiders who
 - 666 (ch.26) is now a plain weight of gold; no code, no beast. ch.9 Tamar kept to one line of grief, ending on Absalom's daughter named for her.
 - ch.23: dropped the "why and five?" riff (1,005 is Missions' number).
 - Added back: Abner's lament, David's prayer "what more can David say", Tekoa's last coal, Ahimaaz's run, Absalom's pillar, "is not my house so", Benaiah's lion, Bathsheba's throne and Solomon's misuse of the house promise, 1KI 6:12-13, 8:18 "you did well that it was in your heart", Cabul, the "except" in 1KI 3:3, the house offered to Jeroboam.
-- For final pass: ch.17 and ch.25 are now long; trim rhythm if needed. Jabesh and the baggage stay with Shepherd.
+- Jabesh and the baggage stay with Shepherd.
+
+## Pass 3 (Fable final)
+- ch.17 trimmed (474 to 424 words): one song verse cut, the roof echo said once, the gentleness aside joined to its line.
+- ch.25 trimmed (546 to 517): prayer paraphrase tightened, the feast moved to the end of the blessing.
+- ch.23: "a thousand and five songs" stated plainly, no joke (Missions owns the number; "more songs than that" was also wrong).
+- Small fixes: repeated "four words" device (ch.7), "only true thing in this chapter" contradiction (ch.18), tongs dropped from ch.24 (Burning Coal owns them). Hard limits re-read: nothing found.
 
 ## Ledger
 joke | who-is-building-whom-a-house | ch.5, 13, 27, title | own

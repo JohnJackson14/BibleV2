@@ -1,4 +1,4 @@
-# Short Books, Loud People: notes (pass 1 draft, pass 2 revision)
+# Short Books, Loud People: notes (pass 1 draft, pass 2 revision, pass 3 final)
 
 Source: `web` minor prophets without Obadiah and Nahum (slice b21, 970 verses). One chapter per prophet.
 
@@ -24,7 +24,15 @@ Source: `web` minor prophets without Obadiah and Nahum (slice b21, 970 verses). 
 - Restored (27% to 30%): Hos 6:3, 12:3-6, 13:14, 14:8; Joel 2:11; Amos 4:4-5, 4:13, 5:10, 6:12-13; Jon 2:4, 2:8;
   Mic 1:8, 4:5, 7:9 + plowshare reversal; Hab 2:13, 3:2; Zeph 2:15 turned inward (no city named), 3:13; Hag 1:9;
   Zech 1:5, 8:21, 10:1, 13:1; Mal 2:5-6, 3:7, 3:11. Women-drivers echo in Zech 5 removed; Jonah death-wish bracket softened.
-- 10 chapters, 292 verses. Open for Fable: rhythm; Zechariah (42 verses) is the longest and could lose a few.
+- 10 chapters, 292 verses after this pass.
+
+## Pass 3
+- Zechariah 42 to 39: comfort-words and donkey-peace lines merged into their neighbors, the rain verse (10:1) cut;
+  turban scene rewritten so the wardrobe note reads cleanly. Book is now 289 verses (29.8% of the slice).
+- Hosea's death line now names where Paul uses it: The Book of Other People's Mail, chapter "The Seed and the Body"
+  (by title, since chapter numbers can move). Micah's plows-into-swords pointer names Joel and says the line is left out here.
+- Hard limits re-read: Zephaniah's "take out the strutters" turned inward; Jonah's "pagan" is now the sea captain;
+  Amos 9:7 names the Philistines and Syrians again, since the verse gives them an exodus too. Small rhythm trims elsewhere.
 
 ## Ledger
 image | holy-soup-pot | Zechariah, the dented saucepan answers Haggai's soup | own

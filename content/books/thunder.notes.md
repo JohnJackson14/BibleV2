@@ -1,6 +1,6 @@
 # Even the Thunder (book 42, Quran 8-11, 13-15): notes
 
-Pass 1 (Draft), pass 2 (Opus revision). Base: Pickthall. 14 chapters, 150 verses (slice 445). Token cost not recorded.
+Pass 1 (Draft), pass 2 (Opus revision), pass 3 (Fable final). Base: Pickthall. 14 chapters, 149 verses (slice 445). Token cost not recorded.
 
 ## Shape
 1 8:2-61 · 2 9:6, 71-72, 128-129 · 3 10:5-36 (+10:10) · 4 10:19, 41-99 · 5 10:98, 107-109 · 6 11:1-24 ·
@@ -31,6 +31,13 @@ Pass 1 (Draft), pass 2 (Opus revision). Base: Pickthall. 14 chapters, 150 verses
 - Ch.13 vs Table ch.10/Opening ch.3: Iblis now the triple "black mud altered" and the breath, not better materials.
 - Collisions fixed: nine-favours (Niche), bins (Forgiver), exam (Wheels), aunt, fireworks; ch.5 Jonah defers to Ten Voices.
 - Added back 10:10, 11:115, 11:89-90, 14:31, 15:20. Open for final: ch.7 now 15 verses, tighten in rhythm.
+
+## Pass 3 (Fable final)
+- Ch.7 tightened to 14 verses: mockery and its answer merged, quips trimmed; 11:117 now precedes 11:115 so the
+  chapter closes on wages, its title. Meaning fixes: 11:84 "well off" (was "doing well"); 11:90 is not his last word.
+- Elsewhere: one "Read it slowly" left (ch.9); "that is the whole..." echoes of a retired catchphrase reworded
+  (ch.3, 13); ch.5 doubled "lifted" tightened; ch.10 "seventeen" -> "fourteen" (17 is claimed by two other books).
+- Hard limits re-read: no fighting verses, no doom narrated, no group cursed; the prophet unvoiced, undepicted, no joke.
 
 ## Ledger
 image | the-foam-goes-the-useful-stays | ch.10 | own

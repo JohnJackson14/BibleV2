@@ -1,7 +1,7 @@
 # Wherever You Go: notes
 
 Base: World English Bible (`web`): Josh 1-6, 24; Judg 4-8, 13-16; Ruth; plus Judg 9:1-23 for Jotham.
-Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
+Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision), pass 3 (final). Token cost: not known.
 
 ## Shape and merges
 - 21 chapters: Joshua 1-6, Deborah 7-8, Gideon 9-12, Jotham 13, Samson 14-17, Ruth 18-21.
@@ -26,7 +26,12 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revis
 - Ruth receives Wilderness's pointer: "redeemer" in ch.20:5-6, 11 and ch.21:2, 11 (Ruth 3:9, 4:14-15 "restorer of life", restored).
 - Ch.6:16 Joseph's bones reworded so it no longer echoes Dreamer's luggage joke. Ch.21:10 points ahead to Shepherd's "ten sons".
 - Rahab/lintel and "wing" read as echo and wordplay, not translation claims. Draft is ~41% of the slice by length.
-- For pass 3: Deborah's "Hasn't God told you to go?" (ch.7:4, 8) and "the stars fought" (ch.8:10) are God-backed battle, not commanded killing; check tone.
+
+## Pass 3 (Fable final)
+- Deborah resolved: Barak's order is now a place to stand (ch.7:4, Mount Tabor); ch.8:10 names the stars and the river as the fighters, so the battle is backed and no killing is commanded or cheered.
+- Ch.17:6 no longer promises the reader "somebody will come as for him" (they came for his body); it now says let people come while you can still walk home.
+- Tightened ch.4:8 (the word is NO), 6:16, 16:11, 21:10. No structural change; 21 chapters, 260 verses.
+- Hard limits re-read once more: nothing further cut. Retired ledger phrases: none present.
 
 ## Ledger
 image | the-red-cord-in-the-window | ch.2, 5 | own

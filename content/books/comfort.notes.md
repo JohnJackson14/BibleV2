@@ -1,4 +1,4 @@
-# Comfort, Comfort (I Said It Twice): notes (pass 1 draft, pass 2 revision)
+# Comfort, Comfort (I Said It Twice): notes (pass 1 draft, pass 2 revision, pass 3 final)
 
 Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 21 chapters. Pairs with `burning-coal`.
 
@@ -25,6 +25,14 @@ Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 21 chapters. P
   affliction, read as where he found you), 57:1 (the good die and nobody notices).
 - Collisions: ch.20 "tomatoes" (Weeping I owns them) now vines; repeated "call back" gag and "Vote early" cut.
 - Counts: 287 verses / 526 slice verses (55% by count, many are narrator lines). Pass 3: trim ch.10 and ch.15.
+
+## Pass 3
+- Read through aloud; ch.10 (18 to 14) and ch.15 (24 to 22) trimmed as asked; ch.15's armour (59:17) reduced to
+  "So he stepped in." Whole book 287 to 262 verses (50% of the slice by count, 42% by words).
+- Cut: 41:9, 51:1-2, 61:8, the management-style aside (ch.9), the "write on his hand" tail of 44:5 (Charioteer
+  owns that image), a sleepless-narrator line in ch.17 (retired). "More chairs" (Table's chair) is now "more room".
+- 66:3 is a paraphrase, so its quotation marks are gone. The rest are merges of a quote with its own comment.
+- Hard limits re-read: nothing subjected, no divine killing, Israel named as servant and still there on the last page.
 
 ## Ledger
 joke | said-twice-because-the-first-bounces-off | ch.1, 14, 21 and title | own
