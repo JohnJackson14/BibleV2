@@ -21,7 +21,10 @@ None.
 | counts-to-three-then-quits | own | joke | the-twin-spirits | ch.16 |
 | cup-with-no-corners | own | image | the-one-thread | ch.9, 12 |
 | death-keeps-a-guest-waiting | own | joke | the-closest-thing | ch.12-13 |
+| dig-the-well-again-call-it-room | own | image | tent-people | ch.14, 24 |
 | dogs-singing-hymns | own | image | the-closest-thing | ch.2 |
+| doors-that-open-by-themselves | own | image | open-doors | title, ch.4, 10, 11, 13, 20 |
+| dreams-come-in-twos | own | number | dreamer | ch.8 |
 | finger-and-moon | shared | image | the-wide-awake | ch.17; also Twin Spirits ch.14 |
 | fire-opens-and-closes-the-book | own | image | the-first-fire | ch.22 |
 | five-coats | own | image | the-closest-thing | ch.18 |
@@ -33,9 +36,12 @@ None.
 | genesis-waters | own | echo | the-first-fire | ch.6 |
 | getting-off-the-wheel | own | image | the-ones-who-walked-out | ch.15 |
 | god-brings-up-the-ostrich | own | joke | whirlwind | ch.17, 22 |
+| god-counts-hellos | own | joke | family | ch.12 |
 | gods-cart-drops-things | own | image | songs-1 | ch.36 |
+| hagar-names-god-first | own | image | tent-people | ch.4, 9, 12 |
 | half-price-twice | own | joke | the-ones-who-walked-out | ch.2, 15 |
 | head-in-the-palm-of-the-hand | own | image | the-one-name | ch.27 |
+| hevel-is-abels-name | own | echo | three-moods | ch.10, the first to die was called Breath |
 | hillel-on-one-foot | own | echo | the-charioteer | ch.8 |
 | hole-in-the-wheel | own | image | the-unnamed-thing | ch.11 |
 | i-am-the-only-one-not-singing | own | joke | the-one-name | ch.13 |
@@ -43,7 +49,10 @@ None.
 | it-does-not-deliver | own | catchphrase | the-relay | ch.8 |
 | it-found-you-asleep-and-will-be-back | own | image | the-seven-rooms | ch.7 |
 | it-rains-where-nobody-lives | own | image | whirlwind | ch.21 |
+| joseph-asked-to-be-luggage | own | joke | dreamer | ch.15 |
+| known-by-the-way-he-breaks-bread | own | image | carpenter-2 | ch.27 |
 | langar-unseen-kitchen | own | image | the-one-name | ch.10, 19 |
+| laughter-on-the-birth-certificate | own | joke | tent-people | title, ch.5, 6 |
 | methuselah-969-is-the-flood-year | own | number | first-week | ch.7 |
 | mortar-pestle-husband | own | image | the-ones-who-walked-out | ch.1 |
 | mustard-seed-house-to-house | retired | image | the-ones-who-walked-out | ch.5; also Closest Thing, Wide-Awake |
@@ -61,24 +70,32 @@ None.
 | pull-the-thread | shared | image | the-unnamed-thing | ch.14 |
 | rain-does-not-check-your-name | own | catchphrase | the-unnamed-thing | ch.5 |
 | rebbe-nachman-narrow-bridge | own | image | the-twin-spirits | ch.13 |
+| rhoda-leaves-him-on-the-step | own | joke | open-doors | ch.10, 20 |
+| sandwich-inside-the-vapor | own | image | three-moods | ch.14, the Preacher hands you lunch inside the vapor |
 | selah-vote-for-breathe | shared | joke | songs-1 | ch.23, 28 |
 | seven-rooms-one-breath | own | number | the-seven-rooms | whole book |
 | seventh-day-has-no-evening | own | echo | first-week | title, ch.2, 13 |
 | six-lamps-plus-one | own | number | the-twin-spirits | ch.9 |
 | sleepless-narrator | retired | joke | the-unnamed-thing | every book |
 | slow-mouth-fast-hands | shared | catchphrase | the-one-thread | ch.3; quoted in Relay ch.4 |
+| so-he-said-construction | own | joke | carpenter-2 | ch.2 |
+| spare-it-a-little-longer | own | image | small-plates | ch.14 |
 | sponge-funnel-strainer-sieve | own | joke | the-relay | ch.5 |
 | sumedha-opens-the-door | own | image | the-ones-who-walked-out | ch.16 |
 | that-is-the-whole-book | retired | catchphrase | the-unnamed-thing | ch.47, 68; used across the set |
 | the-altar-was-your-mouth | own | image | the-twin-spirits | ch.11 |
+| the-blank-nameplate | own | image | open-doors | ch.14, unknown god |
 | the-coin | retired | image | the-unnamed-thing | ch.2; echoed in Charioteer and Closest Thing |
 | the-countdown-of-tens | own | number | the-relay | ch.10 |
 | the-cow-files-a-complaint | own | image | the-twin-spirits | ch.2 |
 | the-driver-and-the-archer | own | name | the-charioteer | whole book |
+| the-family-fridge-door | own | image | family | ch.1, 10, 13 |
+| the-father-who-runs | own | image | carpenter-2 | ch.7 |
 | the-flood-starts-in-the-oven | own | image | first-week | ch.10 |
 | the-friend-on-the-edge-while-you-drown | own | image | songs-1 | ch.26 |
 | the-fruit-is-not-your-department | own | catchphrase | the-charioteer | ch.4 |
 | the-gardener-says-your-name | own | image | word | ch.16, 21 |
+| the-gate-with-no-doorman | own | image | small-plates | ch.6 |
 | the-handhold-and-the-towel-rail | own | image | opening | ch.11 |
 | the-handrail-you-cannot-see | own | image | iron-rod | title, ch.8 |
 | the-light-is-not-tinted-the-glass-is | own | image | the-seven-rooms | ch.5 |
@@ -86,8 +103,10 @@ None.
 | the-moon-was-never-gone | own | image | the-wide-awake | ch.13, clouds are weather |
 | the-numeral-one | own | number | the-one-name | ch.1, 23 |
 | the-one-thread | own | image | the-one-thread | title, ch.1, 6, 24 |
+| the-plates-are-small | own | joke | small-plates | ch.4, 16, 17, title |
 | the-stable-fire-and-the-horses | own | image | the-one-thread | ch.18 |
 | the-three-legged-stool-test | own | joke | the-relay | ch.2 |
+| the-three-shirts | own | image | dreamer | ch.3, 5, 13 |
 | the-watchman-chases-the-lover-to-the-beloved | own | image | the-seven-rooms | ch.4 |
 | the-wide-awake-one | own | name | the-wide-awake | whole book |
 | there-was-never-any-distance | own | image | the-closest-thing | ch.18 ending |
@@ -103,7 +122,9 @@ None.
 | what-god-shall-we-adore | own | catchphrase | the-first-fire | ch.6 |
 | wheel-behind-the-ox | shared | image | the-wide-awake | ch.1; echoed in Twin Spirits ch.4 |
 | wheels-wheels-again | own | joke | the-first-fire | ch.8, 14 |
+| wisdom-was-playing | own | echo | three-moods | ch.3, Lady Wisdom at play before the mountains |
 | write-it-on-your-hand | own | image | the-charioteer | ch.2 |
 | writing-in-the-dirt | own | image | word | ch.9 |
 | yeast-already-in | own | image | carpenter-1 | ch.21, title |
 | you-are-that | own | catchphrase | the-closest-thing | ch.6 |
+| zachariah-reduced-to-charades | own | joke | family | ch.4 |
