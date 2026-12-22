@@ -1,10 +1,10 @@
 # The Week That Never Ended: notes
 
 Base: World English Bible (`web`, Gen 1-11) and Pickthall (`quran-pickthall`, 71 and 11:25-49).
-Not a translation of either: every chapter is rewritten in the charter voice. Pass 1 (draft). Token cost: not known.
+Not a translation of either: every chapter is rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
 
 ## Shape
-13 chapters, 119 verses, about 21 KB (about half the slice). Order: Gen 1-4, 5, 6, the Quran's Noah, the flood, after it, Babel.
+13 chapters, 122 verses, about 24 KB (about half the slice). Order: Gen 1-4, 5, 6, the Quran's Noah, the flood, after it, Babel.
 
 ## Merged
 - The two Noah tellings: Genesis carpentry (ch. 8), Quran preaching (ch. 9), the oven and the deep together (ch. 10),
@@ -23,11 +23,17 @@ Not a translation of either: every chapter is rewritten in the charter voice. Pa
 
 ## Added
 - Day seven never closes (title and ch. 2); Methuselah 187+182+600=969 (ch. 7); flood as the week run backwards.
-- Echo: seventy times seven (ch. 7), unnamed teacher.
+- Ch. 7: Lamech sings revenge to wives who did not ask; mercy needs no audience.
 
-## Open for pass 2
-- Check that a flood sent by God reads as grief, not endorsement.
-- Seventy-times-seven echo may collide with a Gospel book.
+## Pass 2
+- Flood as grief: ch. 10 adds "nobody in it cheers"; ch. 11 adds Q11:48's peace on landing and says the water fixed
+  nothing; never-again is the promise, not more water. Lamech's "comfort from the cursed ground" (5:29) now pays off
+  at 8:21 (ch. 7, 11). Q11:46 rendered gently, no "not of thy household".
+- Seventy times seven (Carpenter 2 owns it) replaced. Cain's "YES" beat (Other Hands ch. 23) replaced: God answers
+  with the ground. "Keeps me up" lines cut (sleepless-narrator is retired). "Relay" wording dropped (book title).
+- Ch. 4: extra "do not touch" rule no longer pinned on the woman; ch. 12 restores the meat permission (9:3).
+- Q71 overlaps Oaths ch. 5 (fingers in ears); different joke kept, leave for final pass to check.
+- Open for final: tighten ch. 9 (long), rhythm of the new ch. 10-11 verses.
 
 ## Ledger
 echo | seventh-day-has-no-evening | title, ch.2, 13 | own

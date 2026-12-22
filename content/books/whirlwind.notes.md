@@ -1,4 +1,4 @@
-# Out of the Whirlwind (book 12) — pass 1 notes
+# Out of the Whirlwind (book 12) — notes
 
 Source: `build/slices/b12-whirlwind.txt` (Job, WEB, public domain). 25 chapters, about 6,200 words (~31% of the slice).
 
@@ -17,12 +17,21 @@ Source: `build/slices/b12-whirlwind.txt` (Job, WEB, public domain). 25 chapters,
 
 ## Self-harm handling
 - Ch.3 cuts 7:15-16 ("strangling", "I loathe my life"), 6:8-9 and 3:21-22 (longing and digging for death).
-- Ch.3 frames the curse as grief and adds a plain "tell a living person" aside; ch.25 answers it.
+- Ch.3 frames the curse as grief and adds a short "say it to someone alive" aside; ch.25 answers it with days.
 
-## For revision / owner check
-- Ch.1-2: God permits the deaths of Job's children and servants (not commands). Kept, with the discomfort named.
-- Kept 3:11-19 (why didn't I die at birth) in softened form; confirm the level is right.
+## Owner check
+- Kept 3:11-19 (why wasn't I born dead) softened, framed as grief; confirm the level is right.
 - Cut 31:10 (wife given to others) and 30:1-8 (contempt for the destitute).
+
+## Pass 2
+- Deaths permitted, not commanded, and never endorsed: ch.1 v10 says no one in the book defends the wager;
+  ch.2 adds 2:3 "ruining him for no reason" (God's own words); ch.25 v8-9 notes God never mentions the wager,
+  the Accuser is absent from the ending, and Job's faith answers his question without excusing it.
+- Ch.3: "eyelids of the morning" restored (3:9) so the ch.23 echo lands; aside rewritten to name grief, the
+  WHY as still-talking, and a plain natural pointer (friend, doctor, crisis line) tied to the seven days.
+- Protest strengthened: 9:23 (he laughs at the innocent) in ch.7, 30:21 (you turned cruel) in ch.17.
+- Cosmic peak: ch.21 echoes Job's own stars from ch.7; ch.23 adds 41:11 against ch.1's "is it all wages?".
+- Ch.25 adds a line refusing prosperity reading (no promise the camels come back).
 
 ## Ledger
 joke | god-brings-up-the-ostrich | ch.17, 22 | own

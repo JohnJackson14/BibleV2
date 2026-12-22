@@ -1,4 +1,4 @@
-# The Book of Yelling Upward (book 13, Songs I) — pass 1 draft
+# The Book of Yelling Upward (book 13, Songs I) — pass 2 revision
 
 Source: World English Bible, Psalms 1–72 (public domain). Cost: not recorded.
 
@@ -21,10 +21,19 @@ Psalms 2, 3, 5, 7, 9, 11, 17, 20, 21, 25, 26, 28, 33, 35, 38, 45, 47, 48, 52, 54
 - Echoes: Mark 15:34 (ch. 12), Matthew 5:5 (ch. 22).
 
 ## Open
-- Songs II should pick a matching title and not reuse the "Selah" gag more than once.
-- Ch. 16 "seven voices" checked against the source (seven in Psalm 29).
+- None. Checked: seven "voice of the Lord" in Ps 29; four "how long" in Ps 13:1–2; Ps 14 = Ps 53.
+
+## Pass 2
+- Selah gag now once (ch. 23); ch. 28 line cut. Songs II ch. 38 calls back to it.
+- De-duplicated with Songs II: tent-flap sky (ch. 10), four o'clock (ch. 35), "tell a living
+  person" (ch. 26), "it's in the holy book" (ch. 17, 23), "said twice" gags (ch. 15, 36, 39).
+- Fidelity: ch. 11 v8 is presumptuous sins (inner), not proud people; ch. 31 names Bathsheba, Uriah.
+- Added back strong lines: 12:8 (ch. 6), 24:4 (ch. 14), 31:5 with Luke 23:46 (ch. 18),
+  37:4–5 "roll it" (ch. 22), 46:7 God of Jacob (ch. 28), 49:20 (ch. 29).
+- Ch. 39 ends by handing over to Songs II ("singing anyway").
+- Hard limits re-checked: every enemy prayer aimed inward; no people or nation targeted.
 
 ## Ledger
-joke | selah-vote-for-breathe | ch.23, 28 | shared
+joke | selah-vote-for-breathe | ch.23 | shared
 image | gods-cart-drops-things | ch.36 | own
 image | the-friend-on-the-edge-while-you-drown | ch.26 | own

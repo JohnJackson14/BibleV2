@@ -119,7 +119,7 @@ None.
 | rizpah-keeps-the-birds-off | own | image | crown | ch.16 |
 | said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 22 and title |
 | sandwich-inside-the-vapor | own | image | three-moods | ch.14, the Preacher hands you lunch inside the vapor |
-| selah-vote-for-breathe | shared | joke | songs-1 | ch.23, 28 |
+| selah-vote-for-breathe | shared | joke | songs-1 | ch.23 |
 | selah-vote-for-breathe | shared | joke | songs-2 | ch.38 |
 | seven-rooms-one-breath | own | number | the-seven-rooms | whole book |
 | seven-thunders-we-do-not-get | own | joke | last-pictures | ch.15 |

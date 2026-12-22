@@ -19,10 +19,17 @@ Base: World English Bible (Mark 1:1-8:26 spine; Matthew 1-2, 5-7, 13; Luke 1-2, 
 - Divorce verse no longer blames the woman. Legion's self-harm has no method. Mary's labour cry softened.
 - Judgment and fire turned inward. Mary's (Q19) words and the infant's speech kept close and unmocked.
 
-## Open for revision
-- Quran voice for the infant Jesus beside the Gospel voice: check it reads as intended.
-- Syrophoenician exchange kept hard; check framing.
-- "Bread of life" image in ch.6 borrows from John (book 24); confirm no clash.
+## Pass 2
+- Infant's speech (Q19): restored "not proud", "Such was Jesus, son of Mary", and Mary as "sister of Aaron"
+  (Miriam/Maryam echo). New bracket sets "servant" beside the river's "Son" without ruling between them.
+  Muhammad absent; nothing in the window joked about.
+- Syrophoenician: "children" named as Israel, loved; "little dogs" kept hard; she wins and he is delighted;
+  new bracket: children still fed first, table bigger, both.
+- Ch.6 "bread of life" cut (The Word owns it); the trough now points at the feeding stories.
+- Jewish-warmth fixes: new wine is not old faith vs new (ch.14); Elijah/Elisha as his own scriptures (ch.16);
+  Pharisee/Herod yeast turned on the reader's shelf (ch.28). "Fetus" now "not even born yet" (ch.3).
+- Ch.24 Samaritan gets Jesus's "moved in his guts" verb, flagged; ch.25 reworded to avoid a third repeat.
+- 28 chapters, 265 verses. Nothing open for the final pass beyond rhythm.
 
 ## Ledger
 image | yeast-already-in | ch.21, title | own

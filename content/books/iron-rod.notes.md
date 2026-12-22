@@ -1,4 +1,4 @@
-# The Handrail (book 30, pass 1 draft)
+# The Handrail (book 30, pass 2 revision)
 
 Source: `mormon-lds`, 1 Nephi. Nephi narrates in the charter voice; names kept.
 
@@ -19,6 +19,15 @@ Source: `mormon-lds`, 1 Nephi. Nephi narrates in the charter voice; names kept.
 ## Added
 - Running refrain "And my father dwelt in a tent" (from 2:15).
 - Laman looking at Nephi's wrist and Lemuel planting (reconciliation, deliberately partial).
+
+## Pass 2
+- Hard limits checked: no skin/curse language or inversion; no "great church"; Laban refusal intact (God never
+  urges the killing; the "clever voice" is Nephi's own); sword stays with Laban, matching No Room on the Metal.
+- Laban details kept: the cloak swap and keys read plausibly for a drunk man at night. Payment line fixed (Laban
+  overpaid himself; "with interest" was backwards). Zoram's free choice now names the risk (he could wake the city).
+- Reconciliation: ch.15 ends "It was a season", so the partial peace reads as intended and 2 Nephi's split follows.
+- Added a three-days pattern aside (ch.15); de-duplicated "insufferable" (ch.11). Skipped Q3:103 "rope of God"
+  echo for the rod: Family already uses it.
 
 ## Ledger
 joke | my-father-dwelt-in-a-tent | refrain, ch.2, 8, 11, 16 | own
