@@ -1,0 +1,26 @@
+# Short Books, Loud People: notes (pass 1, draft)
+
+Source: `web` minor prophets without Obadiah and Nahum (slice b21, 970 verses). One chapter per prophet.
+
+## Cut
+- All oracles against nations, cities of other peoples, and war on them (Amos 1-2, Joel 3, Zeph 2, Zech 9, 12, 14,
+  Micah 5, Mal 1:2-4). Amos keeps only the rhetorical trap, aimed at the reader, with no names.
+- Hosea: all punishment imagery against the wife (ch.2), dead children and infants, sexual slurs.
+- Threats of exile, sword and plague; Zech 11 and 13 violence; Mal 2:3, 2:11-12.
+
+## Changed or added
+- Hosea: Gomer is a person with reasons; the silver pays a debt, and he asks her to stay (promise runs both ways).
+- Jonah kept nearly whole; his death wish carries a one-line "tell a living person".
+- "Justice roll down like waters" follows the familiar wording, not WEB's "like rivers".
+- Cross-links: Micah's vine / Zechariah's neighbor; Haggai's soup / Zechariah's holy pots.
+- Haggai's touch riddle gets a wash-your-hands aside. Mal 4 reordered so the book ends on the turned hearts.
+
+## Open for pass 2
+- Malachi 4:3 ("tread the wicked") cut; Mal 4:1 turned inward ("everything proud in you").
+- Zech 11:13 (thirty pieces) left as a forward echo; check it against the Carpenter and Word books.
+- Hosea's marriage command: check the gentler framing holds.
+
+## Ledger
+image | holy-soup-pot | Zechariah, the dented saucepan answers Haggai's soup | own
+joke | unflipped-pancake | Hosea, check your other side | own
+joke | you-are-nodding | Amos, the circle of neighbors ends on your foot | own

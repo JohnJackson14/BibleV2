@@ -1,0 +1,25 @@
+# Comfort, Comfort (I Said It Twice): notes (pass 1, draft)
+
+Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 22 chapters. Pairs with `burning-coal`.
+
+## Cut
+- Sexual shaming and vengeance on Babylon (47:2-3); "eat their own flesh" (49:26); the sexual insults of 57:3-9.
+- Nations as ransom (43:3-4), in chains (45:14), subjected or destroyed (54:3, 60:10-12, 60:14, 61:5-6).
+- Killing by God: the winepress (63:1-6), 65:12 and 65:15, 66:15-17, the corpses (66:24).
+- "Day of vengeance" (61:2), repaying adversaries (59:17-18), most repeated court scenes of 41, 43-46, 48.
+
+## Changed or added
+- Servant passages: 42 and 49 keep "Israel my servant"; ch.4 and ch.11 list readings without ranking them;
+  "light for the nations" adds to Israel and takes nothing away. The last page names Israel as still here.
+- All rebuke is aimed at "you" and the narrator.
+- Care lines: river (ch.5), leaving someone who hurts you (ch.10), drink (ch.14), fasting and health (ch.15).
+- Added: 61's garland/ashes letters (pe'er/efer), Luke 4 reading of 61, the seven Sabbaths of consolation.
+
+## Open for pass 2
+- Check the added claims: nachamu, pe'er/efer, seven haftarot after the Ninth of Av.
+- "Truth ... help her up" and the Sabbath line are short; 59 could be merged into 58.
+
+## Ledger
+joke | said-twice-because-the-first-bounces-off | ch.1, 14, 22 and title | own
+joke | the-god-is-brother-to-your-toast | ch.6, the other half of the log | own
+image | ashes-rearranged-into-a-garland | ch.18, pe'er and efer | own
