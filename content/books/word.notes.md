@@ -1,7 +1,5 @@
 # The Book of the Word That Moved In (pass 3 final)
-
 Base: John (`web`), from `build/slices/b24-word.txt`. 21 source chapters became 23.
-
 ## Changes
 - Kept: prologue, all seven signs, the "I am" sayings, the well, the towel, "love one another", the prayer
   for unity, garden tomb, Thomas, breakfast. New thread: Come and See, Nicodemus, two charcoal fires, the gardener.
@@ -23,7 +21,7 @@ Base: John (`web`), from `build/slices/b24-word.txt`. 21 source chapters became 
 - 12:6 (ch.13:3): dropped Judas "holding the money bag" (Judas-and-money trope); the objection is aimed at the reader.
 - 1:13 (ch.1:7): "not by bloodline" now adds that nobody is kept out by it either. 11:19 mourners: "his people", shiva.
 - 14:6 kept in his cadence ("Nobody comes to the Father except...") but the gate is love, not a membership; tied to
-  "many homes" and told not to throw it at anybody. Fits a set that sits beside the Quran, Gita and Tao.
+  "many homes" and told not to throw it at anybody. Fits a set that sits beside the Gita and Tao.
 - Feet: Jesus' "wash one another's feet" said once, never as a refrain; 13:14 no longer says "washed your feet". No collision.
 - 153: the catch and the counting stay (ch.23:2), no number. Small fixes: "Nine words" (ch.8:4), ch.9:8 aside.
 - Open for Fable: none. Token cost: not known.
@@ -35,6 +33,11 @@ Base: John (`web`), from `build/slices/b24-word.txt`. 21 source chapters became 
 - 9:10 "the Name from the thornbush" became "the Name Moses was given": burning-bush is a retired echo in the ledger.
 - 14:8 "And it was night. Three little words" was four words; now "It was night. Three words". 19:9 calls back "burn the chart".
 - Counts: 23 chapters, 208 verses, about 6,640 words (32% of the slice). Nothing open.
+
+## Tone pass
+- 73 verses said straight, no jokes or comic images (coffee, emails, receipts, clipboard, "Kevin", split times); caps,
+  brackets, teachings kept. "God" throughout; "Lord" only for Jesus. No material from the excluded book (0005).
+- All hard-limit fixes kept (1:7, 1:9, 4:3, 6:6 "people in charge", 7:8, 11:8, 12:3, 13:3, 19:9, 20:1, 20:9).
 
 ## Ledger
 image | the-gardener-says-your-name | ch.16, 21 | own

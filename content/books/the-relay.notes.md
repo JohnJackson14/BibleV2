@@ -5,24 +5,13 @@ Fathers) was used: the 74-passage Sefaria selection, plus a few famous Avot line
 Righteous, Shammai, Gamliel, Tarfon), reworked from the wider text. Not a translation: every verse is rewritten.
 
 ## Shape
-- 13 chapters, 58 verses, each titled. Source order loosely followed (chain, then sayings by theme).
-- Frame: the chain of transmission (Moshe -> Yehoshua -> Elders -> Prophets -> Great Assembly -> ...) is the
-  pattern bit; ch. 1 traces it, ch. 13 hands the lamp to the reader.
-
-## Kept (reworked)
-- The chain, Shimon's three legs, Hillel's three questions, Shammai's cheerful face, silence and doing (chs. 1-4).
-- Sponge/funnel/strainer/sieve, four learners, four givers (ch. 5); Ben Zoma, Ben Azai, the jug (ch. 6).
-- Love that depends on nothing; argument for heaven's sake (ch. 9); the tens (ch. 10); Ben Teima's staircase,
-  Bag Bag and Hey Hey (ch. 11); "do not make it a crown" and Tarfon's unfinished work (ch. 12).
-
-## Cut
-- About 40% of passages: temple and ritual detail, the ten temple miracles, seven punishments, "world to come"
-  bookkeeping, the shopkeeper-and-ledger passage, proof-text chains, Bilaam vs Abraham, "bread with salt",
-  and anything built on material gain, so nothing reads as a money trope.
-
-## Added
-- Reader-facing frame (ch. 13: the chain does not end; write down your own teachers); the "mouths"
-  observation (ch. 10); bracketed asides throughout.
+- 13 chapters, 58 verses, each titled; source order loosely followed. Frame: the chain of transmission
+  (Moshe -> Yehoshua -> Elders -> Prophets -> Great Assembly -> ...); ch. 1 traces it, ch. 13 hands the lamp on.
+- Kept (reworked): the chain, three legs, Hillel's questions, Shammai's cheerful face, the four kitchen tools,
+  learners and givers, Ben Zoma, the jug, love and argument for God's sake, the tens, Ben Teima's staircase,
+  Bag Bag and Hey Hey, "do not make it a crown", Tarfon. Added: ch. 13 reader frame, the "mouths" (ch. 10).
+- Cut (~40%): temple and ritual detail, punishments, "world to come" bookkeeping, the shopkeeper-and-ledger
+  passage, proof-text chains, Bilaam vs Abraham, anything built on material gain (no money trope).
 
 ## Hard-limit check
 - Rabbis treated with affection; no mockery of Jews, Judaism or any group; no money, power or secrecy tropes.
@@ -30,24 +19,26 @@ Righteous, Shammai, Gamliel, Tarfon), reworked from the wider text. Not a transl
 
 ## Pass 2 (Opus)
 - 13:1 chain order is poetic, not historical, and says so. Akiva added (7:6) so his name in the chain is earned.
-- Ch. 7 punched up; ch. 10 gains Eliezer ben Chisma's "condiments of wisdom" (the book laughs at itself).
+- Ch. 7 sharpened; ch. 10 gains Eliezer ben Chisma's "condiments of wisdom" (a warning inside the count).
 - Restored "not study but doing is the main thing" (4:4); Chanina's title fixed (7:5); Shmuel the Younger added (9:4).
 - Echoes: Hillel and Shammai named in 9:2; 4:2 nods to the-one-thread. Avoided repeats of "secretly one
   answer" and "I will wait" (used in other books).
 
 ## Pass 3 (Fable)
-- Chs. 2, 5, 8 rewritten to rave rather than explain (three-legged stool test, FOUR AND FOUR AND FOUR,
-  the countdown to ONE, "it does not deliver"). No structural change: still 13 chapters, 58 verses.
-- Fixed 5:2: the sieve dropped the fine flour yet "kept the right half"; it now keeps it. Token cost: not known.
-- 11:1 and 13:1 tightened; rhythm trims in chs. 3, 6, 11, 12. 4:2 quotes the-one-thread exactly ("a slow tongue and a
-  fast pair of hands") without reusing its "never met" line.
-- Hard limits rechecked. 5:4 no longer labels any giver "wicked" or "stingy"; 12:1 drops "fortune"; 10:1 drops
-  reward/punishment bookkeeping; 9:1 calls Amnon's act wanting, not love. No group is a target anywhere.
+- Chs. 2, 5, 8 rewritten to rave rather than explain (FOUR AND FOUR AND FOUR, the countdown to ONE,
+  "it does not deliver"); sieve fixed to keep the fine flour; 4:2 quotes the-one-thread ("a slow tongue and a
+  fast pair of hands"). Hard limits rechecked: no giver labelled "wicked"; 9:1 calls Amnon's act wanting, not love.
+
+## Tone pass
+- Jokes cut and said straight: stool test, invoice, interior design, sock, packaging, waving, smiling mirror,
+  road crews, 3 a.m. bag, clock, loophole, vegetables, flag, kitchen table, "wildfire with manners".
+- God named "God": the Maker, the Mystery, "Something Else", "for the sake of heaven"; 8:1 presence is God's.
+- No Quran material found or added (decision 0005). Teachings, chain and hard-limit fixes unchanged.
 
 ## Ledger
 image | chain-of-hands-and-the-lamp | ch.1, 13 | own
-joke | sponge-funnel-strainer-sieve | ch.5 | own
-joke | four-and-four-and-four | ch.5 | own
+image | sponge-funnel-strainer-sieve | ch.5 | own
+number | four-and-four-and-four | ch.5 | own
 number | the-countdown-of-tens | ch.10 | own
-joke | the-three-legged-stool-test | ch.2 | own
+joke | the-three-legged-stool-test | ch.2 | retired
 catchphrase | it-does-not-deliver | ch.8 | own

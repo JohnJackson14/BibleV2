@@ -1,7 +1,7 @@
 # Deeds in a Jar, Mercy Every Morning: notes (pass 3)
 
-Source: `web` Jeremiah 30-45 and Lamentations (slice b19). Source order kept; continues *Fire in the Bones,
-Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentations: 3:22-23.
+Source: `web` Jeremiah 30-45 and Lamentations (slice b19). Source order kept; continues the first book of the
+weeping prophet. Center of the book: the field (ch.4); center of Lamentations: 3:22-23.
 
 ## Cut
 - LAM cannibalism (2:20b, 4:10); skin descriptions (4:7-8, 5:10); 5:11; Sodom and Edom lines (4:6, 4:21-22).
@@ -25,18 +25,21 @@ Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentatio
   39:3 (officers in the gate), 40:1 (chains off at Ramah, tied to Rachel), 40:9-10, 40:14-16, 41:8 (field stores).
 - Added back: 31:13 and 31:25 (ch.2), 36:10 Gemariah son of Shaphan (8), 37:18-20 (9), 42:20 (14), 44:28 (15).
 - Josiah (2 Kings 22) kept as a one-line allusion, now "tore his clothes", matching Long Fall ch.22 and its Shaphan.
-- Fixed: 32:17-25 is eight verses, not "twenty-some". "Brochure" (Weeping I joke) replaced. Both help notes reworded
-  away from Weeping I's doctor and crisis-line phrasing. "Cake recipe" jab dropped so the joke is not on a tradition.
-- For the final pass: ch.13 v8 and ch.12 v9 lean on the same "this book keeps a pattern" move; pick rhythm.
+- Fixed: 32:17-25 is eight verses. Help notes reworded away from Weeping I's phrasing. "Cake recipe" jab dropped.
 
 ## Pass 3
 - Pattern move kept at ch.12 v9 (Ramah); ch.13 v8 cut to "A FIELD. Again."
 - Ending now "check the window" (echoes ch.3 v12; steps clear of retired close-the-book-go-outside).
-- Clarity: ch.8 v5 says who offers the chair (36:14-15); ch.21 v9 no longer claims a promise the text lacks;
-  ch.5 v1, 6 v1 (second "lunch"), 14 v9, 17 v3, 2 v15 tightened.
+- Clarity: ch.8 v5 names who offers the chair (36:14-15); ch.21 v9 claims no promise the text lacks.
 - Hard limits re-read whole: nothing new found. No structure changed; 21 chapters.
+
+## Tone pass
+- Decision 0004: comic asides cut and said straight (bus, receipts, dentist, professor, buyer's remorse, lunch,
+  wet towels, campers, sequel, hospital chapel, peace-peace department, laundry, invoice, Tuesday, "Ouch").
+- God is "God" throughout ("my lord the king" kept: human address). Decision 0005: nothing to cut. Title,
+  teachings, care lines and hard-limit cuts unchanged.
 
 ## Ledger
 number | seventeen-shekels-is-not-free | ch.4 | own
-joke | fact-checking-with-a-stove | ch.8 | own
+joke | fact-checking-with-a-stove | ch.8 | retired
 image | love-lowers-padding | ch.10, rags under the armpits | own

@@ -1,4 +1,4 @@
-# Full of Eyes (Wheels and All): notes (pass 3, final)
+# Full of Eyes: notes (pass 3, final)
 
 Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source; 21 chapters.
 
@@ -22,21 +22,24 @@ Source: `web` Ezekiel 1-24, 33-37, 47:1-12 (slice b20). Order follows the source
 ## Pass 2
 - Hard limits rechecked verse by verse: EZE 16, 23 absent; no executioners, no killing credited to God; judgment inward
   (ch.13 aside: a family telling its own story against itself). "Tel Aviv" (WEB 3:15) spelled Tel-abib.
-- Pelatiah (ch.8): dies, cause not stated; his name ("the Lord rescues") sharpens Ezekiel's plea; no enjoying a fall.
+- Pelatiah (ch.8): dies, cause not stated; his name ("God rescues") sharpens Ezekiel's plea; no enjoying a fall.
 - Cauldron (ch.14): their own "we are the meat" proverb set on the stove; the fire is for the rust, like the furnace.
 - Wife (ch.15): two verses added; unnamed but a person, the same "delight" words as the temple; no blaming God.
 - 430 (ch.4): marked as the narrator's sum, read as years of waiting (Way Out uses back wages), so the two differ.
-- Ledger fix: "turn twice in case it bounced off" (ch.16) collided with Comfort's own item; now a shouted name.
 - Added "sat where they sat" (3:15); ch.5 "four" trimmed so ch.19's payoff lands; ch.21 "the salt sea" not "dead sea".
 - ~36% of slice, 21 chapters, 286 verses.
 
 ## Pass 3
-- Read through aloud; voice and structure left alone. Nine small tightenings, nothing cut or added: 21 chapters, 286 verses.
-- ch.1 "nine hundred miles" is now "hundreds of miles" (matches ch.14); ch.1 v17 broken sentence repaired.
-- Trimmed repeats in ch.7 v2, ch.8 v11, ch.14 v10; word order in ch.6 v1, ch.16 v1.
+- Read aloud; nine small tightenings (ch.1, 6, 7, 8, 14, 16), nothing cut or added: 21 chapters, 286 verses.
 - Hard limits rechecked: nothing aimed at a group, no killing credited to God, care asides intact (ch.3, 4, 12, 15).
+
+## Tone pass
+- Title made straight: "Full of Eyes". God is "God" throughout (was Lord, Lord GOD, the Almighty).
+- Comic asides said straight: date (ch.1), scroll and bus stop (ch.2), Tuesdays (ch.3), lunch (ch.4), settings menu
+  (ch.5), "Sir" and phone (ch.6), job posting, receipt, sponge (ch.14), couch (ch.16), casseroles and exam (ch.19).
+- Teachings, care asides and hard-limit fixes kept; 21 chapters, 286 verses. No Quran material (checked).
 
 ## Ledger
 image | the-wheels-face-down-eye | ch.1, 21: the part on the ground is looking | own
-joke | lord-you-know-best-exam-answer | ch.19 | own
+joke | lord-you-know-best-exam-answer | ch.19 | retired
 image | the-slow-exit-hoping-to-hear-your-name | ch.7, the glory at the doorstep | own

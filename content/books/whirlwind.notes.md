@@ -4,7 +4,6 @@ Source: `build/slices/b12-whirlwind.txt` (Job, WEB, public domain). 25 chapters,
 
 ## Shape
 1-2 wager and silence; 3 the curse of the day; 4-18 the debate; 19 Elihu; 20-23 the whirlwind; 24-25 ending.
-
 ## Cut and merged
 - Friends: one best argument each (Eliphaz night spirit ch.4, Bildad ask the elders ch.6, Zophar depth of God ch.8).
   Round two (ch.15, 18, 20) is one line each inside ch.11. Eliphaz's invented charges (ch.22) kept as ch.14.
@@ -31,14 +30,16 @@ Source: `build/slices/b12-whirlwind.txt` (Job, WEB, public domain). 25 chapters,
 - Ch.25 adds a line refusing prosperity reading (no promise the camels come back).
 
 ## Pass 3
-- 3:11-19 decided: the level stays. Never-born wish and death-as-rest kept (the grief is the book's subject and
-  God calls it rightly spoken); no restored longing-for-death lines, no method, no plan. The ch.3 aside now says
-  outright that he is wrong about the only rest left; ch.20, 23 and 25 answer it with mornings and days.
-- Ch.3 "answer him" → "talk back" (ch.24 says he was not answered); ch.1 v10 trimmed; ch.18 v9 fragment closed;
-  ch.21 v8 no longer cites a chapter number that fits only this book; ch.23 v10 names Leviathan.
-- Hard limits re-read verse by verse: nothing further to cut. Ledger checked: no collisions.
+- 3:11-19 kept: never-born wish and death-as-rest stay (God calls it rightly spoken); no longing-for-death lines,
+  no method, no plan. Ch.3 aside says he is wrong about the only rest left; ch.20, 23, 25 answer with mornings.
+- Small fixes: ch.3 "talk back", ch.1 v10 trim, ch.18 v9, ch.21 v8, ch.23 v10 names Leviathan. Hard limits re-read.
+
+## Tone pass
+- Comic asides said straight (casserole, press office, ten out of ten, by lunch, keep the change, invoice, "SO old",
+  late storm, Bildad out of material). God is "God" throughout (LORD, the Lord, the Almighty replaced).
+- No Quran material found; the ostrich ledger entry is now an image.
 
 ## Ledger
-joke | god-brings-up-the-ostrich | ch.17, 22 | own
+image | god-brings-up-the-ostrich | ch.17, 22 | own
 number | camels-double-children-do-not | ch.25 | own
 image | it-rains-where-nobody-lives | ch.21 | own

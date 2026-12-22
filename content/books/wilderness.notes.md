@@ -32,12 +32,14 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revis
 
 ## Pass 3 (Fable final)
 - 14 verses tightened, none added or cut (201). Ch.7 v6 lament shortened; repeated "read that again" and "not tolerate" thinned.
-- Ch.12 v1 aside reworded: plainer, sends the reader to the untouched book. Ch.16 v12 "the old book" became "where it stands" (nothing is replaced).
 - Boaz pointer kept; In-Between ch. on Ruth picks up "redeemer" and "from the wilderness". Now "further on", not "a few books along".
-- Facts fixed: cucumbers are "a year out" (not three months); Moses at the sisters' door has carried the law forty years (not "fresh").
 - Hard limits re-read: no death is commanded or celebrated; threats are argued down and marked as never carried out.
+
+## Tone pass
+- 56 verses rewritten straight (decision 0004): campsites, mum, special hat, boots off, laundry, cookbook, "fee enclosed", the sword/donkey gags, beef, ticket booth and other comic asides cut; each insight kept, said plainly.
+- God is "God" throughout (LORD, Lord of lords and "The Rock" as a name replaced). No Quran material found or added (0005).
 
 ## Ledger
 number | eleven-days-forty-years | title, ch.1 | own
-joke | balaam-loses-argument-to-donkey | ch.9 | own
+joke | balaam-loses-argument-to-donkey | ch.9 | retired
 image | grasshoppers-in-your-own-eyes | ch.6 | own
