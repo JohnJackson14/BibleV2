@@ -1,7 +1,7 @@
-# Play, Vapor, Fire: notes (pass 1 draft, pass 2 revision)
+# Play, Vapor, Fire: notes (pass 1 draft, pass 2 revision, pass 3 final)
 
 Source: `web` Proverbs, Ecclesiastes, Song of Songs (slice b15, 1254 lines). One book, three movements:
-wisdom (ch.1-14), vapor (ch.15-24), love (ch.25-29). 387 verses (31% of the slice).
+wisdom (ch.1-14), vapor (ch.15-24), love (ch.25-29). 383 verses (31% of the slice).
 
 ## Cut
 - Proverbs: every "rod", beating and flogging line (10:13, 13:24, 14:3, 19:25, 19:29, 20:30, 22:15, 23:13-14,
@@ -33,8 +33,11 @@ wisdom (ch.1-14), vapor (ch.15-24), love (ch.25-29). 387 verses (31% of the slic
   Nobody Holds the Wind; Dead Flies and a Blunt Ax. Existing chapters filled out from the slice.
 - Resolved: length; 8:6 reading. Fixed: "there was never a wall" (too close to `there-was-never-any-distance`),
   the second corkboard joke, "eleven chapters" count, ch.29 order (8:4 before 8:5).
-- For pass 3: rhythm in the long sayings chapters (ch.6, 7, 11 run 19-21 verses); Agur's "do not add to his
-  words" aside (ch.13) is a deliberate charter disclaimer, keep or tighten.
+
+## Pass 3
+- Rhythm: ch.6, 7, 11 now 19 verses each (twin sayings merged, two cut, riches line moved to ch.7). 387 → 383.
+- Ch.13 aside kept as the charter disclaimer, three sentences. Fixed doubled "laughs at the days to come" (ch.14),
+  "eleven chapters" → eighteen (ch.19), ch.3 "asked again", 18:5; two "that is the whole X" reworded. Limits clean.
 
 ## Ledger
 echo | wisdom-was-playing | ch.4, Lady Wisdom at play before the mountains | own

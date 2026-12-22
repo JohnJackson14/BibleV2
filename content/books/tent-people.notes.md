@@ -1,15 +1,13 @@
 # The Tent That Laughed: notes
 
-Base: World English Bible (`web`, Gen 12-36). Not a translation: every chapter is rewritten in the charter voice.
-Pass 1 (draft), pass 2 (revision). Token cost: not known.
+Base: World English Bible (`web`, Gen 12-36). Not a translation: rewritten in the charter voice. Passes 1-3 done.
 
 ## Shape
-24 chapters, 213 verses, about 36 KB of text (about 37% of the slice). Source order kept. Continues from the end of
+24 chapters, 214 verses, about 36 KB of text (about 37% of the slice). Source order kept. Continues from the end of
 The Week That Never Ended (Abram leaves Haran).
 
 ## Merged
-- Gen 12-13 openings; 15; 17; 21's two halves of Hagar; 24; 29-31.
-- Genealogies (22:20-24, 25:1-18, 36) into a few verses.
+- Gen 12-13 openings; 15; 17; 21's two halves of Hagar; 24; 29-31; genealogies (22:20-24, 25:1-18, 36) into a few verses.
 
 ## Cut
 - Curses (12:3b, 27:29b), "cut off" for the uncircumcised, enslaved "bought with money" lines, the land borders
@@ -22,8 +20,7 @@ The Week That Never Ended (Abram leaves Haran).
 - Dinah (ch. 22): the massacre is revenge with no divine order; her silence is named.
 
 ## Added
-- Hagar running seven times between two hills (Islamic tradition, credited as "the other telling").
-- Yaakov / Yabbok / ye'avek wordplay; Isaac settling at Hagar's well; two sets of brothers at two graves.
+- Hagar running seven times between two hills (Islamic tradition, credited as "the other telling"); Yaakov / Yabbok / ye'avek wordplay; Isaac settling at Hagar's well; two sets of brothers at two graves.
 
 ## Pass 2
 - Hard limits re-checked verse by verse: no curses, no killing credited to God, binding framed as horror then relief.
@@ -34,7 +31,13 @@ The Week That Never Ended (Abram leaves Haran).
 - Goats: one plain mention (ch.16); "goat smell" refrain cut from ch.17 so Dreamer's goat-blood coat stands alone.
 - Added Esau's "rightly named Heel-Grabber" (27:36) and the Fear of Isaac oath (31:42, 53) as the binding's echo.
 - Ch.1 opener trimmed to avoid repeating First Week's ending; "chief Omar" swapped for Gatam; "one by one"
-  (Visit's) changed to "name by name". For the final pass: rhythm of ch.22 and the ch.10 bracket.
+  (Visit's) changed to "name by name".
+
+## Pass 3
+- Ch.10: the Ishmael bracket moved from v4 to v13, after the ram and Hagar's word, so the climb runs unbroken.
+- Ch.22: verses re-cut (blame refusal joins v2, name alone in v3, "No God told them to" its own verse), ends on the
+  quiet line. Fixed 12:6 ("I will go" was miscounted), 18:3, 19:4; dropped a "that is the whole" echo (6:3, retired).
+- Hard limits re-read: nothing new. Small tightenings in ch.1, 4, 5, 9, 12, 15, 20, 23.
 
 ## Ledger
 image | hagar-names-god-first | ch.4, 9, 12 | own

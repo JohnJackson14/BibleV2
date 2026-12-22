@@ -1,7 +1,7 @@
 # Eleven Days: notes
 
 Base: World English Bible (`web`): Lev 19, 25; Num 11-14, 16-17, 20-24, 27:1-11; Deut 1-11, 15, 24:14-22, 30-34.
-Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
+Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision), pass 3 (final). Token cost: not known.
 
 ## Shape and merges
 - 17 chapters. Order: Deut 1 as frame, Lev 19, Lev 25, Numbers in order, Deut 4-34.
@@ -30,9 +30,12 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revis
 - Way Out overlaps removed: covet line now "anyone in it", Sabbath-donkey joke and "what will Egypt say" dropped,
   manna not "nameless bread". Hillel's "the rest is commentary" avoided (Charioteer's).
 
-## Open for final pass
-- Ch.12 4:2 aside ("this book is not that book") and Boaz redeemer pointer: check tone and that In-Between keeps "redeemer".
-- Ch.7 v6 is long; tighten. Deut 32:39 and vengeance verses stay cut.
+## Pass 3 (Fable final)
+- 14 verses tightened, none added or cut (201). Ch.7 v6 lament shortened; repeated "read that again" and "not tolerate" thinned.
+- Ch.12 v1 aside reworded: plainer, sends the reader to the untouched book. Ch.16 v12 "the old book" became "where it stands" (nothing is replaced).
+- Boaz pointer kept; In-Between ch. on Ruth picks up "redeemer" and "from the wilderness". Now "further on", not "a few books along".
+- Facts fixed: cucumbers are "a year out" (not three months); Moses at the sisters' door has carried the law forty years (not "fresh").
+- Hard limits re-read: no death is commanded or celebrated; threats are argued down and marked as never carried out.
 
 ## Ledger
 number | eleven-days-forty-years | title, ch.1 | own

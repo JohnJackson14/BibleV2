@@ -1,4 +1,4 @@
-# Are We Not All Beggars (book 32, pass 2)
+# Are We Not All Beggars (book 32, pass 3)
 
 Source: `mormon-lds`, Mosiah 1-29 (slice has no Mosiah 14). Margin lines (Words of Mormon, Alma 1) not used.
 
@@ -26,7 +26,14 @@ Source: `mormon-lds`, Mosiah 1-29 (slice has no Mosiah 14). Margin lines (Words 
 - "Remember, remember... said it twice" cut: too close to Comfort's said-twice joke.
 - Hard limits re-checked: no racial curse language, Lamanites grieved as brothers (ch.16); Abinadi's death without method or glory (ch.10); Noah's without method; law of Moses kept, never replaced; abductions named as crime.
 - Counts: 234 -> 262 verses (34% of 773), ~5,300 -> ~6,300 words.
-- For Fable: ch.3 and ch.11 are now long; trim rhythm if needed.
+
+## Pass 3
+- Ch.3 (23 -> 22 verses): "the stuff was never yours" folded into the window verse; the covet line (3:20) untangled; 3:19 and 3:21 tightened.
+- Ch.11 (22 -> 21): giving verses merged, dropping the body-and-spirit line that repeated 3:21; "He knew who needed it most" cut (v14 says it).
+- Clarity: unclear "They" fixed in 13:5 and 15:1; 15:7 reshaped (the men are "those men", not "husbands"); 17:14 no longer says "snatched" twice.
+- Tics trimmed: one of three "that is the whole X" (18:10), a doubled "no shortcut" (4:7), two of three "very" in 17:19-20.
+- Hard limits re-read chapter by chapter: nothing new found; Pass 2 handling stands.
+- Counts: 262 -> 260 verses (34% of 773), ~6,340 -> ~6,260 words.
 
 ## Ledger
 image | the-two-towers | ch.1, 7, 12: one climbed to be heard, one to look down | own

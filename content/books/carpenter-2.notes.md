@@ -1,4 +1,4 @@
-# He Goes Ahead of You (Carpenter II): pass 2 revision
+# He Goes Ahead of You (Carpenter II): pass 3 final
 
 Base: World English Bible (Mark 8:27-16:8 spine; Luke 15:1-19:10, 24; Matthew 18, 20:1-16, 25).
 Follows Carpenter I ("The Yeast Is Already In") from the two-stage healing to the Ascension.
@@ -31,6 +31,13 @@ Follows Carpenter I ("The Yeast Is Already In") from the two-stage healing to th
 - Repeats fixed: Carpenter I's trees-walking (own) no longer reused (ch.1, 14); "busy, good reasons" (C1 Samaritan),
   "standing in it", "word for word", Word's donkey line. Lunch/ghost/treasure callbacks checked; treasure line clarified.
 - 28 chapters, 287 verses. Open for Fable: rhythm only; check ch.24-25 brackets are not too many in a row.
+
+## Pass 3
+- Brackets: ch.24-25 now one aside each (naked young man; Bar-abba); the hearing and sign glosses are plain text.
+- Hard limits re-read, whole book. Each loose "they" in ch.24-25 names its subject ("those same few officials", "the men
+  in that room", "his accusers", "the soldiers"); added "Only Rome could put a man on a cross". Still no crowd.
+- Ledger: three "That is the whole X" (retired) reworded; night-ranking (retired sleepless narrator) now an afternoon;
+  "one by one" (Visit) now "each of them". ch.13 gains the question ch.14 cites. Trims ch.14, 24, 27, 28. 287 verses.
 
 ## Ledger
 image | the-father-who-runs | ch.7 | own

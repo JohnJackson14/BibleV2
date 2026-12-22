@@ -1,4 +1,4 @@
-# The Book of Other People's Mail (pass 2 revision)
+# The Book of Other People's Mail (final)
 
 Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters-1.txt`.
 34 chapters, 389 verses, about 32% of the slice by words. Movements: Romans 1-13, 1 Corinthians 14-24,
@@ -31,9 +31,13 @@ Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters
 - Letters II collisions fixed: grace-first greeting (now grace + shalom), "own handwriting" verdict, "put on like a
   coat". "That is the whole ethics" reworded (retired catchphrase). Weak 1CO 14 closer rewritten.
 
-## Open (final pass)
-- Body appears twice (ch.10 briefly, ch.20 in full), as in the sources; seed gag recurs on purpose (ch.23, 29, 34).
-- Token cost: not known.
+## Pass 3
+- 20 lines tightened, none added or removed. Body image now lives in ch.20 only (ch.10 keeps "members of one
+  another", ch.18 keeps the one loaf); seed punchline saved for ch.34 (ch.29 just says "Seeds again").
+- Ledger collisions removed: "you are nodding" (Ten Voices) in ch.2, "says it twice" (Comfort) in ch.10.
+- Facts fixed: Israel's gifts count to seven (ch.9); "three lines later" (ch.34); Jerusalem's one condition (ch.31).
+- "An idol is nothing" is now the Corinthians' own claim (ch.18). "Death, where is your sting?" kept: Ten Voices
+  points to it. Hard limits re-checked: clean.
 
 ## Ledger
 joke | paul-loses-count-of-baptisms | ch.14 | own

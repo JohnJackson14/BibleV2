@@ -32,7 +32,12 @@ Pass 1 (Draft). Base: Pickthall. 13 chapters. Token cost not recorded.
   polemic (3:65-80, 4:44-57, 4:153-162, 4:171-173). 4:79 second half (addressed to Muhammad) cut.
 - Added back: 3:9, 3:140 and 3:147 (battle context removed, "victory over disbelievers" cut), 3:186, 4:79a, 4:147.
 - Small fixes: second "casserole" -> washing-up; "Somebody upstairs" softened. 132 verses (slice 346).
-- Open for final: ch.6 toaster and ch.12 surprise-party asides are the lightest beside Quran text; judge in rhythm.
+
+## Pass 3 (Fable final)
+- Ch.6 toaster cut ("I have taken more credit for much less"); ch.12 surprise-party aside cut, 4:114 stands alone.
+- Ch.8: joke after 3:159 (addressed to Muhammad in the source) moved off the addressee onto the narrator.
+- Ch.11 count fixed (4:36 lists nine kinds, not seven). Small rhythm trims in ch.3, 4, 9, 13.
+- Hard limits re-read chapter by chapter: nothing found. 132 verses.
 
 ## Ledger
 image | the-family-fridge-door | ch.1, 10, 13 | own

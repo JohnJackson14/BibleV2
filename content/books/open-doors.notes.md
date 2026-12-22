@@ -1,6 +1,6 @@
-# The Book of Doors That Would Not Stay Shut (pass 2)
+# The Book of Doors That Would Not Stay Shut (pass 3)
 
-Base: Acts (`web`), from `build/slices/b25-open-doors.txt`. 28 source chapters became 20 chapters, 308 verses
+Base: Acts (`web`), from `build/slices/b25-open-doors.txt`. 28 source chapters became 20 chapters, 311 verses
 (about 35% of the slice text).
 
 ## Changes
@@ -21,7 +21,6 @@ Base: Acts (`web`), from `build/slices/b25-open-doors.txt`. 28 source chapters b
 
 ## Open
 - Stephen's stoning and James's death are kept, briefly, as human violence.
-- Ch.2 title "Everybody Heard It In Their Own" reads as cut off; final pass may keep it as a joke or finish it.
 - Token cost: not known.
 
 ## Pass 2
@@ -34,6 +33,11 @@ Base: Acts (`web`), from `build/slices/b25-open-doors.txt`. 28 source chapters b
 - Fixed fidelity: Lystra stoning now by visiting agitators (14:19); 9:15 includes "his own people Israel";
   Rhoda's door finally opens; final line now "Chapter twenty-one" (no source name).
 - Ch.1 retitled ("Stiff Necks" echoed Stephen's cut insult). Ledger chapter refs still match.
+
+## Pass 3
+- Ch.2 title finished: "Everybody Heard It in Their Own Tongue". Chs.17-18: long verses split and tightened (+3 verses).
+- Fixed: ch.1 "not your department" (Charioteer's catchphrase) reworded; ch.4 second arrest stated before the prison
+  door opens; ch.17 plot now says what it was; small trims in chs.5, 6, 13, 16, 19. Hard limits re-read: clean.
 
 ## Ledger
 image | the-blank-nameplate | ch.14, unknown god | own

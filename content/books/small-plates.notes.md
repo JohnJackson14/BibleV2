@@ -1,4 +1,4 @@
-# No Room on the Metal (book 31, pass 2 revision)
+# No Room on the Metal (book 31, pass 3 final)
 
 Source: `mormon-lds`, 2 Nephi to Words of Mormon. Narrators keep their names (Nephi, Jacob, Enos, the plate-keepers, Mormon).
 
@@ -26,7 +26,14 @@ Source: `mormon-lds`, 2 Nephi to Words of Mormon. Narrators keep their names (Ne
   27-28 (hungry dreamer, potter's clay, arm out day to day), 31-33, Jacob 1-5 (loftiness, poorest ground),
   Enos, Jarom, Omni (Coriantumr and the stone), WoM. Jacob's sermon split into ch.6-7. Law of Moses kept as pointing.
 - Sherem: added his calendar jab; Jacob now says "spare it a little longer" for him, rhyming with the vineyard.
-- For the final pass: ch.1 opening and Tower Speech ch.1 both start "old, with things to say"; consider varying one.
+
+## Pass 3
+- Read through aloud; tightened ~15 lines (doubled "he said", repeated "I have checked", "that is the whole" tic,
+  stray ",." in ch.21). Verse count unchanged at 393; no new structure.
+- Fixed two speaker slips: ch.16 Jacob claimed Nephi's ship (now "the year we found the gold"); ch.19 Jarom said
+  "they wrote". ch.13 now names Nephi as the brother who died.
+- "Old man" overlap settled: Tower Speech ch.1 now opens on Benjamin's sons. Coriantumr (found alive, nine moons)
+  matches Last Record ch.15. Hard limits re-checked: nothing found.
 
 ## Ledger
 image | the-gate-with-no-doorman | ch.7 | own

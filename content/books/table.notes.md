@@ -30,6 +30,13 @@ Pass 1 (Draft). Base: Pickthall. 14 chapters, 172 verses (203 after pass 2). Tok
   6:162, 7:10, 7:24-25, 7:40, 7:129, 7:131, 7:144-145, 7:149, 7:160. Ants -> crows, aunts -> photographs (neighbours).
 - 203 verses (slice 487). Open for final: 7:40 camel/needle echoes Carpenter II (no joke here); ch.11/ch.6 new asides.
 
+## Pass 3 (Fable final)
+- 7:40 (ch.11): camel kept as a one-line echo ("you have met this camel"), no joke, Carpenter II's bit untouched;
+  dropped the claim that nobody carried it between books; the line now lands on pride, tying to ch.10.
+- Ch.6: second caps epiphany in a row lowered ("Not one leaf"), repeated mercy-rule line shortened, kettle (used in
+  several other books) -> drying the dishes. Ch.11: duplicate of 6:152 "no soul beyond" cut, grudge line unknotted.
+- Small tightenings in ch.2, 7 (porch light now visibly sets), 10, 13. Hard limits re-read: clean. 14 ch., 203 verses.
+
 ## Ledger
 image | the-folding-chair-for-one-more | ch.1, 14 | own
 joke | the-porch-light-is-on-a-timer | ch.7 | own
