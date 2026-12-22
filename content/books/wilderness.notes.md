@@ -1,7 +1,7 @@
 # Eleven Days: notes
 
 Base: World English Bible (`web`): Lev 19, 25; Num 11-14, 16-17, 20-24, 27:1-11; Deut 1-11, 15, 24:14-22, 30-34.
-Not a translation: rewritten in the charter voice. Pass 1 (draft). Token cost: not known.
+Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
 
 ## Shape and merges
 - 17 chapters. Order: Deut 1 as frame, Lev 19, Lev 25, Numbers in order, Deut 4-34.
@@ -21,10 +21,18 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft). Token cost: n
 - Eleven days against forty years (title, ch.1); the donkey as the reasonable voice; "no form, no tomb";
   Deut 24:16 read against punishing families or peoples.
 
-## Open for pass 2
-- Jubilee "nobody's bad year is forever" slightly overstates: walled-city houses and Lev 25's limits are cut.
-- Num 16:21 and 14:12 (God threatens to destroy, Moses argues him down) kept; check it stays within limits.
-- Ch.7-8 are death-heavy; check tone.
+## Pass 2 (Opus revision)
+- Restored 41 verses (160 → 201, ~31% of slice): Lev 19:12-13, 23-25, 36, refrain; Lev 25:9, 14-16, 25, 39-42; Deut 1:17, 33,
+  2:3-9, 3:23-26, 4:2-42, 5:3-29, 8:7-18, 10:14-22, 11:12, 15:10-18, 24:14-17, 30:6-20, 31:21-27, 32:4-47, 33; Num 11, 13:22, 14:24, 16-17, 21, 23-24.
+- Threats (Num 14:12, 16:21, Deut 9-10): Moses argues each time; text says each threat was never carried out.
+- Ch.7-8: earth, fire and plague in one lament verse, no count, no triumph; censers kept as a scar; ch.8 deaths stay one clause each.
+- Jubilee line admits walled-city houses stay sold; only field and person return. Deut 7 keeps only 7:7-8.
+- Way Out overlaps removed: covet line now "anyone in it", Sabbath-donkey joke and "what will Egypt say" dropped,
+  manna not "nameless bread". Hillel's "the rest is commentary" avoided (Charioteer's).
+
+## Open for final pass
+- Ch.12 4:2 aside ("this book is not that book") and Boaz redeemer pointer: check tone and that In-Between keeps "redeemer".
+- Ch.7 v6 is long; tighten. Deut 32:39 and vengeance verses stay cut.
 
 ## Ledger
 number | eleven-days-forty-years | title, ch.1 | own

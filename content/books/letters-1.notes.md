@@ -1,7 +1,7 @@
-# The Book of Other People's Mail (pass 1 draft)
+# The Book of Other People's Mail (pass 2 revision)
 
 Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters-1.txt`.
-34 chapters, 371 verses, about 28% of the slice by words. Movements: Romans 1-13, 1 Corinthians 14-24,
+34 chapters, 389 verses, about 32% of the slice by words. Movements: Romans 1-13, 1 Corinthians 14-24,
 2 Corinthians 25-30, Galatians 31-34. Frame: the reader has opened mail meant for someone else.
 
 ## Changes
@@ -12,16 +12,27 @@ Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters
   broken-branch verses cut; grafting is a warning against boasting; 11:29 stressed.
 - GAL 4 Hagar/Sinai allegory and the 2CO 3 Moses veil cut (both read as replacement). 2CO 11:24 drops
   "from the Jews". The "tutor" of GAL 3 is a good job that reached its end.
-- ROM 13: taxes and respect kept; "ordained by God" replaced by "a ruler is a servant".
+- ROM 13: "be subject", taxes, respect and conscience kept; authority is God's servant *for your good* (13:3-4),
+  with an aside: not blind obedience, not a licence for violence; speak to rulers in words, as the prophets did.
 - 1CO 7:21 keeps only "get free"; "stay as you are" dropped.
 - Safety asides: love does not mean staying where harmed (1CO 13:7); peace may need a locked door (ROM 12:18);
   ask a doctor too (thorn); "beat my body" became training.
 - Added cross-references: Habakkuk, Quran 49:13, Tao Te Ching 78, Rumi, the cave scrolls, the body fable.
 
-## Open
-- ROM 3:25 (atoning sacrifice) and ROM 5:9 (wrath) are softened to "Christ died for us"; reviser to confirm.
-- Romans 13 rewrite is a real change of teaching; owner may want it closer.
-- The body appears twice (ch.10 briefly, ch.20 in full), as in the sources.
+## Pass 2
+- Hard limits re-checked verse by verse: ROM 1:26-27 and 1CO 14:34-35 absent; no "slaves obey"; 11:29 kept.
+- Israel: added "their own olive tree" (11:24) and "all Israel will be saved" (11:26); "some of them dropped the
+  ball" (3:3) generalised; 1:9 "comes back with teeth" removed; GAL 6:16 now "the Israel of God, still his";
+  GAL 3 tutor gets an aside that Paul is writing to Greeks, not telling Jews to drop the law.
+- Atonement/wrath kept soft but present: ROM 3:25 mercy seat ("the wound is not yours"), 5:9 wrath as God's NO
+  to what destroys, 2CO 5:21 and GAL 3:13 added: mercy that costs the giver.
+- Added back: 1CO 7:15 (called to peace), 10:4 rock that followed, 10:24-26, 14:20, 14:24-25, 15:31-32;
+  2CO 7:10 two sorrows, 10:12; ROM 15:27; GAL 5:6.
+- Letters II collisions fixed: grace-first greeting (now grace + shalom), "own handwriting" verdict, "put on like a
+  coat". "That is the whole ethics" reworded (retired catchphrase). Weak 1CO 14 closer rewritten.
+
+## Open (final pass)
+- Body appears twice (ch.10 briefly, ch.20 in full), as in the sources; seed gag recurs on purpose (ch.23, 29, 34).
 - Token cost: not known.
 
 ## Ledger

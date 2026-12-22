@@ -1,7 +1,7 @@
 # The Way Out (book 4): notes
 
 Pass 1 (Draft). Base: World English Bible (`web`, Exodus 1-20, 32-34). Not a translation of it.
-17 chapters, 225 verses, about 33 KB (about 35% of the slice). Token cost: not known.
+17 chapters, 225 verses (pass 1), about 33 KB (about 35% of the slice). Token cost: not known.
 
 ## Shape
 Midwives, basket, Midian, bush, objections, bricks, plagues, the last night, sea, manna, Amalek and
@@ -27,11 +27,19 @@ water, "What Is It", names.
 - Passover wine drops for the plagues; the angels told not to sing (Talmud); Nahshon (midrash);
   a brief "I am" echo from Indian thought.
 
-## Open for revision
-- Check the tenth night (ch.8) against the charter's "no killing shown as commanded by God".
-- "burning-bush" is a retired ledger echo; here it is the source story, not used as an echo elsewhere.
+## Pass 2
+- Hard limits re-checked verse by verse. Ch.8 holds: deaths told as grief, no verb of God striking. Made consistent:
+  ch.7 is now "Nine Knocks" (the tenth is not a knock), ch.10:3 and ch.13:7 no longer count it as God's tenth blow.
+- Song at the sea (15:1) no longer says "he threw" horse and rider; the angels-hushed telling still answers it.
+- 32:26 Levites at the gate kept; 32:27-29 refused aloud by the narrator (as with Laban) and rewritten: they hold the
+  gate open till morning. Replaces the vague "harm" verse.
+- Confirmed: 4:21-26 cut; 32:33 reworded to "each answers for their own wrong", no blotting out; 32:35 cut.
+  33:3 "consume you" softened to "too much fire to walk in the middle of you".
+- Egypt as people: ch.6 adds Mitzrayim as "the narrow place", not a country or its people.
+- "burning-bush": source story only (ch.4); the playful echo in ch.9:2 removed.
+- Added 33:19 (gracious to whom I will be gracious, a verb like I AM); 430 years of back wages (12:40). 227 verses.
 
 ## Ledger
 joke | midwives-scheduling-excuse | ch.1 | own
-name | bread-called-what-is-it | ch.11, 17 | own
+name | bread-called-what-is-it | ch.10, 17 | own
 joke | out-came-this-calf | ch.15 | own

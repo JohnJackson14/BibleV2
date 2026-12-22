@@ -1,4 +1,4 @@
-# Send Me (Bring the Tongs): notes (pass 1, draft)
+# Send Me (Bring the Tongs): notes (pass 1 draft, pass 2 revision)
 
 Source: `web` Isaiah 1-12, 24-39 (slice b16). Order follows the source; 20 short chapters.
 
@@ -18,9 +18,17 @@ Source: `web` Isaiah 1-12, 24-39 (slice b16). Order follows the source; 20 short
 - Links: the coal returns at 1:25, 29:13, 33:14, 36:21 and the ending; the vineyard song returns at 27:2.
 - Added ending: the "who will go" question handed to the reader.
 
-## Open for pass 2
-- About 40% of the verse count; chapters 13-16 are the densest and could be trimmed.
-- 35:8 "fools will not get lost" follows other translations; WEB says fools shall not go there.
+## Pass 2
+- Hard limits re-checked verse by verse: no nation targeted, 37:36 stays "camp was broken", no divine killing shown.
+- Ch.13-16 trimmed: cut repeated horses (31:1,3) and 32:5; 32:2 fixed to "a person" (was "every one of them").
+- 35:8 kept with both readings: base says wicked fools won't go there; older reading says fools won't stray.
+- Added 3:15 (grinding the poor), 25:4 (shade for the poor, links ch.16), 29:15, 29:21 (the one-word snare).
+- Collisions fixed: lampstand-seven line (Twin Spirits' six-lamps); pot and potter dropped (Comfort's pot);
+  letter on the floor reworded away from Long Fall's "have you SEEN this"; figs now the 38:21 P.S., not
+  Long Fall's "don't skip the figs". Ending fixed: "send me" is two Hebrew words, not three.
+- Hebrew claim in ch.3 narrowed: only tsedakah/tse'akah is one letter apart.
+- Counts: 196 of 577 slice verses (34%), 20 chapters.
+- For pass 3: ch.19 ends on the figs P.S. after the crisis line; check that order reads well aloud.
 
 ## Ledger
 joke | the-angel-used-tongs | ch.4, title, ending | own

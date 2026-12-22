@@ -20,10 +20,10 @@ None.
 | a-thousand-and-five | own | number | missions | ch.11: each had a name, none saved |
 | almond-is-watching | own | echo | weeping-1 | ch.1, 17 |
 | ashes-rearranged-into-a-garland | own | image | comfort | ch.18, pe'er and efer |
-| back-pass-back-wall-back-side | own | joke | tower-speech | ch.13: the exit announced three times |
+| back-pass-back-wall-back-side | own | joke | tower-speech | ch.14: the exit announced three times |
 | balaam-loses-argument-to-donkey | own | joke | wilderness | ch.9 |
 | book-written-to-say-talking-does-not-help | own | joke | the-unnamed-thing | ch.47 |
-| bread-called-what-is-it | own | name | way-out | ch.11, 17 |
+| bread-called-what-is-it | own | name | way-out | ch.10, 17 |
 | bring-the-coat | own | image | letters-2 | title, ch.22 |
 | bring-your-own-stones | own | image | last-record | ch.9-10, 22 |
 | broom-for-the-frailest-house | own | image | ant-spider | ch.8: the dewy spider house of job title and being right |
@@ -36,7 +36,7 @@ None.
 | crowns-picked-up-to-throw-again | own | image | last-pictures | ch.10 |
 | cup-with-no-corners | own | image | the-one-thread | ch.9, 12 |
 | death-keeps-a-guest-waiting | own | joke | the-closest-thing | ch.12-13 |
-| devil-quotes-the-safety-psalm | own | echo | songs-2 | ch.8 |
+| devil-quotes-the-safety-psalm | own | echo | songs-2 | ch.10 |
 | dig-the-well-again-call-it-room | own | image | tent-people | ch.15, 24 |
 | do-your-hammering-at-the-quarry | own | image | crown | ch.24 |
 | dogs-singing-hymns | own | image | the-closest-thing | ch.2 |
@@ -103,7 +103,7 @@ None.
 | not-a-family-name | own | catchphrase | the-wide-awake | ch.21, the one who is already there |
 | one-by-one | own | image | visit | title, ch.10, 15, 16, 21: wounds, children, disciples |
 | one-hundred-and-one | own | number | the-closest-thing | ch.9, 15 |
-| one-hundred-seventy-six-lines-and-lost | own | joke | songs-2 | ch.20 |
+| one-hundred-seventy-six-lines-and-lost | own | joke | songs-2 | ch.25 |
 | one-man-tower-with-a-queue | own | joke | seed | ch.3: holds one, queues for the same prayer |
 | ordering-a-yellow-cow | own | joke | opening | ch.4 |
 | out-came-this-calf | own | joke | way-out | ch.15 |
@@ -120,7 +120,7 @@ None.
 | said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 22 and title |
 | sandwich-inside-the-vapor | own | image | three-moods | ch.22, the Preacher hands you lunch inside the vapor |
 | selah-vote-for-breathe | shared | joke | songs-1 | ch.23 |
-| selah-vote-for-breathe | shared | joke | songs-2 | ch.38 |
+| selah-vote-for-breathe | shared | joke | songs-2 | ch.46 |
 | seven-rooms-one-breath | own | number | the-seven-rooms | whole book |
 | seven-thunders-we-do-not-get | own | joke | last-pictures | ch.15 |
 | seventeen-shekels-is-not-free | own | number | weeping-2 | ch.4 |
@@ -188,7 +188,7 @@ None.
 | the-stone-that-heard-you | own | image | in-between | ch.6, 13 |
 | the-three-legged-stool-test | own | joke | the-relay | ch.2 |
 | the-three-shirts | own | image | dreamer | ch.3, 5, 13 |
-| the-two-towers | own | image | tower-speech | ch.1, 6, 11: one climbed to be heard, one to look down |
+| the-two-towers | own | image | tower-speech | ch.1, 7, 12: one climbed to be heard, one to look down |
 | the-underwear-oracle | own | joke | weeping-1 | ch.8 |
 | the-watchman-chases-the-lover-to-the-beloved | own | image | the-seven-rooms | ch.4 |
 | the-wheels-face-down-eye | own | image | wheels | ch.1, 21: the part on the ground is looking |
@@ -203,7 +203,7 @@ None.
 | torch-to-check-the-sky | own | joke | oaths | ch.1, 11: the narrator looks for the crack |
 | trees-walking-half-healed | own | image | carpenter-1 | ch.28 ending |
 | tucking-in-laban | own | image | iron-rod | ch.4, rolled on his side and covered |
-| twenty-six-mercies | own | number | songs-2 | ch.28 |
+| twenty-six-mercies | own | number | songs-2 | ch.35 |
 | two-birds-one-tree | own | image | the-closest-thing | ch.16 |
 | two-charcoal-fires | own | image | word | ch.19, 23 |
 | two-scrolls-one-empty-chair | own | image | the-one-thread | ch.11 |

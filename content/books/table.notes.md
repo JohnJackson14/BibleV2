@@ -1,6 +1,6 @@
 # Pull Up a Chair (book 41, Quran 5-7): notes
 
-Pass 1 (Draft). Base: Pickthall. 14 chapters, 172 verses. Token cost not recorded.
+Pass 1 (Draft). Base: Pickthall. 14 chapters, 172 verses (203 after pass 2). Token cost not recorded.
 
 ## Shape
 1 5:1-8 · 2 5:27-32 · 3 5:44-48, 69, 83 · 4 5:87-105 · 5 5:109-120 · 6 6:1-70 · 7 6:74-103 ·
@@ -18,9 +18,17 @@ Pass 1 (Draft). Base: Pickthall. 14 chapters, 172 verses. Token cost not recorde
 - 5:115 warning kept, reworded. Pharaoh's mutilation threat (7:124) summarised.
 - Added: Mishnah Sanhedrin echo ("a whole world in one person"); narrator asides (marked where speculative).
 
-## Open for revision
-- Owner check: narrator asides beside the Jesus and table passages (ch.5).
-- Ch.12 keeps the destroyed-townships endings soberly; check the tone.
+## Pass 2 (Opus revision)
+- Prophet's voice/address removed: 5:27 "Tell them" -> "Here is"; 6:151 "Come, hear" and 7:29/33 "My Lord" now
+  impersonal; 6:52, 6:54, 6:68, 7:199-205 (addressed to him) recast as "to anyone"/"all of you", as in Family.
+- Hard limits re-checked verse by verse: 5:33, 5:38, 5:51, 5:60 absent from slice and book; 6:151 "except by justice" cut.
+- Ch.5 (open item): Jesus' table prayer no longer framed as "ordering"; latecomer joke now on the narrator; "not a
+  snack" -> sober line on 5:115. Restored 5:110 holy Spirit, 5:111 disciples, 5:117 (polemic of 5:116 still cut).
+- Ch.12 (open item): grief, not glee. "Not a doorbell left" cut; Shuayb's farewell without 7:93's "how can I sorrow";
+  new coda (nobody cheering) and 7:96 the open door; 7:34 opens the chapter. Magicians (ch.13) no longer the joke.
+- Added back 31 lines, incl. 6:59 "clear record", 7:56 fear and hope, 7:58, 6:2-3, 6:13, 6:14, 6:17, 6:94, 6:125,
+  6:162, 7:10, 7:24-25, 7:40, 7:129, 7:131, 7:144-145, 7:149, 7:160. Ants -> crows, aunts -> photographs (neighbours).
+- 203 verses (slice 487). Open for final: 7:40 camel/needle echoes Carpenter II (no joke here); ch.11/ch.6 new asides.
 
 ## Ledger
 image | the-folding-chair-for-one-more | ch.1, 14 | own

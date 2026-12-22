@@ -1,36 +1,44 @@
-# The Book of Singing Anyway (book 14, Songs II) — pass 1 draft
+# The Book of Singing Anyway (book 14, Songs II)
 
 Source: World English Bible, Psalms 73–150 (public domain). Cost: not recorded.
 Title answers book 13: yelling upward, then singing anyway.
 
 ## Chapters -> psalms
-1:73, 2:77, 3:82, 4:84, 5:85, 6:88, 7:90, 8:91, 9:92, 10:95+96, 11:100, 12:102, 13:103,
-14:104, 15:107, 16:109, 17:113+114, 18:116, 19:117+118, 20:119, 21:121, 22:122, 23:126,
-24:127, 25:130, 26:131, 27:133, 28:136, 29:137, 30:139, 31:141, 32:142, 33:145, 34:146,
-35:147, 36:148, 37:149, 38:150.
+1:73, 2:77, 3:80, 4:82, 5:84, 6:85, 7:87, 8:88, 9:90, 10:91, 11:92, 12:93, 13:94, 14:95+96+98:8,
+15:100, 16:102, 17:103, 18:104, 19:107, 20:109, 21:113+114, 22:115, 23:116, 24:117+118, 25:119,
+26:120, 27:121, 28:122, 29:123+124, 30:126, 31:127, 32:130, 33:131, 34:133, 35:136, 36:137,
+37:139, 38:141, 39:142, 40:143+138, 41:145, 42:146, 43:147, 44:148, 45:149, 46:150.
 
 ## Cut
-Psalms 74–76, 78–81, 83, 86, 87, 89, 93, 94, 97–99, 101, 105, 106, 108, 110–112, 115, 120,
-123–125, 128, 129, 132, 134, 135, 138, 140, 143, 144: war, curses on nations, history recitals,
-throne oracles or repeats. 119 is condensed from 176 lines to one chapter.
+Psalms 74–76, 78, 79, 81, 83, 86, 89, 97, 98 (but 98:8), 99, 101, 105, 106, 108, 110–112,
+125, 128, 129, 132, 134, 135, 140, 144: war, curses on nations, history recitals, throne oracles
+or repeats. 119 is condensed from 176 lines to one chapter.
 
 ## Changed
-- Enemy curses turned inward: ch. 16 (Ps 109), 30 (139:19–22), 37 (149:6–9). Also the last
-  line of Ps 104 (ch. 14).
+- Enemy curses turned inward: ch. 20 (Ps 109), 37 (139:19–22), 38 (141:10), 45 (149:6–9), and
+  the last line of Ps 104 (ch. 18). Ps 94 (ch. 13): vengeance handed back to God; 94:23 cut.
+  Ps 143:12 and 80:8b ("drove out the nations") cut.
 - Ps 137 stops at v.6; vv.7–9 cut. Ps 136 drops the firstborn, the drowned army and the slain kings.
 - Ps 122 prays peace for everyone inside and outside Jerusalem, every way of praying.
-- Ch. 6 (Ps 88) keeps its dark ending, then adds a bracket: tell a person or ring a crisis line.
-- Ch. 8 (Ps 91): the devil quotes it (Matt 4:6, Luke 4:10); not a permission slip, take the medicine.
-  Ch. 13 adds that healing includes doctors.
-- "Selah" gag used once (ch. 38), as allowed by book 13.
+- Ps 115 (ch. 22): the idols are the reader's own (salary, self-image, screen), never another faith.
+- Ch. 8 (Ps 88) keeps its dark ending, then a bracket: tell a person or ring a crisis line.
+- Ch. 10 (Ps 91): the devil quotes it (Matt 4:6, Luke 4:10); not a permission slip, take the medicine.
+  Ch. 17 adds that healing includes doctors.
+- "Selah" gag used once (ch. 46), as allowed by book 13.
 
-## Open
-- Revision: check facts used as jokes (Ps 136 has 26 verses = value of YHWH; "Hallelujah" first
-  appears at Ps 104:35; Ps 117 is the shortest chapter).
-- Kept at about the low end of the length target; 93, 115, 138 or 143 could be added.
+## Pass 2
+- Ch. 1 now receives Songs I's handover (prayers of David ended, lid on, singing anyway).
+- Length 29% -> 37% of slice words: new ch. 3 (Ps 80, the chorus whose Name grows), 7 (Ps 87,
+  everyone "born there"), 12 (93), 13 (94), 22 (115), 26 + 29 (Ascents: 15 songs, 15 steps), 40
+  (143+138, pairs with Moses' "work of our hands"); lines added to 84, 91, 98, 107, 119.
+- Facts checked: Ps 136 = 26 verses, YHWH = 10+5+6+5 = 26; Hallelujah first at 104:35; 117 shortest
+  chapter (2 verses); 119 = 22 x 8 = 176; Mishnah Middot 2:5 fifteen steps; 77:7–9 six questions.
+  Fixed: 136 joke now counts the source's verses, not ours; 100:3 follows WEB ("we are his").
+- Collisions with Songs I removed: "job description" (ch. 4, 42), "password" (ch. 2).
+- Open for final pass: 111/112 mirror (same words for God and the good person) not yet used.
 
 ## Ledger
-joke | selah-vote-for-breathe | ch.38 | shared
-number | twenty-six-mercies | ch.28 | own
-echo | devil-quotes-the-safety-psalm | ch.8 | own
-joke | one-hundred-seventy-six-lines-and-lost | ch.20 | own
+joke | selah-vote-for-breathe | ch.46 | shared
+number | twenty-six-mercies | ch.35 | own
+echo | devil-quotes-the-safety-psalm | ch.10 | own
+joke | one-hundred-seventy-six-lines-and-lost | ch.25 | own
