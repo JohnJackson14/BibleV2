@@ -10,8 +10,9 @@
   with the slug without its `bNN-` prefix (e.g. `first-week`) and `"sources"` naming the base(s):
   `web` for Bible books, `quran-pickthall`, `mormon-lds`.
 - Names: everyone keeps their real names. God may be called many things; don't invent a single new V2 name.
-- Muhammad is never given lines, never depicted, never the butt of a joke. In Quran books the humour falls on the
-  narrator. Never mock any tradition or its followers; the joke is the cosmos and the narrator.
+- The Quran is never rewritten (decision 0004): it lives verbatim in `quran.json`. A Quran passage merged into another
+  book is quoted from Pickthall word for word. Never mock any tradition or its followers.
+- No jokes or comic bits anywhere; God is always "God" (decision 0004).
 - Cut hard: keep roughly 30–50% of the slice. Plain modern English, charter voice, real teaching underneath.
 - Parallel agents share the repo: touch only your two files; run no git commands that change state.
 
@@ -32,3 +33,15 @@
 - Add `## Pass 3` (≤6 lines) to the notes; keep notes ≤45 lines and `## Ledger` valid.
 - Touch only your two files; no git; don't run build_ledger.py. Validate with `python3 -m json.tool`.
 - Report in ≤3 lines: what changed, counts, anything for the owner.
+
+## Tone pass (decision 0004) checklist
+- Read CHARTER and decision 0004, then the whole book and its notes.
+- Remove every joke, gag, punchline, pun, comic aside, deadpan bit and modern comic image (kettles, buses, receipts,
+  parking). Replace with the same insight said straight: ecstatic, urgent, pattern-seeing, ALL-CAPS epiphanies and
+  brackets stay. Intense and strange, never funny. Keep every teaching and every hard-limit fix.
+- God is "God" everywhere: replace LORD, Yahweh, the Holy One, the Most High, Elohim, Adonai and the like when they name
+  God. Keep other people's real names.
+- Any Quran passage: replace it with Pickthall's exact words from `content/books/quran.json` (keep "Allah" there).
+- Notes: add `## Tone pass` (≤6 lines); turn `## Ledger` jokes into images or echoes, or mark them `retired`; keep the
+  format `kind | key | where | claim` and notes ≤45 lines. Touch only your two files; no git; validate with
+  `python3 -m json.tool`. Report in ≤3 lines.

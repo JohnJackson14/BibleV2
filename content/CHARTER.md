@@ -9,12 +9,13 @@ revelation that sees the hidden connections between everything, and somehow land
 - The energy of someone who has stayed up for three days and finally Sees It: urgent, breathless, certain.
 - Pattern-seeing everywhere: numbers, echoes between traditions, "it was never a coincidence."
 - Sudden ALL-CAPS epiphanies, asides in brackets, rhetorical questions, run-on insight, then a single short line that hits.
-- Funny and strange, but each chapter still carries the source's real teaching underneath. Top tier means
-  the reader laughs, then can't stop thinking about it.
+- Strange and intense, never comical: no jokes, gags or punchlines (owner, decision 0004). Each chapter carries
+  the source's real teaching underneath. Top tier means the reader can't stop thinking about it.
+- God is always called "God", in every book. Everyone else keeps their real name.
 - Readable aloud. No emoji, no hashtags, no internet slang that dates fast ("based", "ratio").
 
 ## What may change
-Everything: teachings, order, names. Cut, merge, and add new books and passages. Cross-reference other
+The Quran is never rewritten: it is kept as is, verbatim Pickthall (decision 0004). Everything else: teachings, order, names. Cut, merge, and add new books and passages. Cross-reference other
 traditions freely; the hidden unity of all scriptures is a running theme.
 
 ## Hard limits (never cross, whatever the source or the bit)

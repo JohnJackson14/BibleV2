@@ -53,4 +53,4 @@ B5: 8, 9, 28, 43, 34, 18, 20 · B6: 10, 11, 29, 44, 35, 19, 36 · B7: 45, 46, 37
 - Conspiracy: Gadianton bands, the beast/666, Daniel's kingdoms never mapped to any real group, nation or person.
 - End-times: no dates, no current events; judgment turned inward. Cut "slaves obey" lines and ROM 1:26–27.
 - Self-harm: Saul and Samson without method or glory; Jephthah as lament; cut Mormon cannibalism. Cut Q5:33, 5:38, 24:2.
-- Muhammad is never voiced, depicted, or the target of a joke (pending owner confirmation).
+- Quran: superseded by decision 0004 (kept verbatim in `quran.json`; books 39–46 removed).

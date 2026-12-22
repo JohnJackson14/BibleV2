@@ -7,5 +7,6 @@ write a new one that supersedes it and set the old one's status to `Superseded b
 | # | Decision | Status |
 |---|---|---|
 | [0001](0001-project-structure.md) | Project structure and model tiers | Accepted |
-| [0002](0002-canon.md) | Which sources make up Bible V2 | Accepted |
+| [0002](0002-canon.md) | Which sources make up Bible V2 | Accepted (Quran rows superseded by 0004) |
 | [0003](0003-web-base.md) | World English Bible as Hebrew Bible and NT base | Accepted |
+| [0004](0004-owner-content-rules.md) | Quran unchanged, one name for God, no jokes | Accepted |
