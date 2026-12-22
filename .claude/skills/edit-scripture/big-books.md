@@ -23,3 +23,12 @@
 - Add `## Pass 2` (≤10 lines) to the notes; keep notes ≤45 lines and `## Ledger` valid.
 - Touch only your two files; no git; don't run build_ledger.py. Validate with `python3 -m json.tool`.
 - Report in ≤4 lines: what changed, counts, anything left for the final pass.
+
+## Pass 3 (Fable final) checklist
+- Read CHARTER, this file, LEDGER, then the book and its notes (all sections). Use the slice only to settle a doubt.
+- Read the whole book as a reader would, aloud in your head. Tighten language and rhythm; cut flab, keep the voice.
+- Resolve every item the notes leave for the final pass. No new structure unless something is broken.
+- Re-check hard limits once more; when in doubt, cut.
+- Add `## Pass 3` (≤6 lines) to the notes; keep notes ≤45 lines and `## Ledger` valid.
+- Touch only your two files; no git; don't run build_ledger.py. Validate with `python3 -m json.tool`.
+- Report in ≤3 lines: what changed, counts, anything for the owner.

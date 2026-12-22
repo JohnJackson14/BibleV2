@@ -1,4 +1,4 @@
-# Deeds in a Jar, Mercy Every Morning: notes (pass 1, draft)
+# Deeds in a Jar, Mercy Every Morning: notes (pass 2)
 
 Source: `web` Jeremiah 30-45 and Lamentations (slice b19). Source order kept; continues *Fire in the Bones,
 Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentations: 3:22-23.
@@ -18,9 +18,16 @@ Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentatio
 - Lamentations chapters titled by Hebrew letter; its acrostics explained.
 - Care lines at the incurable wound, Gedaliah's warning, Baruch, and 3:18.
 
-## Open for pass 2
-- Josiah tearing his robe (2 Kings 22) comes from outside the slice.
-- Ch.11-13 are heavy on narration; tighten. About half the slice kept (upper end of target).
+## Pass 2
+- Hard limits re-checked verse by verse: 31:31-34 stays Israel's and Judah's own promise; LAM 2:20b and 4:10 absent;
+  divine-killing lines remain consequence only; no new violence detail (41:8 kept without the pit).
+- Ch.11-13 now let the source speak: 38:15-28 in near-full dialogue incl. the women's "feet sunk in the mire" taunt;
+  39:3 (officers in the gate), 40:1 (chains off at Ramah, tied to Rachel), 40:9-10, 40:14-16, 41:8 (field stores).
+- Added back: 31:13 and 31:25 (ch.2), 36:10 Gemariah son of Shaphan (8), 37:18-20 (9), 42:20 (14), 44:28 (15).
+- Josiah (2 Kings 22) kept as a one-line allusion, now "tore his clothes", matching Long Fall ch.22 and its Shaphan.
+- Fixed: 32:17-25 is eight verses, not "twenty-some". "Brochure" (Weeping I joke) replaced. Both help notes reworded
+  away from Weeping I's doctor and crisis-line phrasing. "Cake recipe" jab dropped so the joke is not on a tradition.
+- For the final pass: ch.13 v8 and ch.12 v9 lean on the same "this book keeps a pattern" move; pick rhythm.
 
 ## Ledger
 number | seventeen-shekels-is-not-free | ch.4 | own

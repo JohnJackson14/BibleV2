@@ -76,7 +76,7 @@ None.
 | holy-soup-pot | own | image | ten-voices | Zechariah, the dented saucepan answers Haggai's soup |
 | i-am-the-only-one-not-singing | own | joke | the-one-name | ch.13 |
 | island-of-yourself | own | image | the-wide-awake | ch.2, 16, 21 |
-| it-did-not-make-the-minutes | own | joke | visit | ch.18: the risen dead nobody wrote down |
+| it-did-not-make-the-minutes | own | joke | visit | ch.20: the risen dead nobody wrote down |
 | it-does-not-deliver | own | catchphrase | the-relay | ch.8 |
 | it-found-you-asleep-and-will-be-back | own | image | the-seven-rooms | ch.7 |
 | it-rains-where-nobody-lives | own | image | whirlwind | ch.21 |
@@ -96,12 +96,12 @@ None.
 | never-a-coincidence | retired | catchphrase | the-unnamed-thing | ch.2; also First Fire, Wide-Awake |
 | night-four | own | joke | the-one-thread | ch.2 |
 | no-hindu-no-muslim-both-houses-stand | own | catchphrase | the-one-name | ch.10 |
-| no-manner-of-ites | own | catchphrase | visit | ch.22-23: count your -ites |
+| no-manner-of-ites | own | catchphrase | visit | ch.24-25: count your -ites |
 | nobody-signed-the-envelope | own | joke | other-hands | ch.1, 10 |
 | nobody-wrote-down-the-date | own | joke | the-one-name | ch.9 |
 | not-a-conspiracy-a-chorus | retired | catchphrase | the-charioteer | ch.4 |
 | not-a-family-name | own | catchphrase | the-wide-awake | ch.21, the one who is already there |
-| one-by-one | own | image | visit | title, ch.10, 15, 16, 21: wounds, children, disciples |
+| one-by-one | own | image | visit | title, ch.11, 16, 17, 23: wounds, children, disciples |
 | one-hundred-and-one | own | number | the-closest-thing | ch.9, 15 |
 | one-hundred-seventy-six-lines-and-lost | own | joke | songs-2 | ch.25 |
 | one-man-tower-with-a-queue | own | joke | seed | ch.3: holds one, queues for the same prayer |
@@ -131,7 +131,7 @@ None.
 | so-he-said-construction | own | joke | carpenter-2 | ch.2 |
 | solomon-and-the-kitchen-detour | own | image | ant-spider | ch.6, 20: the narrator steps round the ants |
 | somebody-elses-mail | own | image | letters-1 | title, ch.1, 34 |
-| somebody-listed-the-spoons | own | image | long-fall | ch.27 |
+| somebody-listed-the-spoons | own | image | long-fall | ch.25 |
 | spare-it-a-little-longer | own | image | small-plates | ch.16, 17 |
 | sponge-funnel-strainer-sieve | own | joke | the-relay | ch.5 |
 | sumedha-opens-the-door | own | image | the-ones-who-walked-out | ch.16 |
@@ -142,7 +142,7 @@ None.
 | the-angel-used-tongs | own | joke | burning-coal | ch.4, title, ending |
 | the-back-rows-got-it-in-writing | own | joke | tower-speech | ch.1: the reader is the back row |
 | the-blank-nameplate | own | image | open-doors | ch.14, unknown god |
-| the-box-with-a-hole-in-the-lid | own | image | long-fall | ch.8, 20: reform is a box nobody's hand comes out of |
+| the-box-with-a-hole-in-the-lid | own | image | long-fall | ch.9, 19: reform is a box nobody's hand comes out of |
 | the-cloud-like-a-hand | own | image | fire-prophets | ch.10 |
 | the-coat-on-a-stick | own | image | banner-wall | ch.2, 11: a torn coat with a list ending at home |
 | the-coin | retired | image | the-unnamed-thing | ch.2; echoed in Charioteer and Closest Thing |
@@ -194,7 +194,7 @@ None.
 | the-wheels-face-down-eye | own | image | wheels | ch.1, 21: the part on the ground is looking |
 | the-wide-awake-one | own | name | the-wide-awake | whole book |
 | there-was-never-any-distance | own | image | the-closest-thing | ch.18 ending |
-| they-lost-gods-book-indoors | own | joke | long-fall | ch.20 |
+| they-lost-gods-book-indoors | own | joke | long-fall | ch.19 |
 | three-letters-pinboard-falls | own | joke | opening | ch.2 |
 | three-twenty-fours | own | number | last-record | ch.4, 8: Mormon's age, survivors, plates |
 | time-is-not-hiring | own | catchphrase | the-charioteer | ch.11 |

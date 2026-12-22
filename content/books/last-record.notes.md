@@ -1,4 +1,4 @@
-# A Few More Things (book 38, pass 1 draft)
+# A Few More Things (book 38, pass 2 revision)
 
 Source: `mormon-lds`, Mormon, Ether, Moroni (slice `b38-last-record`). Mormon and Moroni narrate; names kept.
 Last book of the plan: ch.22 closes Bible V2 as a whole.
@@ -21,9 +21,16 @@ Last book of the plan: ch.22 closes Bible V2 as a whole.
 ## Added
 - The three twenty-fours; the "bring your own stones" reading of Ether 2:23; the closing chapter.
 
-## For revision
-- Morm 3:15 "cut off" decree dropped so God commands no destruction; check nothing is lost.
-- Ch.22 gestures at other books (gardens, floods, songs, letters, bread); check it fits the finished set.
+## Pass 2
+- 238 → 280 verses (~34% of slice lines). Restored Morm 4:5 ("by the wicked the wicked are punished"), 5:18, 6:10/22,
+  7:7, 8:11-12/22, 9:3-6/11-13/19-21/27/30; Ether 2:24-25, 3:9-12, 6:7/10/25/30, 12:19/28/30/33-34/37/40, 13:21;
+  Moro 7:3/14/18/27-29/36, 8:8/28, 9:4/22/24, 10:6/18-19/27/30/32.
+- Morm 3:15 "cut off" decree stays dropped: the consequence is carried by Morm 4:5 and Ether's warnings, not by God.
+- Coriantumr (ch.15) now ends as in Small Plates ch.20: found by Zarahemla, nine moons among them.
+- Ch.20 safety line reworded so it differs from Shepherd ch.20 and Fire Prophets ch.11; ch.20 order follows Moro 9.
+- Ch.22 callbacks made concrete and checked against the books as they stand (First Week garden/ark door, Shepherd
+  "here I am", Fire Prophets broom tree, Niche cave sleepers, Charioteer, Visit ch.23 burial of the records).
+- For Fable: ch.7 and ch.21 are now long; tighten rhythm there. Avoided ledger hits (cart, coin, small plates).
 
 ## Ledger
 joke | a-few-more-things | title, ch.16, 22: says farewell, then is not done | own

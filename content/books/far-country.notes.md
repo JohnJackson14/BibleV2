@@ -1,4 +1,4 @@
-# Heard Far Off: notes (pass 1, draft)
+# Heard Far Off: notes (pass 1 draft, pass 2 revision)
 
 Source: `web` Ezra, Nehemiah, Esther, Daniel 1-6 (slice b11). Order follows the source: 24 chapters
 (Ezra 1-4, Nehemiah 5-11, Esther 12-18, Daniel 19-24). Title from Ezra 3:13 and Neh 12:43.
@@ -17,10 +17,16 @@ Source: `web` Ezra, Nehemiah, Esther, Daniel 1-6 (slice b11). Order follows the 
 - Kept: Haman's death, in one verse, without gloating.
 - Care lines: armed escort, Esther's fast, Daniel's diet, Nebuchadnezzar's illness.
 
-## Open for pass 2
-- Ezra 4:3's refusal of the neighbors is voiced critically ("I still flinch"): confirm the tone.
-- "a book in the Bible where the name of God does not appear" (ch.15) names the Bible; check it fits the frame.
-- Ch.1-11 and Daniel read slightly separately from Esther; check the joins.
+## Pass 2
+- Ch.3 (Ezra 4:3): "I still flinch" replaced; narrator sneers at neither side (builders clinging, neighbors rebuffed,
+  "both of those hurt"); the Passover table (6:21) reopens the door. Neh 5:17 adds neighbors at Nehemiah's table.
+- Ch.15: "a book in the Bible" is now "the old scroll of Esther".
+- Joins: ch.12 opens in Nehemiah's palace a generation earlier; ch.19 "back up further"; ch.11 echo line clarified.
+- Repeats avoided: Daniel's map line (last-pictures) became "leave the metals as metals"; Nehemiah's WE line varied
+  (last-pictures ch.4 does Daniel's WE); "write it on your arm" (charioteer) replaced; escort care line moved to Neh 2:9.
+- Added back: Neh 7:4, 8:17, 11:2; Est 6:13, 8:6, 10:3; Dan 3:16, 4:35, 6:22. Hard limits re-checked: EST 9:1-16,
+  Ezra 9-10, Neh 10:30, 13:1-3, 23-30, Dan 6:24 absent. Now 304 verses / ~6.8k words (41% of verses, 28% of words).
+- For pass 3: rhythm of ch.3 v1-6 and ch.17 v7-8 (two new verses side by side); "Adar is not done with us" payoff.
 
 ## Ledger
 image | follow-the-cups | ch.1, 23: temple vessels counted out, weighed, drunk from | own

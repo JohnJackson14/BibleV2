@@ -1,6 +1,6 @@
-# Give It Room (book 35, pass 1 draft)
+# Give It Room (book 35, pass 2 revision)
 
-Source: `mormon-lds`, Alma 30-42. 18 chapters, 232 verses, about 5,500 words (about 31% of the slice).
+Source: `mormon-lds`, Alma 30-42. 18 chapters, 233 verses, about 5,650 words (about 32% of the slice).
 
 ## Kept
 - Korihor's debate (ch.1-2), the Rameumptom (ch.3), Alma's prayer (ch.4), the shut-out poor (ch.5).
@@ -19,12 +19,20 @@ Source: `mormon-lds`, Alma 30-42. 18 chapters, 232 verses, about 5,500 words (ab
   missing chapter where someone feeds him. Added: not speaking is never a judgment from heaven.
 - Zoramite "synagogues" are a "meeting house" (no jab at Judaism); the tower joke turns on narrator and reader.
 - Corianton: his choices are his own, Isabel is not blamed; father sending him back to preach is the ending (new).
-- Added safety asides: help with a "drought" (ch.7), doctor for a real snakebite (ch.8), leave harm (ch.10),
-  crisis at the bottom (ch.12), restoration never blames the sufferer (ch.17), self-harm voice (ch.18).
+- Two safety asides only: the snake on a pole outside every clinic (ch.8), a night line at the bottom (ch.12).
 
 ## Open
-- Revision: check the safety asides are not too many for the voice (six).
-- Revision: check overlap with `waters-of-alma` on Amulek's house and Alma's conversion retelling.
+- None. Final pass: ch.2's voiceless-person bracket is a dignity line, not a safety aside; trim if it reads heavy.
+
+## Pass 2
+- Hard limits re-checked verse by verse: no curse or skin language ("white above all" became "pure"; the secret
+  pacts' record is "grim", not "dark"); Korihor's sign is given reluctantly after a third ask, never cheered.
+- Safety asides cut from six to two (ch.8, ch.12), both reworded away from other books' "AND... Both" and
+  "tell a living person". Drought, fist, sickbed and despair lines became plain verses without brackets.
+- Overlaps: angel-in-the-road and thunder left to Missions/Waters (ch.12 now says "I will not tell that part
+  again"); Amulek's house and losses left to Waters (ch.9:1); "tearing down" (Missions) reworded in ch.2;
+  the too-easy-to-look line (Small Plates, Banner Wall) replaced with 33:21; "look and live" farewell dropped.
+- Added back: 36:21-22 bitter/sweet and Lehi's throne, 37:44-45 "is there not a type", 34:41 rest, 40:12 paradise.
 
 ## Ledger
 joke | one-man-tower-with-a-queue | ch.3: holds one, queues for the same prayer | own

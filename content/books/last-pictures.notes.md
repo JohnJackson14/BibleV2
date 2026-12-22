@@ -1,6 +1,6 @@
-# Look, It's a Lamb: notes (pass 1, draft)
+# Look, It's a Lamb: notes (pass 1 draft, pass 2 revision)
 
-Source: `web` Daniel 7-12 and Revelation (slice b29). 23 chapters, 291 verses; source order.
+Source: `web` Daniel 7-12 and Revelation (slice b29). 23 chapters, 295 verses (about 52% of 563); source order.
 
 ## Cut
 - REV 2:9, 3:9 (hard limit). The Nicolaitan "hate" line, Balaam, the Jezebel passage (now "a smooth voice", no woman, no killing of children).
@@ -17,10 +17,16 @@ Source: `web` Daniel 7-12 and Revelation (slice b29). 23 chapters, 291 verses; s
 - 22:18-19: narrator admits he cut a lot and says this is not that book.
 - Echoes added: Ezekiel's four faces, Daniel's sea ending in "the sea was no more", seal it (Daniel) / leave it open (John).
 
-## Open for pass 2
-- 20:12-15 now says nothing of a person being lost; check that is not too soft for the source.
-- "Harmagedon" and "Babylon" are named; confirm no line invites mapping them.
-- The narrator is a bit heavy on "Listen to me"/"AGAIN"; trim for rhythm. Token cost unknown.
+## Pass 2
+- Hard limits re-read verse by verse. Smyrna uses only 2:8, 2:10 (2:9's "poor yet rich" half cut too).
+- "False prophet" (19:20) is now "the lamb-faced one with the dragon's voice": no real prophet can be read in.
+- Babylon is "it", a city, never a woman ("tears her apart", "queen" gone); MYSTERY is not a riddle about others.
+- Harmagedon: no date, "not a spot you can drive to". Gog/Magog siege just ends; nobody burned.
+- 20:11-15 (ch.21) rewritten: no hiding from the throne, judged by what you DID, a name can be missing; no joke, no lake for people.
+- 6:11 no longer hints at our era; 16:9 made timeless. Trimmed "Listen to me"/AGAIN.
+- Collisions fixed: 1:12 "put the flag down" (Far Country's map line), 22:5 said-again (Comfort's said-twice).
+- Added Alpha and Omega (21:6) and "Come, Lord Jesus" (22:20); Jesus was never named. Token cost unknown.
+- Final pass: ch.21 goes siege then judgment back to back; check the turn aloud.
 
 ## Ledger
 joke | told-lion-saw-lamb | title, ch.11 | own
