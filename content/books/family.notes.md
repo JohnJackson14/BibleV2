@@ -3,8 +3,8 @@
 Pass 1 (Draft). Base: Pickthall. 13 chapters. Token cost not recorded.
 
 ## Shape
-1 3:1-9 · 2 3:14-30 · 3 3:33-37 · 4 3:38-41 · 5 3:42-47 · 6 3:48-53 · 7 3:64, 92-115 · 8 3:133-185 ·
-9 3:190-200 · 10 4:1-10 · 11 4:28-40 · 12 4:58, 85-149 · 13 4:124, 152, 163-175.
+1 3:1-9 · 2 3:14-30 · 3 3:33-37 · 4 3:38-41 · 5 3:42-47 · 6 3:48-53 · 7 3:64, 92-115 · 8 3:133-186 ·
+9 3:190-200 · 10 4:1-10 · 11 4:28-40 · 12 4:58, 79, 85-149 · 13 4:124, 152, 163-175.
 
 ## Cut
 - Disbeliever-doom runs; polemic against Jews and Christians (incl. 3:59-63, 65-80, 4:44-57, 4:153-162, 4:171-173).
@@ -22,9 +22,17 @@ Pass 1 (Draft). Base: Pickthall. 13 chapters. Token cost not recorded.
 - Annunciation and Mary passages kept close; narrator reacts only around them.
 - Narrator continues from book 39: the wall is down, now uses the fridge door.
 
-## Open for revision
-- Owner check: narrator humour beside Mary/Jesus passages (chs. 3-6).
-- 3:50-51 and 3:45 keep Quranic titles (Messiah, word from him) without comment.
+## Pass 2 (Opus revision)
+- Prophet's voice/address removed: 3:15 "Shall I tell you" and 3:26/3:64 "Say:" now impersonal; 3:44 "you were
+  not there" -> "none of us were there"; 4:164 "told you about" -> "whose stories are told here".
+- Mary/Jesus chs. 3-6 (owner's open item): humour now lands only on the narrator, as in Opening. Cut the "Be" =
+  instruction-manual quip; Zachariah no longer the butt of charades; aunt/heaven line now about the narrator's napkin.
+- Jesus' titles at 3:45 (Messiah, word from him) kept without comment: consistent with Carpenter I's Q19 window.
+- Confirmed cut: 4:34 (absent from slice and book), all fighting verses (Badr/Uhud, 3:146 "fought", 3:195 slain),
+  polemic (3:65-80, 4:44-57, 4:153-162, 4:171-173). 4:79 second half (addressed to Muhammad) cut.
+- Added back: 3:9, 3:140 and 3:147 (battle context removed, "victory over disbelievers" cut), 3:186, 4:79a, 4:147.
+- Small fixes: second "casserole" -> washing-up; "Somebody upstairs" softened. 132 verses (slice 346).
+- Open for final: ch.6 toaster and ch.12 surprise-party asides are the lightest beside Quran text; judge in rhythm.
 
 ## Ledger
 image | the-family-fridge-door | ch.1, 10, 13 | own

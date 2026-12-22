@@ -1,10 +1,10 @@
 # The Tent That Laughed: notes
 
 Base: World English Bible (`web`, Gen 12-36). Not a translation: every chapter is rewritten in the charter voice.
-Pass 1 (draft). Token cost: not known.
+Pass 1 (draft), pass 2 (revision). Token cost: not known.
 
 ## Shape
-24 chapters, 208 verses, about 34 KB (about a third of the slice). Source order kept. Continues from the end of
+24 chapters, 213 verses, about 36 KB of text (about 37% of the slice). Source order kept. Continues from the end of
 The Week That Never Ended (Abram leaves Haran).
 
 ## Merged
@@ -25,11 +25,18 @@ The Week That Never Ended (Abram leaves Haran).
 - Hagar running seven times between two hills (Islamic tradition, credited as "the other telling").
 - Yaakov / Yabbok / ye'avek wordplay; Isaac settling at Hagar's well; two sets of brothers at two graves.
 
-## Open for pass 2
-- Check ch. 9 (Hagar's tradition) and ch. 22 (Dinah) for tone.
-- Jacob's trick on Isaac and Laban's on Jacob set up goats for The Dreamer (book 3): keep them from repeating.
+## Pass 2
+- Hard limits re-checked verse by verse: no curses, no killing credited to God, binding framed as horror then relief.
+- Ch.10: added the other telling's Ishmael-on-the-mountain view as unity ("both boys"); no obedience praised.
+- Ch.9: Safa, Marwa and Zamzam named; Hagar's run kept as a pilgrimage honoured, not a joke.
+- Ch.22 rebuilt: Dinah's name (Vindicated, root of Dan), blame for "going out" refused, explicit verdict that
+  she was wronged and not the shame; massacre stays unordered by God and unendorsed; no violence detailed.
+- Goats: one plain mention (ch.16); "goat smell" refrain cut from ch.17 so Dreamer's goat-blood coat stands alone.
+- Added Esau's "rightly named Heel-Grabber" (27:36) and the Fear of Isaac oath (31:42, 53) as the binding's echo.
+- Ch.1 opener trimmed to avoid repeating First Week's ending; "chief Omar" swapped for Gatam; "one by one"
+  (Visit's) changed to "name by name". For the final pass: rhythm of ch.22 and the ch.10 bracket.
 
 ## Ledger
 image | hagar-names-god-first | ch.4, 9, 12 | own
 joke | laughter-on-the-birth-certificate | title, ch.5, 6 | own
-image | dig-the-well-again-call-it-room | ch.14, 24 | own
+image | dig-the-well-again-call-it-room | ch.15, 24 | own

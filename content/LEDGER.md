@@ -37,7 +37,7 @@ None.
 | cup-with-no-corners | own | image | the-one-thread | ch.9, 12 |
 | death-keeps-a-guest-waiting | own | joke | the-closest-thing | ch.12-13 |
 | devil-quotes-the-safety-psalm | own | echo | songs-2 | ch.8 |
-| dig-the-well-again-call-it-room | own | image | tent-people | ch.14, 24 |
+| dig-the-well-again-call-it-room | own | image | tent-people | ch.15, 24 |
 | do-your-hammering-at-the-quarry | own | image | crown | ch.24 |
 | dogs-singing-hymns | own | image | the-closest-thing | ch.2 |
 | doors-that-open-by-themselves | own | image | open-doors | title, ch.4, 10, 11, 13, 20 |
@@ -70,7 +70,7 @@ None.
 | head-in-the-palm-of-the-hand | own | image | the-one-name | ch.27 |
 | heard-far-off | own | echo | far-country | ch.2, 11: weeping and shouting, then joy |
 | heaven-does-the-sheepskin-twice | own | joke | in-between | ch.10 |
-| hevel-is-abels-name | own | echo | three-moods | ch.10, the first to die was called Breath |
+| hevel-is-abels-name | own | echo | three-moods | ch.15, the first to die was called Breath |
 | hillel-on-one-foot | own | echo | the-charioteer | ch.8 |
 | hole-in-the-wheel | own | image | the-unnamed-thing | ch.11 |
 | holy-soup-pot | own | image | ten-voices | Zechariah, the dented saucepan answers Haggai's soup |
@@ -118,7 +118,7 @@ None.
 | riding-prayer-on-the-bus | own | image | forgiver | ch.6 |
 | rizpah-keeps-the-birds-off | own | image | crown | ch.16 |
 | said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 22 and title |
-| sandwich-inside-the-vapor | own | image | three-moods | ch.14, the Preacher hands you lunch inside the vapor |
+| sandwich-inside-the-vapor | own | image | three-moods | ch.22, the Preacher hands you lunch inside the vapor |
 | selah-vote-for-breathe | shared | joke | songs-1 | ch.23 |
 | selah-vote-for-breathe | shared | joke | songs-2 | ch.38 |
 | seven-rooms-one-breath | own | number | the-seven-rooms | whole book |
@@ -132,7 +132,7 @@ None.
 | solomon-and-the-kitchen-detour | own | image | ant-spider | ch.6, 20: the narrator steps round the ants |
 | somebody-elses-mail | own | image | letters-1 | title, ch.1, 34 |
 | somebody-listed-the-spoons | own | image | long-fall | ch.27 |
-| spare-it-a-little-longer | own | image | small-plates | ch.14 |
+| spare-it-a-little-longer | own | image | small-plates | ch.16, 17 |
 | sponge-funnel-strainer-sieve | own | joke | the-relay | ch.5 |
 | sumedha-opens-the-door | own | image | the-ones-who-walked-out | ch.16 |
 | swelling-behind-the-top-button | own | image | seed | ch.6: the seed you can feel |
@@ -159,7 +159,7 @@ None.
 | the-friend-on-the-edge-while-you-drown | own | image | songs-1 | ch.26 |
 | the-fruit-is-not-your-department | own | catchphrase | the-charioteer | ch.4 |
 | the-gardener-says-your-name | own | image | word | ch.16, 21 |
-| the-gate-with-no-doorman | own | image | small-plates | ch.6 |
+| the-gate-with-no-doorman | own | image | small-plates | ch.7 |
 | the-god-is-brother-to-your-toast | own | joke | comfort | ch.6, the other half of the log |
 | the-gourd-is-gods-aftercare | own | joke | ant-spider | ch.17 |
 | the-ground-takes-the-stand | own | image | oaths | ch.26: the floor tells its news |
@@ -177,7 +177,7 @@ None.
 | the-neighbours-bins | own | image | forgiver | ch.1, 4, 11, 20: feud ends with bins brought in |
 | the-numeral-one | own | number | the-one-name | ch.1, 23 |
 | the-one-thread | own | image | the-one-thread | title, ch.1, 6, 24 |
-| the-plates-are-small | own | joke | small-plates | ch.4, 16, 17, title |
+| the-plates-are-small | own | joke | small-plates | title, ch.4, 19, 20 |
 | the-porch-light-is-on-a-timer | own | joke | table | ch.7 |
 | the-prayer-that-stands-behind-the-till | own | joke | thunder | ch.7 |
 | the-red-cord-in-the-window | own | image | in-between | ch.2, 5 |
@@ -218,7 +218,7 @@ None.
 | where-she-went-we-know-not | own | image | banner-wall | ch.6: the ship with no theory, leave a lamp on inside the sentence |
 | who-is-building-whom-a-house | own | joke | crown | ch.5, 27, title |
 | whoever-stays-by-the-baggage | own | image | shepherd | ch.6, 11, 19 |
-| wisdom-was-playing | own | echo | three-moods | ch.3, Lady Wisdom at play before the mountains |
+| wisdom-was-playing | own | echo | three-moods | ch.4, Lady Wisdom at play before the mountains |
 | write-it-on-your-hand | own | image | the-charioteer | ch.2 |
 | writing-in-the-dirt | own | image | word | ch.9 |
 | yeast-already-in | own | image | carpenter-1 | ch.21, title |
