@@ -38,6 +38,6 @@ Follows Carpenter I ("The Yeast Is Already In") from the two-stage healing to th
 
 ## Ledger
 image | the-father-who-runs | ch.7 | own
-retired | so-he-said-construction | ch.2 | own
+joke | so-he-said-construction | ch.2 | retired
 image | walls-around-the-light | ch.2 | own
 image | known-by-the-way-he-breaks-bread | ch.27 | own
