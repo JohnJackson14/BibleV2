@@ -43,3 +43,12 @@ Caste verse (10.90.11-12) cut; the chapter says so and states the opposite. No b
 - Ch. 13: help line kept; "the cure" reworded so a line of scripture is not offered as a cure for addiction.
 - "Do you see" now appears once (ch. 20). "Oldest in the world" claims softened in ch. 1, 5, 9 (not true as stated).
 - Small rhythm fixes in ch. 2, 4, 6, 7, 12, 14, 17, 21. Still 22 chapters, 140 verses. Token cost: not recorded.
+
+## Ledger
+echo | burning-bush | ch.1; also in other books | retired
+echo | genesis-waters | ch.6 | own
+joke | wheels-wheels-again | ch.8, 14 | own
+image | frogs-are-priests | ch.19 | own
+joke | the-missing-page | ch.13, gambler's hymn | own
+image | fire-opens-and-closes-the-book | ch.22 | own
+catchphrase | what-god-shall-we-adore | ch.6 | own

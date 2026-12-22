@@ -43,3 +43,11 @@ Righteous, Shammai, Gamliel, Tarfon), reworked from the wider text. Not a transl
   fast pair of hands") without reusing its "never met" line.
 - Hard limits rechecked. 5:4 no longer labels any giver "wicked" or "stingy"; 12:1 drops "fortune"; 10:1 drops
   reward/punishment bookkeeping; 9:1 calls Amnon's act wanting, not love. No group is a target anywhere.
+
+## Ledger
+image | chain-of-hands-and-the-lamp | ch.1, 13 | own
+joke | sponge-funnel-strainer-sieve | ch.5 | own
+joke | four-and-four-and-four | ch.5 | own
+number | the-countdown-of-tens | ch.10 | own
+joke | the-three-legged-stool-test | ch.2 | own
+catchphrase | it-does-not-deliver | ch.8 | own

@@ -43,3 +43,11 @@ Not a translation of any source: every verse is rewritten in the charter voice.
   ch.6 v5, ch.10 v3 (pasture calls back to the cow in ch.2); ch.6 v1, ch.7 v8, ch.8 v1 sharpened.
 - Hard limits rechecked, all hold. "Nearly in its own words" (ch.5 v2) and "as the verse says"
   (ch.10 v3) removed so nothing reads as quotation of the source. Cost: not recorded.
+
+## Ledger
+image | the-cow-files-a-complaint | ch.2 | own
+image | fork-behind-your-eyes | ch.4 | own
+number | six-lamps-plus-one | ch.9 | own
+image | rebbe-nachman-narrow-bridge | ch.13 | own
+joke | counts-to-three-then-quits | ch.16 | own
+image | the-altar-was-your-mouth | ch.11 | own

@@ -43,3 +43,11 @@ Source: `palicanon-soma-thig` (Therigatha, Bhikkhuni Soma, CC0), credited in `so
   Weakest chapters (10, 12, 13) got new closing asides; ch.1 v5 speaker line untangled.
 - Hard limits rechecked verse by verse; self-harm cuts hold (ch.14 v6 refuses the act). Softened: ch.2 v3 "may I not
   be born again"; ch.6 v4 (fire-tending) and ch.9 v3 ("one ignorant person") so no living practice is mocked.
+
+## Ledger
+image | mortar-pestle-husband | ch.1 | own
+joke | half-price-twice | ch.2, 15 | own
+image | mustard-seed-house-to-house | ch.5; also Closest Thing, Wide-Awake | retired
+catchphrase | wash-your-feet | ch.4 | own
+image | getting-off-the-wheel | ch.15 | own
+image | sumedha-opens-the-door | ch.16 | own

@@ -43,3 +43,11 @@ Not a translation of either; the text says so in chapter 1.
 - Hard limits tightened: ch 3 v18 "healer of every sickness" now says heartsickness and sends the rest to the pharmacy; ch 3 v6 "wants no life", ch 7 v2 "tired out by his own life" and ch 4 v8 "threw himself over" reworded; ch 5 v18 "the ungodly" became "the company that makes you cruel" (could read as aimed at non-believers).
 - Consistency: ch 9 v2 arithmetic wording fixed (digits are cubed, not the sum); ch 9 v11 quotes whisper one as ch 1 v6 has it; Love is "it" throughout ch 3 v7.
 - Token cost: not known.
+
+## Ledger
+number | 153 | ch.1, 9: sayings, fish, 1+2+...+17 | own
+number | seven-rooms-one-breath | whole book | own
+joke | parking-dispute-committees | ch.5 | own
+image | the-light-is-not-tinted-the-glass-is | ch.5 | own
+image | the-watchman-chases-the-lover-to-the-beloved | ch.4 | own
+image | it-found-you-asleep-and-will-be-back | ch.7 | own

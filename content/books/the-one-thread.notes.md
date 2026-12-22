@@ -43,3 +43,11 @@ every verse is rewritten in the charter voice. The title names the Master's "one
 - Fixes: "how would I dare to die" (14.1); "Livers" (7.7); ch. 23 v7 no longer calls poverty shameful; singing moved
   to ch. 18 v6 so the stable fire stands alone.
 - Hard limits rechecked on all 169 verses (no group or living person targeted, no harm, no translation claim): clean. Cross-references (ch. 23, ch. 24) hold. JSON indent 2.
+
+## Ledger
+image | the-one-thread | title, ch.1, 6, 24 | own
+joke | night-four | ch.2 | own
+image | two-scrolls-one-empty-chair | ch.11 | own
+image | cup-with-no-corners | ch.9, 12 | own
+catchphrase | slow-mouth-fast-hands | ch.3; quoted in Relay ch.4 | shared
+image | the-stable-fire-and-the-horses | ch.18 | own

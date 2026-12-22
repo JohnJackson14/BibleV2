@@ -43,3 +43,12 @@ Source: `dhammapada-sujato` (Sujato, CC0). Credited in `sources`. Not a faithful
 - Island bit: only "Make an island of yourself" is counted (16 twice, 21 once); 16 v5 now marks ch.2 as BUILD versus BE.
 - Small fixes: 1 v2 (reader sees one verse, not two), 6 v3, 12 v4 bamboo, 14 v3 ends on the epiphany, 15 v2.
 - Hard limits rechecked, all clear. 19 v7 "last body" gains "no hurry to take this one off"; 21 v6 drops "veins showing".
+
+## Ledger
+image | wheel-behind-the-ox | ch.1; echoed in Twin Spirits ch.4 | shared
+image | island-of-yourself | ch.2, 16, 21 | own
+name | the-wide-awake-one | whole book | own
+image | finger-and-moon | ch.17; also Twin Spirits ch.14 | shared
+joke | five-words-one-hook | ch.15 | own
+catchphrase | not-a-family-name | ch.21, the one who is already there | own
+image | the-moon-was-never-gone | ch.13, clouds are weather | own

@@ -41,3 +41,11 @@ Result: 27 chapters, 192 verses (pass 1: 159). Each verse is a merged passage, s
 - Respect: 9.3 both libraries "leave the question open" (was "come up empty"); 20.7 Hindu observances listed as ways of praise, not set against sainthood; 26.3 label rule applied to the narrator first.
 - Softened: "slave Nanak" to "servant"; "perverse" to "turned toward themselves"; 19.5 on family; 18.4 "they are nothing"; 27.4 proverb about the blind man cut. "Sacrifice" idiom glossed once (7.7) so it cannot read as self-harm.
 - Some He/Him for God neutralized (16, 19, 20, 21); a few remain in hymn lines. Hard limits rechecked: none crossed. Token cost: not measured.
+
+## Ledger
+number | the-numeral-one | ch.1, 23 | own
+catchphrase | no-hindu-no-muslim-both-houses-stand | ch.10 | own
+joke | nobody-wrote-down-the-date | ch.9 | own
+joke | i-am-the-only-one-not-singing | ch.13 | own
+image | langar-unseen-kitchen | ch.10, 19 | own
+image | head-in-the-palm-of-the-hand | ch.27 | own

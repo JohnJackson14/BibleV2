@@ -41,3 +41,12 @@ verse is rewritten in the charter voice. "Upanishad" ("sit down close") gives th
 - Sleep resolved as an arc, no repeat: ch.5 you go home nightly and forget; ch.9 home asleep does not count; ch.17 now about what stays awake (roosting-birds/home image cut; the bracket ties the three).
 - Counts fixed: ch.1 ladder now has its 8 rungs (the "verse" rung was missing) and ch.18's descent echoes it (YES / YOU); ch.7 fifteen landings; ch.15 Death really runs fifth (king of gods, Wind restored); ch.18 Bhrigu: five answers = the five coats, instruction given five times (was "walks back five times", it is four). Ch.13's "said twice" now pays off in ch.16.
 - Hard limits rechecked, four guards added: ch.12 the boy walks home from Death; ch.8 healing is "over there, keep your appointments"; ch.7 pain "not cancelled"; ch.18 food is "first medicine", not a cure-all. Nothing targets a group or person; nothing claims translation. Brackets 49. Token cost not recorded.
+
+## Ledger
+catchphrase | you-are-that | ch.6 | own
+number | one-hundred-and-one | ch.9, 15 | own
+image | dogs-singing-hymns | ch.2 | own
+joke | death-keeps-a-guest-waiting | ch.12-13 | own
+image | two-birds-one-tree | ch.16 | own
+image | five-coats | ch.18 | own
+image | there-was-never-any-distance | ch.18 ending | own

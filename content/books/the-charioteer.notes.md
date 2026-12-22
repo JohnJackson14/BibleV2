@@ -43,3 +43,13 @@ Arjuna "the archer", Sanjaya "the one who told it to a king who could not see".
   (keep your friends, your doctor); ch.14 v4, ch.6 v9 reworded. Violence and caste rechecked: clean.
 - Strengthened ch.10, 14, 15 v2 (lists trimmed, weak jokes replaced); small fixes in ch.3, 5, 6, 7, 11.
 - Kept the Hillel echo (ch.8 v8). Owner question: sage is "he" here, "she" in Unnamed Thing. Token cost: not measured.
+
+## Ledger
+joke | a-different-weekday-opener | ch.1; also Closest Thing, Wide-Awake | retired
+catchphrase | not-a-conspiracy-a-chorus | ch.4 | retired
+echo | hillel-on-one-foot | ch.8 | own
+catchphrase | time-is-not-hiring | ch.11 | own
+number | four-eighteens | ch.1, 15 | own
+catchphrase | the-fruit-is-not-your-department | ch.4 | own
+image | write-it-on-your-hand | ch.2 | own
+name | the-driver-and-the-archer | whole book | own

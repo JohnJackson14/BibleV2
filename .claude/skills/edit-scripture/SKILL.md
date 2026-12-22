@@ -41,3 +41,5 @@ After each pass: validate the JSON (`python3 -m json.tool`), commit with the pas
 - Never present V2 text as a faithful translation of the source, in the text or the app.
 - Keep credits for every source used in `sources`; the app shows them.
 - Don't edit sources marked "Edits not allowed" without the owner's confirmed permission.
+- Read `content/LEDGER.md` first; claim at most 3 new `own` items in your notes' `## Ledger`; never reuse an `own` or
+  `retired` item; use a `shared` item at most once.

@@ -42,3 +42,15 @@ every chapter is rewritten in the charter voice. The title names the Way "the Un
 - Own-number references verified: 53 is ch. 53; 55 says "fifty-five of sixty-eight".
 - **Owner question:** the wise one is "she" throughout (the commander in ch. 28 is "he"). Kept. Say if you want
   "they" or a mix instead. Token cost: not known.
+
+## Ledger
+joke | sleepless-narrator | every book | retired
+image | the-coin | ch.2; echoed in Charioteer and Closest Thing | retired
+catchphrase | never-a-coincidence | ch.2; also First Fire, Wide-Awake | retired
+catchphrase | that-is-the-whole-book | ch.47, 68; used across the set | retired
+catchphrase | rain-does-not-check-your-name | ch.5 | own
+image | hole-in-the-wheel | ch.11 | own
+image | valley-and-low-water | ch.8 and "Water Again" | own
+image | pull-the-thread | ch.14 | shared
+joke | book-written-to-say-talking-does-not-help | ch.47 | own
+image | close-the-book-go-outside | ch.68 coda; also Charioteer, First Fire | retired
