@@ -14,3 +14,12 @@
   narrator. Never mock any tradition or its followers; the joke is the cosmos and the narrator.
 - Cut hard: keep roughly 30–50% of the slice. Plain modern English, charter voice, real teaching underneath.
 - Parallel agents share the repo: touch only your two files; run no git commands that change state.
+
+## Pass 2 (Opus revision) checklist
+- Read CHARTER, SKILL.md, this file, LEDGER, the plan's "Hard-limit handling", then the book, its notes and its slice.
+- Re-check every hard limit verse by verse. Resolve each open item in the notes.
+- Fix lost meaning against the slice, weak or repetitive verses, jokes that collide with the ledger or a neighbouring book.
+- If the draft is under 30% of the slice, add back the strongest missing lines.
+- Add `## Pass 2` (≤10 lines) to the notes; keep notes ≤45 lines and `## Ledger` valid.
+- Touch only your two files; no git; don't run build_ledger.py. Validate with `python3 -m json.tool`.
+- Report in ≤4 lines: what changed, counts, anything left for the final pass.
