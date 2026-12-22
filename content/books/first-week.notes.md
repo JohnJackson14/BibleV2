@@ -1,7 +1,7 @@
 # The Week That Never Ended: notes
 
 Base: World English Bible (`web`, Gen 1-11) and Pickthall (`quran-pickthall`, 71 and 11:25-49).
-Not a translation of either: every chapter is rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
+Not a translation of either: every chapter is rewritten in the charter voice. Pass 1 (draft), pass 2 (revision), pass 3 (final). Token cost: not known.
 
 ## Shape
 13 chapters, 122 verses, about 24 KB (about half the slice). Order: Gen 1-4, 5, 6, the Quran's Noah, the flood, after it, Babel.
@@ -32,8 +32,12 @@ Not a translation of either: every chapter is rewritten in the charter voice. Pa
 - Seventy times seven (Carpenter 2 owns it) replaced. Cain's "YES" beat (Other Hands ch. 23) replaced: God answers
   with the ground. "Keeps me up" lines cut (sleepless-narrator is retired). "Relay" wording dropped (book title).
 - Ch. 4: extra "do not touch" rule no longer pinned on the woman; ch. 12 restores the meat permission (9:3).
-- Q71 overlaps Oaths ch. 5 (fingers in ears); different joke kept, leave for final pass to check.
-- Open for final: tighten ch. 9 (long), rhythm of the new ch. 10-11 verses.
+
+## Pass 3
+- Ch. 9 tightened (about 8% shorter). Checked against the rebuilt Oaths ch. 5: fingers-in-ears is ours alone now;
+  dropped our "public and private" and "rain as a GOOD thing" beats, which Oaths carries. "Same water, two ways in" stays.
+- Ch. 10-11 rhythm: fewer stutters. Ch. 11 reordered so "Go down, with peace" comes after Noah waits for it, not before.
+- Facts fixed: dove is sent three times (Gen 8:8-12); the Shem list is nine names, "ten names" cut (ch. 13).
 
 ## Ledger
 echo | seventh-day-has-no-evening | title, ch.2, 13 | own

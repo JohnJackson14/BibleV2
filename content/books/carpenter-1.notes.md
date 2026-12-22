@@ -1,4 +1,4 @@
-# The Yeast Is Already In (Carpenter I): pass 1 draft
+# The Yeast Is Already In (Carpenter I)
 
 Base: World English Bible (Mark 1:1-8:26 spine; Matthew 1-2, 5-7, 13; Luke 1-2, 4, 7, 10); Quran 19:16-34
 (Pickthall). One harmonized telling, birth to Galilee. Carpenter II picks up at Mark 8:27.
@@ -30,6 +30,13 @@ Base: World English Bible (Mark 1:1-8:26 spine; Matthew 1-2, 5-7, 13; Luke 1-2, 
   Pharisee/Herod yeast turned on the reader's shelf (ch.28). "Fetus" now "not even born yet" (ch.3).
 - Ch.24 Samaritan gets Jesus's "moved in his guts" verb, flagged; ch.25 reworded to avoid a third repeat.
 - 28 chapters, 265 verses. Nothing open for the final pass beyond rhythm.
+
+## Pass 3
+- Ch.7 brackets shortened: servant/Son still rules nothing; Miriam bracket drops the "stayed up late" tag (retired
+  sleepless-narrator). Infant's speech, "Such was Jesus, son of Mary" and Mary's words untouched.
+- Ch.27: verse 2 gloss and the "both" bracket trimmed; "little dogs" still hard, children still fed first.
+- Ch.24 Samaritan bracket moved out of mid-sentence; ch.22 "local scary guy" reworded; ch.9 no longer repeats
+  ch.19's "It does not work". Hard limits re-read: nothing new to cut. 28 chapters, 265 verses, ~44% of slice.
 
 ## Ledger
 image | yeast-already-in | ch.21, title | own

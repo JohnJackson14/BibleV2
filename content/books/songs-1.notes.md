@@ -1,4 +1,4 @@
-# The Book of Yelling Upward (book 13, Songs I) — pass 2 revision
+# The Book of Yelling Upward (book 13, Songs I) — pass 3 final
 
 Source: World English Bible, Psalms 1–72 (public domain). Cost: not recorded.
 
@@ -32,6 +32,11 @@ Psalms 2, 3, 5, 7, 9, 11, 17, 20, 21, 25, 26, 28, 33, 35, 38, 45, 47, 48, 52, 54
   37:4–5 "roll it" (ch. 22), 46:7 God of Jacob (ch. 28), 49:20 (ch. 29).
 - Ch. 39 ends by handing over to Songs II ("singing anyway").
 - Hard limits re-checked: every enemy prayer aimed inward; no people or nation targeted.
+
+## Pass 3
+- Read whole; 13 small rhythm and clarity fixes (ch. 1, 3, 12, 16–19, 28, 32–34). No structure changed.
+- Dropped the second puddle (ch. 19) and "said twice" (ch. 33); ch. 18 bracket now says "song twenty-two".
+- Hard limits re-checked: clean. Handover to Songs II (ch. 39 v1, v7) untouched. 274 verses, ~6,760 words.
 
 ## Ledger
 joke | selah-vote-for-breathe | ch.23 | shared

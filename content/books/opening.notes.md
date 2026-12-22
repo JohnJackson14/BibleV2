@@ -29,7 +29,14 @@ Verse numbers below are standard Quran numbering (checked in pass 2); the slice 
 - 2:115 and 2:256 given their closing attributes back (vast/knowing, hears/knows); 2:142 qiblah reframed
   so the direction is honoured, not dismissed. Ch.4 cow story now opens on the narrator before anyone laughs.
 - Ch.13 "the old book" -> "two surahs" (no replacement framing). Notes' verse ranges corrected (chs. 10, 13).
-- Open for final: owner check on Muhammad rule (plan says pending); ch.3 "Traffic" aside is borderline glib.
+
+## Pass 3 (Fable final)
+- Ch.3 "Traffic" aside cut; the line now leans on the source's own "for a while". Ch.9 "[Also water.]" cut.
+- Ch.11 "where they put it" -> "where it comes" (no hint of human arrangers). Ch.2 letters: "no explanation offered";
+  2:4 subject fixed to "They trust" (the careful, not the book).
+- Ch.4 opening: "pocket change" -> "something small" (money quip beside "Children of Israel" removed).
+- Ledger neighbours avoided: ch.10 "soup" -> "pass the plate" (oaths), ch.5 "stove" -> "bin" (weeping-2).
+- Muhammad rule kept as the default: not named, voiced, addressed or depicted anywhere. Hard limits re-checked.
 
 ## Ledger
 joke | ordering-a-yellow-cow | ch.4 | own

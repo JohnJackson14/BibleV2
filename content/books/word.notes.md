@@ -1,4 +1,4 @@
-# The Book of the Word That Moved In (pass 2 revision)
+# The Book of the Word That Moved In (pass 3 final)
 
 Base: John (`web`), from `build/slices/b24-word.txt`. 21 source chapters became 23.
 
@@ -27,6 +27,14 @@ Base: John (`web`), from `build/slices/b24-word.txt`. 21 source chapters became 
 - Feet: Jesus' "wash one another's feet" said once, never as a refrain; 13:14 no longer says "washed your feet". No collision.
 - 153: the catch and the counting stay (ch.23:2), no number. Small fixes: "Nine words" (ch.8:4), ch.9:8 aside.
 - Open for Fable: none. Token cost: not known.
+
+## Pass 3
+- Read aloud end to end; 12 verses tightened for rhythm (1:7, 1:9, 3:2, 5:9, 9:10, 13:2, 14:8, 18:4, 18:6, 19:4, 19:9, 23:5).
+- Hard-limit re-read, every verse: no "the Jews" as opponents, no devil-parentage, no replacement, no Judas-and-money.
+- 1:9 no longer says "everyone in the good parts is family" (implied the opponents were not); now "these are his people".
+- 9:10 "the Name from the thornbush" became "the Name Moses was given": burning-bush is a retired echo in the ledger.
+- 14:8 "And it was night. Three little words" was four words; now "It was night. Three words". 19:9 calls back "burn the chart".
+- Counts: 23 chapters, 208 verses, about 6,640 words (32% of the slice). Nothing open.
 
 ## Ledger
 image | the-gardener-says-your-name | ch.16, 21 | own
