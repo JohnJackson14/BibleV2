@@ -1,7 +1,7 @@
 # The Heart, Not the Height (book 7): notes
 
-Pass 1 (Draft). Base: World English Bible (`web`, 1 Samuel). Not a translation.
-20 chapters, 284 verses, about 35 KB (about 29% of the slice). Token cost: not known.
+Pass 1 (Draft), Pass 2 (Revision). Base: World English Bible (`web`, 1 Samuel). Not a translation.
+20 chapters, 298 verses, about 40 KB (about 30% of the slice). Token cost: not known.
 
 ## Shape
 Plot order of 1 Samuel. Threads: robes (Hannah's, the torn hem, Jonathan's gift, the cave, Endor);
@@ -22,11 +22,19 @@ the share-alike law); Jabesh, rescued on Saul's first day, buries him.
 
 ## Added
 - Narrator's lament for Saul (not David's song, which belongs to the next book) with a plain turn to
-  the reader: do not sit with the dark alone.
+  the reader: the dark lies about nobody being sorry; let the friend, the harp, the healer in.
 
-## Open for revision
-- Check ch.20 lament and reader note against the self-harm limit; check 1SA 31:9-10 body on the wall is restrained.
-- 2:6 "brings down to the grave and brings up" is kept as Hannah's poetry.
+## Pass 2
+- 1SA 15: Saul's charge is now "listen, take nothing for yourself", so the sheep convict greed, not unfinished killing.
+- Gilboa: "Saul fell there too, with his sons"; no method, no teasing aside ("I will not walk you through it" is Banner Wall's).
+- Reader note rewritten from his own "nobody is sorry for me" under the tamarisk, answered by Jabesh burying him under
+  one; no longer echoes Last Record's "do not sit alone with it... call". 31:9-10 kept restrained: armor and body on the
+  wall, no head; needed for the Jabesh rescue. 2:6 kept as Hannah's poetry.
+- Added back: Hannah's "given as long as he lives", no blacksmith in Israel, "little in your own eyes", God not
+  repenting yet grieving, seer/prophet, "who is their father", David's reference, Saul's fear, Goliath's sword in cloth,
+  parents to Moab (Ruth), Rock of Parting, the cave proverb, "Fool is his name", Achish's "angel of God", the statute.
+- Ch.8 retitled "Bright Eyes" (In-Between has "Honey in the Lion").
+- For final pass: Crown ch.1's messenger tells a method ("leaning on his spear... finish him"); not this file.
 
 ## Ledger
 image | the-robes-keep-coming-back | ch.3, 9, 12, 15, 18 | own

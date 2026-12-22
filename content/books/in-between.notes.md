@@ -1,7 +1,7 @@
 # Wherever You Go: notes
 
 Base: World English Bible (`web`): Josh 1-6, 24; Judg 4-8, 13-16; Ruth; plus Judg 9:1-23 for Jotham.
-Not a translation: rewritten in the charter voice. Pass 1 (draft). Token cost: not known.
+Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revision). Token cost: not known.
 
 ## Shape and merges
 - 21 chapters: Joshua 1-6, Deborah 7-8, Gideon 9-12, Jotham 13, Samson 14-17, Ruth 18-21.
@@ -19,11 +19,14 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft). Token cost: n
 - Jael told soberly, no anatomy. Samson's death has no method and no cheering; the revenge loop is named as a trap.
 - Ruth is taken in marriage, not "purchased". Samson's wife's treatment is said aloud.
 
-## Open for pass 2
-- Jael: "Blessed among women of the tent" kept from the song; check it stays within the violence limit.
-- Samson's prayer for revenge and death is kept, with narrator distance; check tone against self-harm limit.
-- Rahab/Passover lintel and "wing"/"cloak" wordplay: verify they read as echo, not as a claim of translation.
-- Confirm Judg 9 belongs in scope.
+## Pass 2 (Opus revision)
+- Hard limits re-checked verse by verse. Jericho: only the wall falls, no herem, no taking of the city. Samson's death: no pillars, no method; prayer for revenge and death named as despair, not courage, with an added "remember me" turn toward getting help (ch.17:5-6).
+- Jael (ch.8:11): the song's blessing is now heard as relief after twenty years, the narrator declines to sing along with the hammer. Ch.7:12 stays sober.
+- Jotham (ch.13) kept, in the plan's spirit; source is WEB Judg 9:7-21 from `/mnt/project-files/sources-structured/web/JDG.json`, outside the slice. Curse (9:16-20) cut.
+- Ruth receives Wilderness's pointer: "redeemer" in ch.20:5-6, 11 and ch.21:2, 11 (Ruth 3:9, 4:14-15 "restorer of life", restored).
+- Ch.6:16 Joseph's bones reworded so it no longer echoes Dreamer's luggage joke. Ch.21:10 points ahead to Shepherd's "ten sons".
+- Rahab/lintel and "wing" read as echo and wordplay, not translation claims. Draft is ~41% of the slice by length.
+- For pass 3: Deborah's "Hasn't God told you to go?" (ch.7:4, 8) and "the stars fought" (ch.8:10) are God-backed battle, not commanded killing; check tone.
 
 ## Ledger
 image | the-red-cord-in-the-window | ch.2, 5 | own

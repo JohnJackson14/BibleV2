@@ -19,12 +19,12 @@ None.
 | a-prophet-labels-his-opinion | own | joke | seed | ch.16: Alma marks a guess as a guess |
 | a-thousand-and-five | own | number | missions | ch.11: each had a name, none saved |
 | almond-is-watching | own | echo | weeping-1 | ch.1, 17 |
-| ashes-rearranged-into-a-garland | own | image | comfort | ch.18, pe'er and efer |
+| ashes-rearranged-into-a-garland | own | image | comfort | ch.17, pe'er and efer |
 | back-pass-back-wall-back-side | own | joke | tower-speech | ch.14: the exit announced three times |
 | balaam-loses-argument-to-donkey | own | joke | wilderness | ch.9 |
 | book-written-to-say-talking-does-not-help | own | joke | the-unnamed-thing | ch.47 |
 | bread-called-what-is-it | own | name | way-out | ch.10, 17 |
-| bring-the-coat | own | image | letters-2 | title, ch.22 |
+| bring-the-coat | own | image | letters-2 | title, ch.5, 14, 22, 25 |
 | bring-your-own-stones | own | image | last-record | ch.9-10, 22 |
 | broom-for-the-frailest-house | own | image | ant-spider | ch.8: the dewy spider house of job title and being right |
 | burning-bush | retired | echo | the-first-fire | ch.1; also in other books |
@@ -117,7 +117,7 @@ None.
 | rhoda-leaves-him-on-the-step | own | joke | open-doors | ch.10, 20 |
 | riding-prayer-on-the-bus | own | image | forgiver | ch.6 |
 | rizpah-keeps-the-birds-off | own | image | crown | ch.16 |
-| said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 22 and title |
+| said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 21 and title |
 | sandwich-inside-the-vapor | own | image | three-moods | ch.22, the Preacher hands you lunch inside the vapor |
 | selah-vote-for-breathe | shared | joke | songs-1 | ch.23 |
 | selah-vote-for-breathe | shared | joke | songs-2 | ch.46 |
