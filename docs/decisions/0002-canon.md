@@ -13,7 +13,7 @@ One base translation per work; other translations are used only to check meaning
 | Work | Base | Scope |
 |---|---|---|
 | Tao Te Ching | `tao-legge` | Full (done: "The Book of the Unnamed Thing") |
-| Hebrew Bible | `tanakh-jps1917` | Full |
+| Hebrew Bible | World English Bible (see 0003) | Full |
 | New Testament | World English Bible (public domain, to add) | Full |
 | Quran | `quran-pickthall` | Full |
 | Book of Mormon | `mormon-lds` | Full |

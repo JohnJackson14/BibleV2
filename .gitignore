@@ -11,3 +11,6 @@ Thumbs.db
 # Env files
 .env
 .env.*
+
+# Generated source slices
+build/
