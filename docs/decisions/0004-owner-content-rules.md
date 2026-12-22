@@ -1,6 +1,6 @@
 # 0004: Quran unchanged, one name for God, no jokes
 
-- Status: Accepted (supersedes the Quran rows of 0002 and the "funny" line of the charter's voice)
+- Status: Accepted; its Quran parts are superseded by 0005 (supersedes the "funny" line of the charter's voice)
 - Date: 2026-12-22
 
 ## Context

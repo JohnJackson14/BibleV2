@@ -15,7 +15,7 @@ revelation that sees the hidden connections between everything, and somehow land
 - Readable aloud. No emoji, no hashtags, no internet slang that dates fast ("based", "ratio").
 
 ## What may change
-The Quran is never rewritten: it is kept as is, verbatim Pickthall (decision 0004). Everything else: teachings, order, names. Cut, merge, and add new books and passages. Cross-reference other
+Bible V2 uses no Quran material at all (decision 0005). Everything else: teachings, order, names. Cut, merge, and add new books and passages. Cross-reference other
 traditions freely; the hidden unity of all scriptures is a running theme.
 
 ## Hard limits (never cross, whatever the source or the bit)

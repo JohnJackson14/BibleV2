@@ -9,6 +9,8 @@ OK = public domain / CC0 / CC BY / free-use statement (credit where required) ·
 
 ## Quran
 
+Not used in Bible V2 (decision 0005).
+
 | id | verses | edit status |
 |---|---|---|
 | `quran-rowwad` | 6105 | Edits not allowed |

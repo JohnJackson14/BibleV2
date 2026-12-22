@@ -26,8 +26,8 @@ Pairs with "Other People's Mail" without reusing its body jokes or its frame.
 - Added back: COL 4:9 Onesimus as "one of you", COL 4:16 lost Laodicea letter, COL 4:18 "remember my chains"; PHI 2:25-27
   Epaphroditus; 1TH 4:9, 5:15b; 2TH 3:16; 1TI 2:6, 6:17 "everything to enjoy"; 2TI 4:10-11 (Mark "useful", paying off
   Open Doors ch.11-12 and the Onesimus name), 4:17 "Christ stood by me"; PHI 2:17 echo in ch.22.
-- Collisions fixed: "not yours" opener (Letters I frame), "twice in case it bounced off" (Comfort), Quran 2:115 (Opening,
-  Charioteer) and 41:34 (Forgiver) swapped out, "I have not slept" (retired), "All. In. All." and "drawer" (Letters I).
+- Collisions fixed: "not yours" opener (Letters I frame), "twice in case it bounced off" (Comfort), two cross-references
+  shared with Opening, Charioteer and Forgiver swapped out, "I have not slept" (retired), "All. In. All." and "drawer" (Letters I).
 
 ## Pass 3
 - Collision fixed: ch.9 v13 (Tao Te Ching 11 pot and hole, own of Unnamed Thing) is now tzimtzum; ch.25 chair is a sofa.
@@ -37,7 +37,7 @@ Pairs with "Other People's Mail" without reusing its body jokes or its frame.
 - Jokes cut and said straight (kettle, parking, bus stop, tyre, socks, laundry, "Woodlice", packed lunch, pliers,
   "I have mentioned it"); brackets, ALL-CAPS, teachings and every hard-limit fix kept (Eph 2, 5:21, doctors, Philemon).
 - God is "God": "the Lord is near", "Lord of peace", "servant of the Lord", "the management" now God; "the Lord" meaning
-  Christ now "Christ" (ch.16, 22, 24); creed "Jesus Christ is Lord" and "one Lord" kept. No Quran passages.
+  Christ now "Christ" (ch.16, 22, 24); creed kept. Quran material removed under decision 0005; none left.
 
 ## Ledger
 image | bring-the-coat | title, ch.5, 14, 22, 25 | own

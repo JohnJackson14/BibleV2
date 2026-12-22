@@ -1,4 +1,4 @@
-# Brief for the 46 big-text books (read with SKILL.md)
+# Brief for the 38 big-text books (read with SKILL.md)
 
 - Your source is ONLY `build/slices/<slug>.txt` (one verse per line with a reference). Build it first if missing:
   `python3 -I scripts/slice_sources.py <slug>`. Lines starting with `~` are margin: never use them.
@@ -8,10 +8,10 @@
   End your notes with a `## Ledger` section claiming ≤3 new `own` items (`kind | key | where | claim`).
 - Your book's sources and scope are in the plan's "Books" list. Output `content/books/<slug>.json` + `.notes.md`
   with the slug without its `bNN-` prefix (e.g. `first-week`) and `"sources"` naming the base(s):
-  `web` for Bible books, `quran-pickthall`, `mormon-lds`.
+  `web` for Bible books, `mormon-lds`.
 - Names: everyone keeps their real names. God may be called many things; don't invent a single new V2 name.
-- The Quran is never rewritten (decision 0004): it lives verbatim in `quran.json`. A Quran passage merged into another
-  book is quoted from Pickthall word for word. Never mock any tradition or its followers.
+- No Quran (decision 0005): no Quran book, and no Quran quote, paraphrase, echo or Quran-only figure in any book.
+  Never mock any tradition or its followers.
 - No jokes or comic bits anywhere; God is always "God" (decision 0004).
 - Cut hard: keep roughly 30–50% of the slice. Plain modern English, charter voice, real teaching underneath.
 - Parallel agents share the repo: touch only your two files; run no git commands that change state.
@@ -41,7 +41,7 @@
   brackets stay. Intense and strange, never funny. Keep every teaching and every hard-limit fix.
 - God is "God" everywhere: replace LORD, Yahweh, the Holy One, the Most High, Elohim, Adonai and the like when they name
   God. Keep other people's real names.
-- Any Quran passage: replace it with Pickthall's exact words from `content/books/quran.json` (keep "Allah" there).
+- Any Quran material (quote, paraphrase, echo, surah reference, Quran-only figure or tradition): cut it (decision 0005).
 - Notes: add `## Tone pass` (≤6 lines); turn `## Ledger` jokes into images or echoes, or set the claim (4th field) to `retired`, e.g. `joke | key | ch.3 | retired`; keep the
   format `kind | key | where | claim` and notes ≤45 lines. Touch only your two files; no git; validate with
   `python3 -m json.tool`. Report in ≤3 lines.

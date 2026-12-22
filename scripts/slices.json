@@ -1,8 +1,8 @@
 {
   "slices": {
-    "b01-first-week": ["web:GEN 1-11", "q:71", "q:11:25-49"],
+    "b01-first-week": ["web:GEN 1-11"],
     "b02-tent-people": ["web:GEN 12-36"],
-    "b03-dreamer": ["web:GEN 37-50", "q:12"],
+    "b03-dreamer": ["web:GEN 37-50"],
     "b04-way-out": ["web:EXO 1-20", "web:EXO 32-34"],
     "b05-wilderness": ["web:LEV 19", "web:LEV 25", "web:NUM 11-14", "web:NUM 16-17", "web:NUM 20-24", "web:NUM 27:1-11", "web:DEU 1-11", "web:DEU 15", "web:DEU 24:14-22", "web:DEU 30-34"],
     "b06-in-between": ["web:JOS 1-6", "web:JOS 24", "web:JDG 4-8", "web:JDG 13-16", "web:RUT"],
@@ -21,7 +21,7 @@
     "b19-weeping-2": ["web:JER 30-45", "web:LAM"],
     "b20-wheels": ["web:EZE 1-24", "web:EZE 33-37", "web:EZE 47:1-12"],
     "b21-ten-voices": ["web:HOS", "web:JOE", "web:AMO", "web:JON", "web:MIC", "web:HAB", "web:ZEP", "web:HAG", "web:ZEC", "web:MAL"],
-    "b22-carpenter-1": ["web:MAR 1:1-8:26", "web:MAT 1-2", "web:MAT 5-7", "web:MAT 13", "web:LUK 1-2", "web:LUK 4:16-30", "web:LUK 7:36-50", "web:LUK 10:25-42", "q:19:16-34"],
+    "b22-carpenter-1": ["web:MAR 1:1-8:26", "web:MAT 1-2", "web:MAT 5-7", "web:MAT 13", "web:LUK 1-2", "web:LUK 4:16-30", "web:LUK 7:36-50", "web:LUK 10:25-42"],
     "b23-carpenter-2": ["web:MAR 8:27-16:20", "web:LUK 15:1-19:10", "web:LUK 24", "web:MAT 18", "web:MAT 20:1-16", "web:MAT 25"],
     "b24-word": ["web:JOH"],
     "b25-open-doors": ["web:ACT"],
@@ -37,15 +37,7 @@
     "b35-seed": ["bom:Alma 30-42"],
     "b36-banner-wall": ["bom:Alma 46", "bom:Alma 53", "bom:Alma 56-57", "bom:Alma 63", "bom:Hel"],
     "b37-visit": ["bom:3Ne 1-11", "bom:3Ne 15-21", "bom:3Ne 23", "bom:3Ne 26-30", "bom:4Ne"],
-    "b38-last-record": ["bom:Morm", "bom:Ether", "bom:Moro"],
-    "b39-opening": ["q:1-2"],
-    "b40-family": ["q:3-4"],
-    "b41-table": ["q:5-7"],
-    "b42-thunder": ["q:8:2-4", "q:8:20-29", "q:8:61", "q:9:6", "q:9:71-72", "q:9:128-129", "q:10-11", "q:13-15"],
-    "b43-niche": ["q:16-25"],
-    "b44-ant-spider": ["q:26-39"],
-    "b45-forgiver": ["q:40-66"],
-    "b46-oaths": ["q:67-114"]
+    "b38-last-record": ["bom:Morm", "bom:Ether", "bom:Moro"]
   },
   "cut_web": [
     "EXO 32:27-29",
@@ -62,29 +54,5 @@
     "Jacob 3:5-9", "Alma 3:6-19", "Alma 46:35", "3Ne 2:14-16", "4Ne 1:10", "Morm 5:15",
     "Moro 9:8", "Moro 9:10"
   ],
-  "cut_bom_pattern": "abominable church|most abominable above all|mother of abominations|church of the devil|mother of harlots|whore of all the earth|great whore|that great pit|skin of blackness|skins of the Lamanites were dark",
-  "cut_quran": [
-    [71, 71, "And ye know of"],
-    [185, 187, "It is prescrib"],
-    [195, 198, "Fight in the w"],
-    [226, 242, "Wed not idolat"],
-    [245, 247, "(In the case o"],
-    [287, 287, "O ye who belie"],
-    [502, 503, "Allah chargeth"],
-    [510, 516, "O ye who belie"],
-    [525, 525, "Men are in cha"],
-    [667, 667, "They ask thee "],
-    [700, 700, "The only rewar"],
-    [705, 705, "As for the thi"],
-    [718, 718, "O ye who belie"],
-    [727, 727, "Shall I tell t"],
-    [1238, 1238, "Then, when the"],
-    [1262, 1263, "Fight against "],
-    [2787, 2787, "The adulterer "],
-    [2791, 2794, "As for those w"],
-    [4496, 4496, "Now when ye me"],
-    [5127, 5128, "O Prophet! Whe"],
-    [5130, 5133, "And for such o"]
-  ],
-  "quran_verse_offset": {"20": 1, "26": 1, "28": 1, "29": 1, "30": 1, "31": 1, "32": 1, "36": 1, "40": 1, "41": 1, "42": 1, "43": 1, "44": 1, "45": 2, "46": 1, "52": 1, "55": 1, "61": 1, "69": 1, "89": 1, "101": 1}
+  "cut_bom_pattern": "abominable church|most abominable above all|mother of abominations|church of the devil|mother of harlots|whore of all the earth|great whore|that great pit|skin of blackness|skins of the Lamanites were dark"
 }

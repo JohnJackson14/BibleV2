@@ -17,7 +17,7 @@ Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters
 - 1CO 7:21 keeps only "get free"; "stay as you are" dropped.
 - Safety asides: love does not mean staying where harmed (1CO 13:7); peace may need a locked door (ROM 12:18);
   ask a doctor too (thorn); "beat my body" became training.
-- Added cross-references: Habakkuk, Quran 49:13, Tao Te Ching 78, Rumi, the cave scrolls, the body fable.
+- Added cross-references: Habakkuk, Tao Te Ching 78, Rumi, the cave scrolls, the body fable; ch.32 echoes Acts 17:26 (unnamed).
 
 ## Pass 2
 - Hard limits re-checked verse by verse: ROM 1:26-27 and 1CO 14:34-35 absent; no "slaves obey"; 11:29 kept.
@@ -34,10 +34,12 @@ Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters
 - Removed every gag, aside and comic image (pancakes, sausages, cake, giraffe, umbrella, "felt so seen", etc.); same
   teaching said straight. Hard-limit fixes and safety asides kept.
 - God: "the earth is the Lord's" and "Spirit of the Lord" now "God"; "Lord" kept only where it names Jesus.
-- ch.32 Quran 49:13 now quoted verbatim from Pickthall (quran.json). ch.31 Arabia: Sinai as place only
-  (GAL 4:25, no allegory), Moses and Elijah echo.
+- ch.31 Arabia: Sinai as place only (GAL 4:25, no allegory), Moses and Elijah echo.
+- Quran material removed under decision 0005: ch.32 v11 is now "one blood, many nations"; ch.4 v1 names no faiths.
 
 ## Ledger
 joke | paul-loses-count-of-baptisms | ch.14 | retired
 image | the-foot-that-tries-to-leave | ch.20 | own
 image | somebody-elses-mail | title, ch.1, 34 | own
+echo | nations-and-tribes | ch.32 | retired
+image | one-blood-many-nations | ch.32 | own

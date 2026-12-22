@@ -1,47 +1,9 @@
-# Writes content/sources-index/*.json: where each surah and Book of Mormon book/chapter sits in the flat sources.
+# Writes content/sources-index/*.json: where each Book of Mormon book/chapter sits in the flat source.
 import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = pathlib.Path("/mnt/project-files")
-
-# The sources carry no markers. Surah starts were located by reading the text; some Pickthall lines
-# (mostly opening letters and repeated refrains) are missing, so standard verse counts do not add up.
-SURAH_STARTS = [
-    0, 7, 292, 492, 668, 788, 953, 1159, 1234, 1363, 1472, 1595, 1706, 1749, 1801, 1900, 2028, 2139, 2247,
-    2345, 2479, 2591, 2669, 2786, 2850, 2927, 3132, 3225, 3311, 3379, 3438, 3471, 3500, 3573, 3627, 3672,
-    3753, 3928, 4015, 4090, 4173, 4226, 4278, 4366, 4424, 4459, 4493, 4531, 4560, 4578, 4623, 4683, 4731,
-    4793, 4843, 4891, 4986, 5015, 5037, 5061, 5074, 5087, 5098, 5109, 5127, 5139, 5151, 5180, 5232, 5283,
-    5327, 5355, 5383, 5403, 5459, 5499, 5530, 5570, 5610, 5656, 5697, 5726, 5745, 5780, 5805, 5827, 5844,
-    5863, 5889, 5918, 5938, 5953, 5974, 5985, 5993, 6001, 6020, 6025, 6033, 6041, 6052, 6061, 6068, 6071,
-    6080, 6085, 6089, 6096, 6099, 6105, 6108, 6113, 6117, 6122,
-]
-# First characters of each start, so a changed source file fails loudly instead of shifting every slice.
-SURAH_OPENINGS = [
-    'In the name of', 'Alif. Lam. Mim', 'Alim. Lam. Mim', 'O mankind! Be ', 'O ye who belie',
-    'Praise be to A', 'Alif. Lam. Mim', 'They ask thee ', 'Freedom from o', 'Alif. Lam. Ra.',
-    'Alif. Lam. Ra.', 'Alif. Lam. Ra.', 'Alif. Lam. Mim', 'Alif. Lam. Ra.', 'Alif. Lam. Ra.',
-    'The commandmen', 'Glorified be H', 'Praise be to A', 'Kaf. Ha. Ya. A', 'We have not re',
-    'Their reckonin', 'O mankind! Fea', 'Successful ind', '(Here is) a su', 'Blessed is He ',
-    'These are reve', 'Ta. Sin. These', 'We narrate unt', 'Do men imagine', 'The Romans hav',
-    'These are reve', 'The revelation', 'O Prophet! Kee', 'Praise be to A', 'Praise be to A',
-    'By the wise Qu', 'By those who s', 'Sad. By the re', 'The revelation', 'The revelation',
-    'A revelation f', "A'in. Sin. Qaf", 'By the Scriptu', 'By the Scriptu', 'Lo! in the hea',
-    'The revelation', 'Those who disb', 'Lo! We have gi', 'O ye who belie', 'Qaf. By the Gl',
-    'By those that ', 'And a Scriptur', 'By the Star wh', 'The hour drew ', 'Hath made know',
-    'When the event', 'All that is in', 'Allah hath hea', 'All that is in', 'O ye who belie',
-    'O ye who belie', 'All that is in', 'When the hypoc', 'All that is in', 'O Prophet! Whe',
-    'O Prophet! Why', 'Blessed is He ', 'Nun. By the pe', 'What is the Re', 'A questioner q',
-    'Lo! We sent No', 'Say (O Muhamma', 'O thou wrapped', 'O thou envelop', 'Nay, I swear b',
-    'Hath there com', 'By the emissar', 'Whereof do the', 'By those who d', 'He frowned and',
-    'When the sun i', 'When the heave', 'Woe unto the d', 'When the heave', 'By the heaven,',
-    'By the heaven ', 'Praise the nam', 'Hath there com', 'And ten nights', 'Nay, I swear b',
-    'By the sun and', 'By the night e', 'By the morning', 'Have We not ca', 'By the fig and',
-    'Read: In the n', 'Lo! We reveale', 'Those who disb', 'When Earth is ', 'By the snortin',
-    'What is the Ca', 'Rivalry in wor', 'By the declini', 'Woe unto every', 'Hast thou not ',
-    'For the taming', 'Hast thou obse', 'Lo! We have gi', 'Say: O disbeli', "When Allah's s",
-    'The power of A', 'Say: He is All', 'Say: I seek re', 'Say: I seek re',
-]
 
 # Verses per chapter as they appear in this file (standard counts, corrected where the file differs).
 MORMON_CHAPTERS = {
@@ -69,13 +31,6 @@ def load(source_id):
     return json.loads(text[text.index("=[") + 1:].rstrip().rstrip(";"))
 
 
-def quran_index(verses):
-    for start, opening in zip(SURAH_STARTS, SURAH_OPENINGS, strict=True):
-        assert verses[start].startswith(opening), (start, opening, verses[start][:40])
-    ends = SURAH_STARTS[1:] + [len(verses)]
-    return {str(n): [s, e - 1] for n, (s, e) in enumerate(zip(SURAH_STARTS, ends), 1)}
-
-
 def mormon_index(verses):
     out = {}
     pos = 0
@@ -92,10 +47,9 @@ def mormon_index(verses):
 def main():
     out = ROOT / "content/sources-index"
     out.mkdir(parents=True, exist_ok=True)
-    for source_id, build in (("quran-pickthall", quran_index), ("mormon-lds", mormon_index)):
-        entries = build(load(source_id))
-        body = ",\n".join(f"  {json.dumps(k)}: {json.dumps(v)}" for k, v in entries.items())
-        (out / f"{source_id}.json").write_text("{\n" + body + "\n}\n", encoding="utf-8")
+    entries = mormon_index(load("mormon-lds"))
+    body = ",\n".join(f"  {json.dumps(k)}: {json.dumps(v)}" for k, v in entries.items())
+    (out / "mormon-lds.json").write_text("{\n" + body + "\n}\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
