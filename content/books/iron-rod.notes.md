@@ -30,12 +30,16 @@ Source: `mormon-lds`, 1 Nephi. Nephi narrates in the charter voice; names kept.
   echo for the rod: Family already uses it.
 
 ## Pass 3
-- Read whole; rhythm only, no structure changed. 8 verses tightened (4:1, 4:22, 8:2, 8:13, 10:6, 11:15, 14:15, 14:21).
-- Fixed a count: "we heeded them not" is four words, not five (8:13). Un-garbled the small-voice question (14:15).
+- Rhythm only: 8 verses tightened; "we heeded them not" counted as four words (8:13); 14:15 un-garbled.
 - Removed a repeated tag ("and I knew it, and said it anyway" was in both 4:20 and 11:15; kept in 4:20).
-- Hard limits re-checked: no skin/curse language; Nephi refuses, sheathes the sword and leaves it; God never urges it.
+
+## Tone pass
+- Decision 0004: removed comic asides and gags (smoke alarm, sandals, "Keep the change", post office, slideshow,
+  "You are welcome", lunch/Tuesday, beard, dinner); same insights said straight, brackets and caps kept.
+- "the Lord" -> "God" (13:6, 16:1). No Quran passages. Hard limits re-checked; Laban refusal, sword left, Zoram's free choice unchanged.
+- Added straight pattern lines: Joseph echo "IT WAS NEVER A COINCIDENCE" (5:11), "Nahom means mourning" (13:7).
 
 ## Ledger
-joke | my-father-dwelt-in-a-tent | refrain, ch.2, 8, 11, 16 | own
-image | tucking-in-laban | ch.4, rolled on his side and covered | own
+image | my-father-dwelt-in-a-tent | refrain, ch.2, 8, 11, 16 | own
+image | covering-laban | ch.4, rolled on his side and covered against the cold | own
 image | the-handrail-you-cannot-see | title, ch.8 | own

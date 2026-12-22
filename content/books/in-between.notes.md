@@ -30,10 +30,16 @@ Not a translation: rewritten in the charter voice. Pass 1 (draft), pass 2 (revis
 ## Pass 3 (Fable final)
 - Deborah resolved: Barak's order is now a place to stand (ch.7:4, Mount Tabor); ch.8:10 names the stars and the river as the fighters, so the battle is backed and no killing is commanded or cheered.
 - Ch.17:6 no longer promises the reader "somebody will come as for him" (they came for his body); it now says let people come while you can still walk home.
-- Tightened ch.4:8 (the word is NO), 6:16, 16:11, 21:10. No structural change; 21 chapters, 260 verses.
-- Hard limits re-read once more: nothing further cut. Retired ledger phrases: none present.
+- Tightened ch.4:8 (the word is NO), 6:16, 16:11, 21:10; 21 chapters, 260 verses. Hard limits re-read: nothing further cut.
+
+## Tone pass
+- Decision 0004: comic asides and punchlines said straight (e.g. ch.1:6 knees, 6:10 "worst recruiting", 9:14 Baal "filed",
+  12:7, 15:1, 16:7, 21:4 "Hm"); ecstatic voice, ALL-CAPS and brackets kept; every teaching and hard-limit fix kept.
+- God is "God" everywhere: LORD, Lord GOD, "The LORD Is Peace" (now God Is Peace), "somebody upstairs", "heaven" as God.
+- New echoes stated straight: red mark at door and window (2:10), seven as creation (5:4), clay jar and Paul (11:13).
+- No Quran passage in this book. Still 21 chapters, 260 verses.
 
 ## Ledger
 image | the-red-cord-in-the-window | ch.2, 5 | own
-joke | heaven-does-the-sheepskin-twice | ch.10 | own
+image | the-fleece-answered-twice | ch.10 | own
 image | the-stone-that-heard-you | ch.6, 13 | own

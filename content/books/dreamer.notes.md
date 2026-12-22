@@ -1,7 +1,7 @@
 # Here Comes the Dreamer (book 3): notes
 
 Base: World English Bible (`web`, Gen 37-50) and Pickthall (`quran-pickthall`, Surah 12).
-Not a translation of either. 15 chapters, 168 verses, about 27.7 KB of text (about 34% of the slice). Token cost: not known.
+Not a translation of either. 15 chapters, 223 verses (76 of them Surah 12 quoted verbatim), about 41 KB. Token cost: not known.
 
 ## Shape
 One story, two "witnesses", never ranked. Order follows the shared plot; ch.4 (Tamar) is Genesis only,
@@ -11,7 +11,8 @@ The tellings echo each other: the wolf, "beautiful patience" said twice, a broth
 ## Cut
 - Genealogy of Gen 46, most of the Gen 49 tribal sayings (incl. Simeon and Levi scattered, Judah's sceptre,
   Benjamin the wolf), place names, burial logistics of Gen 50.
-- "Guile of you women" (12:28, 50b); 12:37b, 87b, 103, 106-107, 110; lines addressed to Muhammad (12:3, 102, 104, 108-109).
+- Surah 12 verses not quoted (whole verses only, never trimmed): 1-3, 7, 14, 22, 28, 37-38, 41, 46, 57, 61, 65, 68,
+  71-75, 79, 81-82, 85, 88, 91, 99, 102-104, 106-110. Lines addressed to Muhammad stay out.
 - God killing Er and Onan (38:7, 10) becomes "dies"; Onan's act and Judah's burning order are not detailed.
 - Method of the baker's death. Judah's goat payment (38:17-23): Tent People owns the goat-deception beat.
 
@@ -23,23 +24,22 @@ The tellings echo each other: the wolf, "beautiful patience" said twice, a broth
 - "You meant it for good" is guarded against being used on someone still being harmed.
 
 ## Pass 2
-- Quran care: jokes beside Surah 12 now fall on the narrator (ch.7 "annoying" is about him; ch.8 year of rain is
-  "a gift", not Joseph improvising). No joke on God or the Quran; Muhammad absent.
-- 12:53 moved from ch.6 to ch.8 with its context (12:50-52: Joseph will not leave prison until cleared). Speaker:
-  Joseph, following Pickthall's bracket and al-Tabari's majority reports; the wife reading (Ibn Kathir) is named.
-- Fixed Quran chronology: in Surah 12 prison comes after the banquet (12:35), not after the shirt (ch.5-6).
-- Added back: 12:8, 12:11-14 (the father names the wolf), 12:19 (the bucket), 12:64, 12:78, 12:83 (patience
-  said again), Gen 46:30, 48:11, 50:21. Issachar line no longer mocks a tribe. Closing verse on the two witnesses.
-- Weepings "eight" checked: Gen 42:24, 43:30, 45:2, 45:14, 45:15, 46:29, 50:1, 50:17.
+- 12:53 sits in ch.8 with 12:50-52; speaker read as Joseph (Pickthall's brackets, al-Tabari), the wife reading named.
+- Surah 12 order kept: prison after the banquet (12:35). Weepings "eight": Gen 42:24, 43:30, 45:2, 45:14, 45:15,
+  46:29, 50:1, 50:17. Issachar line does not mock a tribe.
 
 ## Pass 3
-- Read aloud; hard limits and Quran care re-checked (Muhammad absent, no line addressed to him used).
-- Ch.8 rhythm: same 16 verses, reordered so the king's question leads into "not yet"; one clause added (in Surah 12
-  Joseph reads the dream from his cell, 12:46-50). 8:8 joke moved onto the narrator.
-- Ch.2: Reuben returns after the sale (Gen 37:28-29). 1:9 matches 12:6; 14:7 "every son" is now "most".
-- For the owner: the Muhammad rule is still "pending owner confirmation" in the plan; kept in force here.
+- Read aloud; hard limits re-checked. Reuben returns after the sale (Gen 37:28-29).
+
+## Tone pass
+- Decision 0004: every Surah 12 line is now Pickthall's exact words, whole verses, as `Surah 12:N: "..."`
+  (checked by script against quran.json; "Allah" kept). The narrator no longer paraphrases the Quran, only frames it.
+- All comic lines replaced with straight, intense ones (coat check, lunch, Legs, porridge, Buddy, map guy, groceries,
+  luggage, laundry). God is "God" in V2 lines (49:18 "Lord" changed). Ch.4 retitled "Tamar Looks", ch.14 "The Crossed Hands".
+- Added echoes: Jonah/Jeremiah in the pit, three days, "seventeen and seventeen" (Gen 47:28), sand of the sea,
+  the younger son, 12:89 "in your ignorance" beside Luke 23:34. Gen 39:14 ("the Hebrew") blame is named a filthy trick.
 
 ## Ledger
 image | the-three-shirts | ch.3, 5, 13 | own
 number | dreams-come-in-twos | ch.8 | own
-joke | joseph-asked-to-be-luggage | ch.15 | own
+image | joseph-asked-to-be-luggage | ch.15 | own

@@ -1,4 +1,4 @@
-# Send Me (Bring the Tongs): notes (pass 1 draft, pass 2 revision, pass 3 final)
+# Here I Am, Send Me: notes (pass 1 draft, pass 2 revision, pass 3 final)
 
 Source: `web` Isaiah 1-12, 24-39 (slice b16). Order follows the source; 20 short chapters.
 
@@ -19,26 +19,27 @@ Source: `web` Isaiah 1-12, 24-39 (slice b16). Order follows the source; 20 short
 - Added ending: the "who will go" question handed to the reader.
 
 ## Pass 2
-- Hard limits re-checked verse by verse: no nation targeted, 37:36 stays "camp was broken", no divine killing shown.
+- Hard limits re-checked verse by verse. Ch.3 Hebrew claim narrowed to tsedakah/tse'akah.
 - Ch.13-16 trimmed: cut repeated horses (31:1,3) and 32:5; 32:2 fixed to "a person" (was "every one of them").
 - 35:8 kept with both readings: base says wicked fools won't go there; older reading says fools won't stray.
 - Added 3:15 (grinding the poor), 25:4 (shade for the poor, links ch.16), 29:15, 29:21 (the one-word snare).
 - Collisions fixed: lampstand-seven line (Twin Spirits' six-lamps); pot and potter dropped (Comfort's pot);
   letter on the floor reworded away from Long Fall's "have you SEEN this"; figs now the 38:21 P.S., not
   Long Fall's "don't skip the figs". Ending fixed: "send me" is two Hebrew words, not three.
-- Hebrew claim in ch.3 narrowed: only tsedakah/tse'akah is one letter apart.
-- Counts: 196 of 577 slice verses (34%), 20 chapters.
-- For pass 3: ch.19 ends on the figs P.S. after the crisis line; check that order reads well aloud.
 
 ## Pass 3
 - Read aloud end to end; 13 verses tightened, none added or cut (196 verses, 20 chapters). Hard limits re-checked.
 - Ledger near-collisions removed: "subpoenas the dirt" (Oaths' ground-takes-the-stand) is now "tells the dirt
   to listen" (ch.1, 11); shalom shalom no longer "said twice because once was not enough" (Comfort's joke).
-- Ch.19 order kept (crisis line, then figs P.S.): it follows the source and both lines say "get help". The
-  crisis line is now plain rather than wry. Dropped "before he was out the door" (2 Kings detail, not in the slice).
-- Ch.12 opens "You, Lord"; ch.15 names the lion it refers to.
+- Ch.19 order kept (crisis line, then figs P.S.): it follows the source. Ch.15 names its lion.
+
+## Tone pass
+- Retitled from "Send Me (Bring the Tongs)"; ch.8 "The Ax Has Opinions" is now "The Ax and the Hand".
+- 59 verses recast: gags and modern comic images (phone, bus, job posting, house tour) said straight.
+- God named "God" everywhere (was Lord, Lord of Armies, Lord God). No Quran passages in this book.
+- 13:5 now follows the source (hail sweeps the refuge of lies); the tongs are an image, no longer a joke.
 
 ## Ledger
-joke | the-angel-used-tongs | ch.4, title, ending | own
+image | the-angel-used-tongs | ch.4, ending | own
 image | the-letter-spread-on-the-floor | ch.18, spread the mail before God | own
 image | feet-stick-out-of-the-blanket | ch.13, every substitute for God | own

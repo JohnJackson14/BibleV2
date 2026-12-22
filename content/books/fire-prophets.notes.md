@@ -24,22 +24,21 @@ twelve; "I will not leave you" returning to Elisha.
 ## Added
 - Broom tree note (ch.11): eat, sleep, let a person in. "I will not join in" at Elijah's mocking (ch.8).
 
-## Pass 2
-- Hard limits re-checked verse by verse: 18:40 named once and refused as Elijah's own act (ch.9); bears cut;
-  6:28-29 only "things I will not repeat" (ch.25); burned companies passed over; self-cutting cut; Hazael's list stays reduced.
-- Broom tree: heaven neither grants nor scolds the prayer; note reworded away from other books' "tell a living
-  person": eat, sleep, let someone in, "the night line"; help comes in person.
-- 17:13: narrator reads the whole sentence (fear not, then promise) and warns off anyone using it for your flour.
-- Trampled captain: told flatly, "a stampede is nobody's sermon". Gehazi: one line, then seen at court in ch.26.
-- Added ch.1 link to Ahijah's torn coat (end of Crown). Reworded the gold-calf aside (near Letters "mail"),
-  Zimri, "staff" (servants), "parking lot". Fixed chapter numbers in the ledger.
+## Passes 2 and 3
+- Hard limits re-checked verse by verse: 18:40 refused (ch.9); bears cut; 6:28-29 only "things I will not repeat"
+  (ch.25); burned companies passed over; self-cutting cut; Hazael's list reduced.
+- Broom tree: no grant, no scolding; eat, sleep, let someone in, "the night line"; help comes in person.
+- 17:13 read whole (fear not, then promise). Trampled captain told flatly. Gehazi seen at court in ch.26.
+- Pass 3: ch.1 links Ahijah's torn coat; promises a second coat nobody rips, paid in ch.18. ch.17 points back at ch.9.
 
-## Pass 3
-- Coat: ch.1 now promises one second coat that nobody rips; ch.18 pays it ("in one piece... handed down"). ch.13 kept.
-- ch.12: two trims round the voice. ch.25: lepers' reasoning gets its missing half ("may feed us"); end tightened.
-- ch.17 refuses the fire by pointing back at ch.9. Small fixes ch.3, 6, 15, 18. Hard limits re-read: nothing new.
+## Tone pass
+- Decision 0004: every LORD now "God"; "lord" kept only for people.
+- Comic bits (furniture, receipt, naps, plumbing, cabbages, "some friend", "off by 6,999", raven kitchen) said
+  straight, as echoes: Noah's raven, manna and quail, Obadiah's name, Adam's "where are you?", the nose-breath.
+- Hard-limit fixes kept as they were. No Quran text in this book.
 
 ## Ledger
 catchphrase | what-are-you-doing-here | ch.12, 26: asked before the show and after it | own
 image | the-cloud-like-a-hand | ch.10 | own
-joke | the-jars-ran-out-not-the-oil | ch.19 | own
+image | the-jars-ran-out-not-the-oil | ch.19 | own
+echo | ravens-manna-quail | ch.4: bread at dawn, meat at dusk, the wilderness again | own

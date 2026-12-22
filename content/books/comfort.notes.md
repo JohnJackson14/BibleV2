@@ -1,4 +1,4 @@
-# Comfort, Comfort (I Said It Twice): notes (pass 1 draft, pass 2 revision, pass 3 final)
+# Comfort My People: notes (pass 1 draft, pass 2 revision, pass 3 final, tone pass)
 
 Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 21 chapters. Pairs with `burning-coal`.
 
@@ -23,18 +23,23 @@ Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 21 chapters. P
   Shabbat Nachamu (added). Luke 4, Hephzibah/Beulah as real names also checked.
 - Ch.16 (59) merged into ch.15 (58); 59:21 cut. Added 41:6-7 (idol makers' pep talk), 48:10 (furnace of
   affliction, read as where he found you), 57:1 (the good die and nobody notices).
-- Collisions: ch.20 "tomatoes" (Weeping I owns them) now vines; repeated "call back" gag and "Vote early" cut.
-- Counts: 287 verses / 526 slice verses (55% by count, many are narrator lines). Pass 3: trim ch.10 and ch.15.
 
 ## Pass 3
 - Read through aloud; ch.10 (18 to 14) and ch.15 (24 to 22) trimmed as asked; ch.15's armour (59:17) reduced to
   "So he stepped in." Whole book 287 to 262 verses (50% of the slice by count, 42% by words).
-- Cut: 41:9, 51:1-2, 61:8, the management-style aside (ch.9), the "write on his hand" tail of 44:5 (Charioteer
-  owns that image), a sleepless-narrator line in ch.17 (retired). "More chairs" (Table's chair) is now "more room".
+- Cut: 41:9, 51:1-2, 61:8, two asides (ch.9, ch.17), the "write on his hand" tail of 44:5 (Charioteer owns it).
 - 66:3 is a paraphrase, so its quotation marks are gone. The rest are merges of a quote with its own comment.
 - Hard limits re-read: nothing subjected, no divine killing, Israel named as servant and still there on the last page.
 
+## Tone pass
+- Decision 0004: retitled from "Comfort, Comfort (I Said It Twice)", ch.3 and ch.7 too; ~95 verses rewritten.
+- Gags gone ("said twice" bit, pot's nerve, log's toast, life jacket, staff meetings, casseroles); doubling is now
+  a straight echo (comfort/peace/seven Sabbaths) and the ch.7 clay returns in ch.19 as a turning, not a bit.
+- God is "God" throughout (LORD, Lord GOD, the everlasting one, Your Maker replaced). Care lines and cuts kept.
+
 ## Ledger
-joke | said-twice-because-the-first-bounces-off | ch.1, 14, 21 and title | own
-joke | the-god-is-brother-to-your-toast | ch.6, the other half of the log | own
+echo | doubled-words-comfort-peace-seven-sabbaths | ch.1, 14, 21 | own
+retired | the-god-is-brother-to-your-toast | ch.6 | was a joke
+image | same-log-ash-in-stove-and-on-altar | ch.6 | own
+image | clay-denies-the-hands-then-names-the-hand | ch.7, 19 | own
 image | ashes-rearranged-into-a-garland | ch.17, pe'er and efer | own
