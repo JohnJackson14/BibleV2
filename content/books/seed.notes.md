@@ -1,6 +1,6 @@
-# Give It Room (book 35, pass 2 revision)
+# Give It Room (book 35, pass 3 final)
 
-Source: `mormon-lds`, Alma 30-42. 18 chapters, 233 verses, about 5,650 words (about 32% of the slice).
+Source: `mormon-lds`, Alma 30-42. 18 chapters, 233 verses, about 5,640 words (about 32% of the slice).
 
 ## Kept
 - Korihor's debate (ch.1-2), the Rameumptom (ch.3), Alma's prayer (ch.4), the shut-out poor (ch.5).
@@ -22,7 +22,7 @@ Source: `mormon-lds`, Alma 30-42. 18 chapters, 233 verses, about 5,650 words (ab
 - Two safety asides only: the snake on a pole outside every clinic (ch.8), a night line at the bottom (ch.12).
 
 ## Open
-- None. Final pass: ch.2's voiceless-person bracket is a dignity line, not a safety aside; trim if it reads heavy.
+- None.
 
 ## Pass 2
 - Hard limits re-checked verse by verse: no curse or skin language ("white above all" became "pure"; the secret
@@ -33,6 +33,11 @@ Source: `mormon-lds`, Alma 30-42. 18 chapters, 233 verses, about 5,650 words (ab
   again"); Amulek's house and losses left to Waters (ch.9:1); "tearing down" (Missions) reworded in ch.2;
   the too-easy-to-look line (Small Plates, Banner Wall) replaced with 33:21; "look and live" farewell dropped.
 - Added back: 36:21-22 bitter/sweet and Lehi's throne, 37:44-45 "is there not a type", 34:41 rest, 40:12 paradise.
+
+## Pass 3
+- Read aloud; the book held. Seven verses touched, no structure changed, hard limits re-checked clean.
+- ch.2:17 dignity bracket trimmed to two short sentences. ch.13:9 "hate the wrong thing" (ambiguous) is now
+  "hate the harm, never the people". Stray "swell" cut (8:9); repeats of "waiting room" and "AND, both" cut (ch.18).
 
 ## Ledger
 joke | one-man-tower-with-a-queue | ch.3: holds one, queues for the same prayer | own

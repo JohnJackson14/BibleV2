@@ -1,4 +1,4 @@
-# Look, It's a Lamb: notes (pass 1 draft, pass 2 revision)
+# Look, It's a Lamb: notes (pass 1 draft, pass 2 revision, pass 3 final)
 
 Source: `web` Daniel 7-12 and Revelation (slice b29). 23 chapters, 295 verses (about 52% of 563); source order.
 
@@ -27,6 +27,22 @@ Source: `web` Daniel 7-12 and Revelation (slice b29). 23 chapters, 295 verses (a
 - Collisions fixed: 1:12 "put the flag down" (Far Country's map line), 22:5 said-again (Comfort's said-twice).
 - Added Alpha and Omega (21:6) and "Come, Lord Jesus" (22:20); Jesus was never named. Token cost unknown.
 - Final pass: ch.21 goes siege then judgment back to back; check the turn aloud.
+
+## Pass 3
+- Read whole, aloud. 12 line edits, no structure change; still 23 chapters, 295 verses.
+- Ch.21 turn: the siege keeps its one-verse joke, then "And then it goes quiet" opens the white throne; the dragon is "he" again.
+- Retired ledger items removed: sleepless narrator (6:11, 14:7, 21:5), "NOT AN ACCIDENT" (10:3, near never-a-coincidence).
+- Comfort's said-twice joke also sat at 2:13 ("ever" twice): replaced. Third "furniture" (10:6) gone.
+- Limits re-read: no real group, nation, church or person; no dates. 8:12 "calls itself a prophet" is now "says it speaks for God".
+- For the owner: 21:11 still has fire ending the siege (nobody shown burned); cut the verse if that is too much.
+
+## Pass 3
+- Read whole, aloud. 12 line edits, no structure change; still 23 chapters, 295 verses.
+- Ch.21 turn: the siege keeps its one-verse joke, then "And then it goes quiet" opens the white throne; the dragon is "he" again.
+- Retired ledger items removed: sleepless narrator (6:11, 14:7, 21:5), "NOT AN ACCIDENT" (10:3, near never-a-coincidence).
+- Comfort's said-twice joke also sat at 2:13 ("ever" twice): replaced. Third "furniture" (10:6) gone.
+- Limits re-read: no real group, nation, church or person; no dates. 8:12 "calls itself a prophet" is now "says it speaks for God".
+- For the owner: 21:11 still has fire ending the siege (nobody shown burned); cut the verse if that is too much.
 
 ## Ledger
 joke | told-lion-saw-lamb | title, ch.11 | own

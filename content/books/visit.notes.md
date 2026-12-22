@@ -1,4 +1,4 @@
-# One by One (book 37, pass 2 revision)
+# One by One (book 37, pass 3 final)
 
 Source: `mormon-lds`, 3 Nephi and 4 Nephi. 25 chapters, 341 verses, about 8,490 words (about 31% of the slice).
 
@@ -30,6 +30,13 @@ Source: `mormon-lds`, 3 Nephi and 4 Nephi. 25 chapters, 341 verses, about 8,490 
 - Ch.14 cites the Word book's "other sheep" memo and pays it off. Ch.9 hen kept: no other book uses it (Songs 2's feathers differ).
 - Ch.13's cheek-safety bracket duplicated Carpenter 1 ch.18; it now points there.
 - For final pass: A Few More Things ch.10 v5 ("One by one... He took the time") is close to this book's own image.
+
+## Pass 3
+- Read aloud end to end; already tight, so 11 small cuts and fixes, no structure change. 341 verses, hard limits clean.
+- Fixed ch.16 v21 ("three hours and three days ago" read as elapsed time; it is most of a year) and ch.2 v8 ("far side").
+- Trimmed doubled words (ch.5 "argument", ch.15/23 "Sensible", ch.19/22 "same breath") and a restated line in ch.15 v9.
+- One-by-one: kept in ch.11, 16, 17, 23; dropped from ch.22 v14 so ch.22 v16's "one at a time" lands alone.
+  A Few More Things ch.10 v5 is that book's to vary; nothing changed here for it.
 
 ## Ledger
 image | one-by-one | title, ch.11, 16, 17, 23: wounds, children, disciples | own

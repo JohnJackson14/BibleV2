@@ -1,4 +1,4 @@
-# Deeds in a Jar, Mercy Every Morning: notes (pass 2)
+# Deeds in a Jar, Mercy Every Morning: notes (pass 3)
 
 Source: `web` Jeremiah 30-45 and Lamentations (slice b19). Source order kept; continues *Fire in the Bones,
 Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentations: 3:22-23.
@@ -28,6 +28,13 @@ Tomatoes in Babylon*. Center of the book: the field (ch.4); center of Lamentatio
 - Fixed: 32:17-25 is eight verses, not "twenty-some". "Brochure" (Weeping I joke) replaced. Both help notes reworded
   away from Weeping I's doctor and crisis-line phrasing. "Cake recipe" jab dropped so the joke is not on a tradition.
 - For the final pass: ch.13 v8 and ch.12 v9 lean on the same "this book keeps a pattern" move; pick rhythm.
+
+## Pass 3
+- Pattern move kept at ch.12 v9 (Ramah); ch.13 v8 cut to "A FIELD. Again."
+- Ending now "check the window" (echoes ch.3 v12; steps clear of retired close-the-book-go-outside).
+- Clarity: ch.8 v5 says who offers the chair (36:14-15); ch.21 v9 no longer claims a promise the text lacks;
+  ch.5 v1, 6 v1 (second "lunch"), 14 v9, 17 v3, 2 v15 tightened.
+- Hard limits re-read whole: nothing new found. No structure changed; 21 chapters.
 
 ## Ledger
 number | seventeen-shekels-is-not-free | ch.4 | own

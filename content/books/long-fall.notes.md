@@ -1,7 +1,7 @@
 # Every Day a Portion (book 10): notes
 
 Pass 1 (Draft). Base: World English Bible (`web`, 2 Kings 9-25, 2 Chronicles 20 and 33). Not a translation.
-After pass 2: 27 chapters, 285 verses, about 33 KB of verse text (about 37% of the slice). Token cost: not known.
+After pass 3: 27 chapters, 285 verses, about 33 KB of verse text (about 36% of the slice). Token cost: not known.
 
 ## Shape
 A staircase going down. Threads: children given crowns, finding what was lost indoors, turning,
@@ -32,7 +32,12 @@ A staircase going down. Threads: children given crowns, finding what was lost in
 - Hezekiah ch.15-18 cut to two: bronze snake, stripped doors, the "just like home" brochure, then a
   bridge (the "it is true" prayer line, root downward, no dancing on the dead, the cupboards for Babylon).
 - Added 2CH 20:9 and 20:20 to ch.1; ch.25's list of the house now calls back to ch.1, not to a letter.
-- For final: rhythm of ch.1 v13-15 and the ch.16 bridge; whether ch.23 v7 is too long aloud.
+
+## Pass 3
+- Read through aloud; 19 verses tightened, no verse added or removed, no structure changed.
+- Ch.1 v13-15 in short sentences; ch.16 bridge names Isaiah, drops "off the floor"; ch.23 v7 cut to three.
+- Ledger neighbours avoided: ch.3 v6 soil "taking minutes", ch.10 v9 listening floor, ch.26 v8 last coins.
+- Fixed: ch.10 v4 missing "He shot"; ch.20 v1 named three men but said five. Hard limits re-read: no change.
 
 ## Ledger
 image | the-box-with-a-hole-in-the-lid | ch.9, 19: reform is a box nobody's hand comes out of | own

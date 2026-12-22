@@ -18,7 +18,7 @@ Frame: the narrator has a bin feud with his neighbour; 41:34, 49:13 and 60:7 res
 - Lines to the messenger become reports or impersonal "Say:"; no words invented for him.
 - 49:9 drops the fighting clause. 58:2-4 reduced; the slave-freeing detail dropped. 64:14 "enemies" softened.
 - 62:5 donkey carrying books aimed at the narrator, without naming the Torah. 57:16 no earlier-community jab.
-- 55 refrain used four times as refrain, plus narrator riffs.
+- 55 refrain used four times as refrain, with one narrator riff.
 
 ## Pass 2
 - Open items closed. Title stays "Nearer Than the Neck" (50:16); the slug stays `forgiver` (40:3, the book's thread). Bus prayer (ch.6) and wardrobe (ch.12) kept: both fall on the narrator and sit beside the text without touching it.
@@ -27,7 +27,13 @@ Frame: the narrator has a bin feud with his neighbour; 41:34, 49:13 and 60:7 res
 - Meaning: 40:7 angels pray for believers, 42:5 for everyone on earth (now a deliberate widening); ch.1 count of mercies replaces a line too close to thunder ch.14.
 - 51:47 "widening" claim and astronomer jab replaced by Pickthall's "vast" and a joke on the narrator.
 - Added 42:23 (love between near ones), 53:32 (small slips, wide forgiveness), 56:60. 314 verses, ~33% of the slice.
-- For the final pass: check the rhythm of ch.5 (27 verses, the longest) and the ch.15 refrain riffs.
+
+## Pass 3
+- Ch.5 trimmed to 25 verses: cut 42:11 (pairs) and 42:32-33 (ships), both said again in ch.6, 12, 15. Nothing left open.
+- Ch.15: the refrain stands plain four times; one narrator riff kept (coral), the pomegranate riff cut.
+- Muhammad rule: 52:29-30 now reports what was said of the message, not the man; ch.13 retitled "Why The Tone".
+- Ledger neighbours avoided: power cut (niche), said-twice (comfort), close-the-book (retired), wall of letters (opening), sandwich (three-moods); the ch.9 jinn-manners joke now falls on the narrator.
+- Final: 20 chapters, 312 verses. Hard limits re-read verse by verse; nothing found.
 
 ## Ledger
 image | the-neighbours-bins | ch.1, 4, 11, 20: feud ends with bins brought in | own

@@ -30,7 +30,14 @@ Last book of the plan: ch.22 closes Bible V2 as a whole.
 - Ch.20 safety line reworded so it differs from Shepherd ch.20 and Fire Prophets ch.11; ch.20 order follows Moro 9.
 - Ch.22 callbacks made concrete and checked against the books as they stand (First Week garden/ark door, Shepherd
   "here I am", Fire Prophets broom tree, Niche cave sleepers, Charioteer, Visit ch.23 burial of the records).
-- For Fable: ch.7 and ch.21 are now long; tighten rhythm there. Avoided ledger hits (cart, coin, small plates).
+- Avoided ledger hits (cart, coin, small plates).
+
+## Pass 3
+- 280 → 279 verses. Ch.10 v5 no longer says "one by one" (Visit owns it): "each in its turn... for a man who had counted".
+- Ch.7 reordered (noticing, bright room, turn, then wonders) and trimmed; ch.21 merged faith/hope verses, tower callback fixed.
+- Narrator slips to third person fixed (ch.6, 16, 20, 22 are Moroni's "I"); bracket asides stay the outside voice.
+- Varied "still hiring" (Charioteer), "no small print" (Word), second "hinge" (ch.9). Hard limits re-checked; nothing new to cut.
+- Ending: farewell and "pleasing" first, then the title joke turned over to the reader ("They are yours now").
 
 ## Ledger
 joke | a-few-more-things | title, ch.16, 22: says farewell, then is not done | own

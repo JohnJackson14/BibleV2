@@ -1,4 +1,4 @@
-# Heard Far Off: notes (pass 1 draft, pass 2 revision)
+# Heard Far Off: notes (passes 1-3, final)
 
 Source: `web` Ezra, Nehemiah, Esther, Daniel 1-6 (slice b11). Order follows the source: 24 chapters
 (Ezra 1-4, Nehemiah 5-11, Esther 12-18, Daniel 19-24). Title from Ezra 3:13 and Neh 12:43.
@@ -27,6 +27,13 @@ Source: `web` Ezra, Nehemiah, Esther, Daniel 1-6 (slice b11). Order follows the 
 - Added back: Neh 7:4, 8:17, 11:2; Est 6:13, 8:6, 10:3; Dan 3:16, 4:35, 6:22. Hard limits re-checked: EST 9:1-16,
   Ezra 9-10, Neh 10:30, 13:1-3, 23-30, Dan 6:24 absent. Now 304 verses / ~6.8k words (41% of verses, 28% of words).
 - For pass 3: rhythm of ch.3 v1-6 and ch.17 v7-8 (two new verses side by side); "Adar is not done with us" payoff.
+
+## Pass 3
+- Ch.3 v1-7 re-cut for rhythm (shorter clauses, "half built ... years" no longer said twice); ch.17 v7-8 tightened.
+- Adar paid off: ch.14 v6 ("ADAR. I told you.") and ch.18 v4 (house finished in Adar, the people were not).
+- Ledger near-misses removed: "does not check your membership" (rain-does-not-check-your-name), "two in the
+  morning" (sleepless-narrator, retired), "three coats" (five-coats). Small trims in ch.1, 5, 6, 12, 15.
+- Hard limits re-read verse by verse: nothing found. 304 verses, ~6.7k words. Nothing left open.
 
 ## Ledger
 image | follow-the-cups | ch.1, 23: temple vessels counted out, weighed, drunk from | own
