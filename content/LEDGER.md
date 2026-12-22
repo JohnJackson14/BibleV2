@@ -47,6 +47,7 @@ None.
 | doubled-words-comfort-peace-seven-sabbaths | own | echo | comfort | ch.1, 14, 21 |
 | dreams-come-in-twos | own | number | dreamer | ch.1, 6, 7 |
 | eleven-days-forty-years | own | number | wilderness | title, ch.1 |
+| every-house-stands | own | image | the-one-name | ch.10 |
 | everything-is-slippery | own | image | banner-wall | ch.16: riches that slide from the hand, the foundation that will not stay |
 | fact-checking-with-a-stove | retired | joke | weeping-2 | ch.8 |
 | feet-stick-out-of-the-blanket | own | image | burning-coal | ch.13, every substitute for God |
@@ -99,7 +100,6 @@ None.
 | nations-and-tribes | retired | echo | letters-1 | ch.32 |
 | never-a-coincidence | retired | catchphrase | the-unnamed-thing | ch.2; also First Fire, Wide-Awake |
 | night-four | own | image | the-one-thread | ch.2 |
-| no-hindu-no-muslim-both-houses-stand | own | catchphrase | the-one-name | ch.10 |
 | no-manner-of-ites | own | catchphrase | visit | ch.24-25: count your -ites |
 | nobody-wrote-down-the-date | own | image | the-one-name | ch.9 |
 | nobody-wrote-it-down | own | image | visit | ch.20: the risen dead missing from the record |
@@ -194,6 +194,7 @@ None.
 | there-was-never-any-distance | own | image | the-closest-thing | ch.18 ending |
 | thorns-no-figs | own | echo | seed | ch.6, ch.17: every seed its likeness, even at restoration |
 | three-days-searching | own | echo | carpenter-1 | ch.10 |
+| three-days-under-one-word | own | image | the-one-name | ch.10 |
 | three-then-four | own | number | the-twin-spirits | ch.16 |
 | three-twenty-fours | own | number | last-record | ch.4, 8: Mormon's age, survivors, plates |
 | time-is-not-hiring | retired | catchphrase | the-charioteer | ch.11 |
