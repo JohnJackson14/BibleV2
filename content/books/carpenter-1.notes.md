@@ -35,7 +35,7 @@ Base: World English Bible (Mark 1:1-8:26 spine; Matthew 1-2, 5-7, 13; Luke 1-2, 
 
 ## Ledger
 image | yeast-already-in | ch.21, title | own
-retired | pray-for-zebedee | ch.12 | own
+joke | pray-for-zebedee | ch.12 | retired
 image | trees-walking-half-healed | ch.28 ending | own
 echo | david-fourteen | ch.5 | own
 echo | three-days-searching | ch.10 | own
