@@ -35,7 +35,11 @@ Source: `mormon-lds`, 2 Nephi to Words of Mormon. Narrators keep their names (Ne
 - "Old man" overlap settled: Tower Speech ch.1 now opens on Benjamin's sons. Coriantumr (found alive, nine moons)
   matches Last Record ch.15. Hard limits re-checked: nothing found.
 
+## Tone pass
+- ~100 verses: comic asides and punchlines said straight (CAPS, brackets kept); God is "God" (Lord, Holy One gone),
+  parable figure is "the master of the vineyard". No Quran passages here. Hard-limit fixes kept.
+
 ## Ledger
 image | the-gate-with-no-doorman | ch.7 | own
-joke | the-plates-are-small | title, ch.4, 19, 20 | own
+echo | the-plates-are-small | title, ch.4, 19, 20 | own
 image | spare-it-a-little-longer | ch.16, 17 | own

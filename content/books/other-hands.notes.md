@@ -24,22 +24,22 @@ Title from Heb 13:2.
   8:5 "copy and shadow" now applies to every tent anyone pitches for God; the "root" line (too close to Letters I's
   olive tree) is now a house still lived in; 12:18-24 is two mountains with the same God, not old fear vs new party;
   11:40 made mutual ("nor we without them"). 1PE 2:18-20 and 3:1-6 absent; 3:7 only as mutual honour.
-- Added back: Heb 11:6, 13:14; Jas 5:16b; 1Jo 4:16b.
-- Collisions fixed: "write it on your hand" (Charioteer), Rahab's red cord (In-Between), bins (Forgiver), parking
-  twice (Seven Rooms), sleepless lines (retired), Lot's door (GEN 19) now Rebekah; spare coats cut (Letters II
-  owns the coat); bus stop (Letters II).
-- Title kept: Heb 13:2 runs through ch.10 and the last verse. 2JO 10 kept as "feed the person, decline the
-  teaching" (ch.26 v5); it agrees with Heb 13:2 and 3JO's Diotrephes, who shut the door.
+- Collisions fixed (hand, red cord, bins, parking, sleepless, Lot's door now Rebekah, coats, bus stop).
+- 2JO 10 kept as "feed the person, decline the teaching" (ch.26 v5); agrees with Heb 13:2 and Diotrephes.
 - First Week leaves Cain's question unanswered; ch.23 v7 gives the YES here, on purpose.
 
 ## Pass 3
-- Rhythm read: 26 verses tightened, none added or removed. Fixed Rahab's line, the midwives' "him", "The old tent".
 - Ledger collisions removed: "rest is commentary" (Charioteer), stove (Weeping II), "A coincidence?" (retired),
   sandwich (Three Moods), railing (Iron Rod) now a fence. Dated elbow greeting cut.
 - Hard limits re-checked, Hebrews line by line: nothing calls Judaism or its covenant old, obsolete or replaced.
-- Title kept; still the owner's call. Token cost: not known.
+
+## Tone pass
+- Decision 0004: 122 verses said straight; comic asides cut (sock, porridge, spinach, goose, casserole, kettle, train).
+- Ch.21 retitled "A Thousand Years Is a Day". God named "God" throughout (Lord, Promiser, Judge, Ancient One gone).
+- Every Hebrews continuity fix kept in meaning (ch.5 v5, ch.6, ch.7 v6, ch.8, ch.9 v9). Safety lines kept.
+- No Quran passages in this book.
 
 ## Ledger
-joke | nobody-signed-the-envelope | ch.1, 10 | own
+image | the-unsigned-letter | ch.1, 10 | own
 image | lit-match-behind-your-teeth | ch.14 | own
-joke | checking-coats-for-wing-lumps | ch.10, 29 | own
+image | wings-under-the-coat | ch.10, 29 | own

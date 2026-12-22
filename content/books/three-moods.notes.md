@@ -23,23 +23,23 @@ wisdom (ch.1-14), vapor (ch.15-24), love (ch.25-29). 383 verses (31% of the slic
   answered by Eccl 8:17 (ch.21); 3:15 "God seeks what has passed"; fourteen pairs of times; shem/shemen and
   sir/sirim puns; Song 3:6 and 8:5 "who is this coming up" (carriage, then two people); the 2:16/6:3/7:10 refrain
   loosening; "new and old" fruit (7:13) against "nothing new"; Solomon's thousand (8:11-12) against Eccl 2.
-- 8:6 rendered "a fierce flame, or a flame of the LORD", with the debate named lightly.
+- 8:6 rendered "a fierce flame, or a flame of God", with the debate named.
 
 ## Pass 2
-- Hard limits re-checked verse by verse; draft was clean. Grep for rod/contentious/flog/wife lines: none.
-- Expanded 174 → 387 verses (14% → 31%): Proverbs 71 → 206, Ecclesiastes 57 → 118, Song 46 → 63.
-- New chapters: Dig for It Like Silver; The Ant and the Seven Things; The Poor Have a Lawyer; There Is a Lion
-  Outside (sluggard); The Lamp in Your Chest; The Glory of Hiding Things; Few Words, and the Money; Better Than;
-  Nobody Holds the Wind; Dead Flies and a Blunt Ax. Existing chapters filled out from the slice.
-- Resolved: length; 8:6 reading. Fixed: "there was never a wall" (too close to `there-was-never-any-distance`),
-  the second corkboard joke, "eleven chapters" count, ch.29 order (8:4 before 8:5).
+- Hard limits re-checked verse by verse: clean. Expanded 174 → 387 verses (Prov 206, Eccl 118, Song 63);
+  ten new chapters (ch.2, 3, 8, 9, 10, 12, 19, 20, 21, 23).
+- Fixed: "there was never a wall" (too close to `there-was-never-any-distance`), ch.29 order (8:4 before 8:5).
 
 ## Pass 3
 - Rhythm: ch.6, 7, 11 now 19 verses each (twin sayings merged, two cut, riches line moved to ch.7). 387 → 383.
-- Ch.13 aside kept as the charter disclaimer, three sentences. Fixed doubled "laughs at the days to come" (ch.14),
-  "eleven chapters" → eighteen (ch.19), ch.3 "asked again", 18:5; two "that is the whole X" reworded. Limits clean.
+- Ch.13 aside kept as the charter disclaimer. Fixed doubled lines (ch.14), chapter count (ch.19), 18:5. Limits clean.
+
+## Tone pass
+- Comedy removed (decision 0004): lanyard, recess, lawyer, inbox, snacks, lunch, goof, landlord, rooster and the rest,
+  each said straight; ch.1 and ch.8 retitled. Teachings and cuts kept. No Quran passages in this book.
+- God is "God" throughout: LORD, the Holy One, the maker, Creator, Maker, Defender, Shepherd, "the One" replaced.
 
 ## Ledger
 echo | wisdom-was-playing | ch.4, Lady Wisdom at play before the mountains | own
-image | sandwich-inside-the-vapor | ch.22, the Preacher hands you lunch inside the vapor | own
+image | bread-inside-the-vapor | ch.22, the Preacher hands you bread inside the vapor | own
 echo | hevel-is-abels-name | ch.15, the first to die was called Breath | own

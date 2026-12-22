@@ -22,23 +22,22 @@ Source: `mormon-lds`, 3 Nephi and 4 Nephi. 25 chapters, 341 verses, about 8,490 
 - "Shall be damned" (11:34) and "unworthy eats damnation" cut; the unready are told to wait and kept close.
 
 ## Pass 2
-- Hard limits re-checked verse by verse; nothing new crossed. Grew from 24% to 31%: 3Ne 1:3, 1:22-29, 2:11-19, 3:7-9,
-  4:7-10, 4:28-33, 5:18, 7:14-21, 8:1-4, 10:4-6, 17:4-8, 18:13-34, 19:6-20:8, 20:37-41, 27:21-33, 28:17-39, 4Ne 1:5-41.
-- War un-condensed into ch.4 (recruiting pitch, kneeling army taken for surrender, prisoners given land, first Hosanna).
-  Second day split into ch.18 and new ch.19 "Pray On".
-- Samuel's sign is now "his two lamps" from Our Mothers Knew It (ch.2, 7), not restated; ch.25's coat contrasts its torn coat.
-- Ch.14 cites the Word book's "other sheep" memo and pays it off. Ch.9 hen kept: no other book uses it (Songs 2's feathers differ).
-- Ch.13's cheek-safety bracket duplicated Carpenter 1 ch.18; it now points there.
-- For final pass: A Few More Things ch.10 v5 ("One by one... He took the time") is close to this book's own image.
+- Hard limits re-checked verse by verse. Grew 24% to 31% (3Ne 1-10, 17-20, 27-28, 4Ne 1:5-41 restored in part).
+- War un-condensed into ch.4; second day split into ch.18 and ch.19 "Pray On".
+- Samuel's sign is "his two lamps" from Our Mothers Knew It (ch.2, 7); ch.25's coat contrasts its torn coat.
+- Ch.14 pays off the Word book's "other sheep" note. Ch.9 hen is this book's alone. Ch.13 cheek bracket points to Carpenter 1 ch.18.
 
 ## Pass 3
-- Read aloud end to end; already tight, so 11 small cuts and fixes, no structure change. 341 verses, hard limits clean.
-- Fixed ch.16 v21 ("three hours and three days ago" read as elapsed time; it is most of a year) and ch.2 v8 ("far side").
-- Trimmed doubled words (ch.5 "argument", ch.15/23 "Sensible", ch.19/22 "same breath") and a restated line in ch.15 v9.
-- One-by-one: kept in ch.11, 16, 17, 23; dropped from ch.22 v14 so ch.22 v16's "one at a time" lands alone.
-  A Few More Things ch.10 v5 is that book's to vary; nothing changed here for it.
+- Read aloud; 11 small cuts and fixes, no structure change. 341 verses, hard limits clean.
+- One-by-one kept in ch.11, 16, 17, 23; dropped from ch.22 v14 so v16's "one at a time" lands alone.
+
+## Tone pass
+- Decision 0004: ~55 comic lines said straight (warranty, goats, receipts, ID card, committee, "us, but damp", rest stop,
+  minutes, "excellent quarter", polite to strangers); ch.4 retitled "The Polite Letter"; ch.4's blood-lamb now echoes ch.10.
+- God is "God": Most High God (ch.4, 11), "the Lord" for God (ch.20 Isaiah, 23, 24, 25). "Lord" kept only where people
+  address Jesus (ch.19 v0, ch.20 v8). No Quran passage. Teachings and hard-limit fixes unchanged.
 
 ## Ledger
 image | one-by-one | title, ch.11, 16, 17, 23: wounds, children, disciples | own
-joke | it-did-not-make-the-minutes | ch.20: the risen dead nobody wrote down | own
+image | nobody-wrote-it-down | ch.20: the risen dead missing from the record | own
 catchphrase | no-manner-of-ites | ch.24-25: count your -ites | own

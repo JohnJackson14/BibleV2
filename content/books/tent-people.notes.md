@@ -22,24 +22,21 @@ The Week That Never Ended (Abram leaves Haran).
 ## Added
 - Hagar running seven times between two hills (Islamic tradition, credited as "the other telling"); Yaakov / Yabbok / ye'avek wordplay; Isaac settling at Hagar's well; two sets of brothers at two graves.
 
-## Pass 2
+## Passes 2-3
 - Hard limits re-checked verse by verse: no curses, no killing credited to God, binding framed as horror then relief.
-- Ch.10: added the other telling's Ishmael-on-the-mountain view as unity ("both boys"); no obedience praised.
-- Ch.9: Safa, Marwa and Zamzam named; Hagar's run kept as a pilgrimage honoured, not a joke.
-- Ch.22 rebuilt: Dinah's name (Vindicated, root of Dan), blame for "going out" refused, explicit verdict that
-  she was wronged and not the shame; massacre stays unordered by God and unendorsed; no violence detailed.
-- Goats: one plain mention (ch.16); "goat smell" refrain cut from ch.17 so Dreamer's goat-blood coat stands alone.
-- Added Esau's "rightly named Heel-Grabber" (27:36) and the Fear of Isaac oath (31:42, 53) as the binding's echo.
-- Ch.1 opener trimmed to avoid repeating First Week's ending; "chief Omar" swapped for Gatam; "one by one"
-  (Visit's) changed to "name by name".
+- Ch.9: Safa, Marwa, Zamzam named, Hagar's run honoured. Ch.10: the other telling's Ishmael view as "both boys" (v13).
+- Ch.22 rebuilt: Dinah's name (Vindicated), blame refused, she was wronged and not the shame; massacre unordered by God.
+- Goats: one plain mention (ch.16). Added Esau's "rightly named Heel-Grabber" (27:36) and Isaac's fear oath (31:42, 53).
+- Ch.1 opener trimmed against First Week's ending; Gatam for "chief Omar"; "name by name"; 6:3 echo retired.
 
-## Pass 3
-- Ch.10: the Ishmael bracket moved from v4 to v13, after the ram and Hagar's word, so the climb runs unbroken.
-- Ch.22: verses re-cut (blame refusal joins v2, name alone in v3, "No God told them to" its own verse), ends on the
-  quiet line. Fixed 12:6 ("I will go" was miscounted), 18:3, 19:4; dropped a "that is the whole" echo (6:3, retired).
-- Hard limits re-read: nothing new. Small tightenings in ch.1, 4, 5, 9, 12, 15, 20, 23.
+## Tone pass
+- Jokes cut, insight kept straight: guitar, snacks, tipping, telephone, birth certificate, dinner call, receipt, bus
+  station, lay-by, lockets, cushion, sheep, weightlifting, relatives, kitchen; ch.15's "fooling around" now the laugh-word echo.
+- God is "God": LORD (ch.4, 6, 17, 18, 20), Most High, Almighty, "Lord" (Abimelech), Judge of all the earth, Fear of Isaac.
+- Title kept: it names Abraham's and Sarah's laughter, which becomes Isaac's name, and reads straight.
+- No Quran quoted; ch.9 and 10 describe the other telling without quotation.
 
 ## Ledger
 image | hagar-names-god-first | ch.4, 9, 12 | own
-joke | laughter-on-the-birth-certificate | title, ch.5, 6 | own
+image | laughter-becomes-the-name | title, ch.5, 6, 9, 15 | own
 image | dig-the-well-again-call-it-room | ch.15, 24 | own

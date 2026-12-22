@@ -34,7 +34,12 @@ Source: `mormon-lds`, Alma 1-16 (slice already lacks Alma 3:6-19). About 6,670 w
 - Order fixed: Amulek's Mosiah and prayers-of-the-righteous lines moved inside his own speech (ch.8); priests before Melchizedek so "a whole city can turn" follows him (ch.10); "They met often" attached to Sidom, not Ammonihah (ch.13); "Read that again" set beside its line (ch.4).
 - Small tightening in ch.3, 6, 9, 10. Hard limits re-read; nothing else found. No new ledger items.
 
+## Tone pass
+- Decision 0004: jokes and comic asides cut or said straight (invoice title, "HA", hedge, kettle, receipt, "Oh! Well then!", breakfast brothers, paperwork, groceries, baa, "built different", desk-filing, "Picture his face"); bill/receipt/photo images became spring, wall, painting, clay.
+- "Lord" naming God is now "God" (8 places); Redeemer and Christ kept as names for Jesus. No Quran passages. Ch.1 retitled "Priestcraft".
+- Every teaching and hard-limit fix (Nehor, Ammonihah, prison) kept.
+
 ## Ledger
 number | forty-two-days-of-judges-pay | ch.9: six onties at seven senums each | own
-joke | a-coin-in-the-middle-of-zeezrom | ch.9, 13: ezrom is inside his name | own
+image | a-coin-in-the-middle-of-zeezrom | ch.9, 13: ezrom is inside his name; what he serves is in what he is called | own
 image | the-hand-saved-for-the-fever | ch.11, 13: not stretched out to strike, stretched out to heal | own

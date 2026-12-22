@@ -1,4 +1,4 @@
-# The Book of Yelling Upward (book 13, Songs I) — pass 3 final
+# Deep Calls to Deep (book 13, Songs I) — pass 3 final
 
 Source: World English Bible, Psalms 1–72 (public domain). Cost: not recorded.
 
@@ -17,28 +17,26 @@ Psalms 2, 3, 5, 7, 9, 11, 17, 20, 21, 25, 26, 28, 33, 35, 38, 45, 47, 48, 52, 54
 - Ch. 31: David's sin is named as done to Bathsheba and her husband; sorry to God does not
   replace sorry to the person.
 - Added nudges toward help: doctor (ch. 25), tell a living person (ch. 26).
-- Ch. 7: the "twice in the book" observation is true of Psalms 14 and 53.
-- Echoes: Mark 15:34 (ch. 12), Matthew 5:5 (ch. 22).
-
-## Open
-- None. Checked: seven "voice of the Lord" in Ps 29; four "how long" in Ps 13:1–2; Ps 14 = Ps 53.
+- Echoes: Mark 15:34 (ch. 12), Matthew 5:5 (ch. 22). Checked: 7 voices (Ps 29), 4 "how long" (Ps 13), Ps 14 = 53.
 
 ## Pass 2
-- Selah gag now once (ch. 23); ch. 28 line cut. Songs II ch. 38 calls back to it.
-- De-duplicated with Songs II: tent-flap sky (ch. 10), four o'clock (ch. 35), "tell a living
-  person" (ch. 26), "it's in the holy book" (ch. 17, 23), "said twice" gags (ch. 15, 36, 39).
+- Selah line now once (ch. 23); ch. 28 line cut. Songs II ch. 38 calls back to it.
+- De-duplicated with Songs II (ch. 10, 15, 17, 23, 26, 35, 36, 39).
 - Fidelity: ch. 11 v8 is presumptuous sins (inner), not proud people; ch. 31 names Bathsheba, Uriah.
-- Added back strong lines: 12:8 (ch. 6), 24:4 (ch. 14), 31:5 with Luke 23:46 (ch. 18),
-  37:4–5 "roll it" (ch. 22), 46:7 God of Jacob (ch. 28), 49:20 (ch. 29).
+- Added back 12:8, 24:4, 31:5 (+Luke 23:46), 37:4–5, 46:7, 49:20 (ch. 6, 14, 18, 22, 28, 29).
 - Ch. 39 ends by handing over to Songs II ("singing anyway").
-- Hard limits re-checked: every enemy prayer aimed inward; no people or nation targeted.
+- Pass 3: 13 rhythm and clarity fixes; hard limits clean. 274 verses, ~6,760 words.
 
-## Pass 3
-- Read whole; 13 small rhythm and clarity fixes (ch. 1, 3, 12, 16–19, 28, 32–34). No structure changed.
-- Dropped the second puddle (ch. 19) and "said twice" (ch. 33); ch. 18 bracket now says "song twenty-two".
-- Hard limits re-checked: clean. Handover to Songs II (ch. 39 v1, v7) untouched. 274 verses, ~6,760 words.
+## Tone pass
+- Retitled from a comic title to "Deep Calls to Deep" (Ps 42:7, ch. 26); stands alone, no Songs II pairing.
+- ~90 verses: jokes, gags and modern comic images said straight (barn, boat-mattress, casserole, phone call,
+  parked car, grocery list, "rest is rest"); teachings, inward-aimed enemy prayers, help nudges kept.
+- Lord/LORD -> God everywhere (incl. "God of Armies"). Selah now a held breath, not a vote (ch. 23).
+- Ch. 39 handover kept: "the crying out is done, and the singing goes on anyway". Songs II ch. 1, 38 still
+  quote the old title / "yelling" / Selah vote: Songs II's own pass must update them.
 
 ## Ledger
-joke | selah-vote-for-breathe | ch.23 | shared
+joke | selah-vote-for-breathe | ch.23 | retired
+image | selah-held-breath | ch.23 | own
 image | gods-cart-drops-things | ch.36 | own
 image | the-friend-on-the-edge-while-you-drown | ch.26 | own

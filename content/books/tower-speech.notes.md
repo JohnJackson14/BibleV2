@@ -31,11 +31,15 @@ Source: `mormon-lds`, Mosiah 1-29 (slice has no Mosiah 14). Margin lines (Words 
 - Ch.3 (23 -> 22 verses): "the stuff was never yours" folded into the window verse; the covet line (3:20) untangled; 3:19 and 3:21 tightened.
 - Ch.11 (22 -> 21): giving verses merged, dropping the body-and-spirit line that repeated 3:21; "He knew who needed it most" cut (v14 says it).
 - Clarity: unclear "They" fixed in 13:5 and 15:1; 15:7 reshaped (the men are "those men", not "husbands"); 17:14 no longer says "snatched" twice.
-- Tics trimmed: one of three "that is the whole X" (18:10), a doubled "no shortcut" (4:7), two of three "very" in 17:19-20.
-- Hard limits re-read chapter by chapter: nothing new found; Pass 2 handling stands.
+- Tics trimmed: one of three "that is the whole X" (18:10), a doubled "no shortcut" (4:7), two of three "very" in 17:19-20. Hard limits re-read: Pass 2 handling stands.
 - Counts: 262 -> 260 verses (34% of 773), ~6,340 -> ~6,260 words.
+
+## Tone pass
+- Jokes and comic asides cut or said straight (~65 verses): ziff, pot, couch, tiptoeing cow, disguise, "excuse", "dinner", etc.
+- Forty (5:2) and triple "back" (14:7) now echoes (flood, Sinai, desert; fish, tomb). Titles ch.6, ch.7 made straight.
+- "God" everywhere (was "the Lord", "the One who..."); teachings and hard-limit fixes unchanged.
 
 ## Ledger
 image | the-two-towers | ch.1, 7, 12: one climbed to be heard, one to look down | own
-joke | the-back-rows-got-it-in-writing | ch.1: the reader is the back row | own
-joke | back-pass-back-wall-back-side | ch.14: the exit announced three times | own
+image | the-back-rows-got-it-in-writing | ch.1: the reader is the back row it was written for | own
+echo | back-pass-back-wall-back-side | ch.14: the exit named three times; three days in fish and tomb | own

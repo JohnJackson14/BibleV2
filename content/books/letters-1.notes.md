@@ -1,4 +1,4 @@
-# The Book of Other People's Mail (final)
+# Letters Not Addressed to You (final)
 
 Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters-1.txt`.
 34 chapters, 389 verses, about 32% of the slice by words. Movements: Romans 1-13, 1 Corinthians 14-24,
@@ -21,25 +21,23 @@ Base: Romans, 1-2 Corinthians, Galatians (`web`), from `build/slices/b26-letters
 
 ## Pass 2
 - Hard limits re-checked verse by verse: ROM 1:26-27 and 1CO 14:34-35 absent; no "slaves obey"; 11:29 kept.
-- Israel: added "their own olive tree" (11:24) and "all Israel will be saved" (11:26); "some of them dropped the
-  ball" (3:3) generalised; 1:9 "comes back with teeth" removed; GAL 6:16 now "the Israel of God, still his";
-  GAL 3 tutor gets an aside that Paul is writing to Greeks, not telling Jews to drop the law.
-- Atonement/wrath kept soft but present: ROM 3:25 mercy seat ("the wound is not yours"), 5:9 wrath as God's NO
-  to what destroys, 2CO 5:21 and GAL 3:13 added: mercy that costs the giver.
-- Added back: 1CO 7:15 (called to peace), 10:4 rock that followed, 10:24-26, 14:20, 14:24-25, 15:31-32;
-  2CO 7:10 two sorrows, 10:12; ROM 15:27; GAL 5:6.
-- Letters II collisions fixed: grace-first greeting (now grace + shalom), "own handwriting" verdict, "put on like a
-  coat". "That is the whole ethics" reworded (retired catchphrase). Weak 1CO 14 closer rewritten.
+- Israel: "their own olive tree" (11:24), "all Israel will be saved" (11:26), GAL 6:16 "the Israel of God, still
+  his"; GAL 3 tutor aside: Paul writes to Greeks, not telling Jews to drop the law.
+- Atonement kept soft but present (ROM 3:25, 5:9, 2CO 5:21, GAL 3:13). Added back 1CO 7:15, 10:4, 10:24-26,
+  14:20, 14:24-25, 15:31-32; 2CO 7:10, 10:12; ROM 15:27; GAL 5:6. Letters II collisions fixed.
 
 ## Pass 3
-- 20 lines tightened, none added or removed. Body image now lives in ch.20 only (ch.10 keeps "members of one
-  another", ch.18 keeps the one loaf); seed punchline saved for ch.34 (ch.29 just says "Seeds again").
-- Ledger collisions removed: "you are nodding" (Ten Voices) in ch.2, "says it twice" (Comfort) in ch.10.
-- Facts fixed: Israel's gifts count to seven (ch.9); "three lines later" (ch.34); Jerusalem's one condition (ch.31).
-- "An idol is nothing" is now the Corinthians' own claim (ch.18). "Death, where is your sting?" kept: Ten Voices
-  points to it. Hard limits re-checked: clean.
+- 20 lines tightened. Body image lives in ch.20 only; seed image saved for ch.34. Facts fixed (ch.9, 31, 34).
+
+## Tone pass
+- Retitled from "The Book of Other People's Mail"; ch.3, 12, 17, 20, 22 retitled. 133 of 389 verses reworded, none cut.
+- Removed every gag, aside and comic image (pancakes, sausages, cake, giraffe, umbrella, "felt so seen", etc.); same
+  teaching said straight. Hard-limit fixes and safety asides kept.
+- God: "the earth is the Lord's" and "Spirit of the Lord" now "God"; "Lord" kept only where it names Jesus.
+- ch.32 Quran 49:13 now quoted verbatim from Pickthall (quran.json). ch.31 Arabia: Sinai as place only
+  (GAL 4:25, no allegory), Moses and Elijah echo.
 
 ## Ledger
-joke | paul-loses-count-of-baptisms | ch.14 | own
-image | the-foot-hands-in-its-notice | ch.20 | own
+joke | paul-loses-count-of-baptisms | ch.14 | retired
+image | the-foot-that-tries-to-leave | ch.20 | own
 image | somebody-elses-mail | title, ch.1, 34 | own

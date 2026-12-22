@@ -20,26 +20,26 @@ Psalms 74–76, 78, 79, 81, 83, 86, 89, 97, 98 (but 98:8), 99, 101, 105, 106, 10
 - Ps 115 (ch. 22): the idols are the reader's own (salary, self-image, screen), never another faith.
 - Ch. 8 (Ps 88) keeps its dark ending, then a bracket: tell a person or ring a crisis line.
 - Ch. 10 (Ps 91): the devil quotes it (Matt 4:6, Luke 4:10); not a permission slip, take the medicine.
-- Ch. 17 adds that healing includes doctors. "Selah" gag used once (ch. 46), as allowed by book 13.
+- Ch. 17 adds that healing includes doctors. Selah-as-breathe echoed once (ch. 46), shared with book 13.
 
 ## Pass 2
-- Ch. 1 now receives Songs I's handover (prayers of David ended, lid on, singing anyway).
-- Length 29% -> 37% of slice words: new ch. 3 (Ps 80), 7 (87), 12 (93), 13 (94), 22 (115), 26 + 29
-  (Ascents: 15 songs, 15 steps), 40 (143+138); lines added to 84, 91, 98, 107, 119.
-- Facts checked: Ps 136 = 26 verses, YHWH = 10+5+6+5 = 26; Hallelujah first at 104:35; 117 shortest
-  chapter; 119 = 22 x 8 = 176; Mishnah Middot 2:5 fifteen steps; 77:7–9 six questions.
-- Collisions with Songs I removed: "job description" (ch. 4, 42), "password" (ch. 2).
+- Ch. 1 receives Songs I's handover. Length 29% -> 37%: new ch. 3, 7, 12, 13, 22, 26, 29, 40.
+- Facts checked: Ps 136 = 26 verses, YHWH = 10+5+6+5 = 26; Hallelujah first at 104:35; 117 shortest;
+  119 = 22 x 8 = 176; Mishnah Middot 2:5 fifteen steps; 77:7–9 six questions. Songs I collisions removed.
 
 ## Pass 3
-- 111/112 mirror used: one new verse in ch. 22 after "become like them" (111:3–4 = 112:3–4, same
-  words for God and the one looking at God). No other structure change; ch. 1 handover kept.
-- Rhythm pass on the eight new chapters; repeats cut (second "five verses" gag, third "shelf",
-  stacked superlatives); retired sleepless-narrator echoes dropped (ch. 23, 25).
-- Fixed: ch. 40 placed Ps 138 wrongly and blurred whose hands; ch. 16 sparrow callback; ch. 20 v7,
-  38 v5 unclear; ch. 37 "kill the wicked" softened. Now 8,176 words, 316 verses.
+- 111/112 mirror added in ch. 22 (111:3–4 = 112:3–4). Rhythm pass; repeats cut; ch. 40 Ps 138 placement,
+  ch. 16, 20, 38 clarity fixed; ch. 37 "kill the wicked" softened.
+
+## Tone pass
+- Comic asides cut or said straight (headphones, parking lot, ox, napkin, soup, bathrobe, badger, shower,
+  dentist, laundry, lawsuit, snacks, "you qualify"); retitled ch. 18 Every Creature, 21 Trembling Hills, 24 Rejected Stone.
+- God is "God" throughout: LORD/Lord, Most High, Almighty replaced; ch. 3 chorus now God / God of Armies / God, God of Armies.
+- Ch. 1 pickup of Songs I kept; ch. 46 says "the first songbook" (no title, as book 13 was retitled).
+- Hard-limit fixes kept (chs. 8, 10, 13, 17, 20, 22, 28, 36–38, 45). Book title kept. Now 8,369 words, 316 verses.
 
 ## Ledger
-joke | selah-vote-for-breathe | ch.46 | shared
+echo | selah-vote-for-breathe | ch.46 | shared
 number | twenty-six-mercies | ch.35 | own
 echo | devil-quotes-the-safety-psalm | ch.10 | own
-joke | one-hundred-seventy-six-lines-and-lost | ch.25 | own
+echo | one-hundred-seventy-six-lines-and-lost | ch.25 | own
