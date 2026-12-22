@@ -24,7 +24,7 @@ Narrator from the Unnamed Thing book. Krishna "the Driver", Arjuna "the archer",
 - Four eighteens (ch.1 v6, ch.15 v5). Unnamed echoes: Tao (ch.3-5), Middle Way and Hillel/Matthew 7:12 (ch.8),
   Psalm 139:8 (ch.9 v3), Yggdrasil and Psalm 1:3 (ch.13 v5), the messenger when it gets dark (ch.7).
 ## Tone pass
-- Owner question: sage is "he" here, "she" in Unnamed Thing.
+- Sage is "she" (owner, 2026-12-22), as in every book.
 - Jokes said straight: weekday opener, wallet card, bus, posture, sponge, haircut, phone, cake, parking lot, digestion;
   ch.4 title is now "The Work, Not the Fruit".
 - "God" where the Supreme or the Lord is meant (ch.9 v3, 12 v7, 14 v7, 15 v4); Krishna stays the Driver.
