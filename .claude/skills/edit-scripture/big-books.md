@@ -42,6 +42,6 @@
 - God is "God" everywhere: replace LORD, Yahweh, the Holy One, the Most High, Elohim, Adonai and the like when they name
   God. Keep other people's real names.
 - Any Quran passage: replace it with Pickthall's exact words from `content/books/quran.json` (keep "Allah" there).
-- Notes: add `## Tone pass` (≤6 lines); turn `## Ledger` jokes into images or echoes, or mark them `retired`; keep the
+- Notes: add `## Tone pass` (≤6 lines); turn `## Ledger` jokes into images or echoes, or set the claim (4th field) to `retired`, e.g. `joke | key | ch.3 | retired`; keep the
   format `kind | key | where | claim` and notes ≤45 lines. Touch only your two files; no git; validate with
   `python3 -m json.tool`. Report in ≤3 lines.

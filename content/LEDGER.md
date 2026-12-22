@@ -29,19 +29,23 @@ None.
 | camels-double-children-do-not | own | number | whirlwind | ch.25 |
 | chain-of-hands-and-the-lamp | own | image | the-relay | ch.1, 13 |
 | checking-coats-for-wing-lumps | own | joke | other-hands | ch.10, 29 |
+| clay-denies-the-hands-then-names-the-hand | own | image | comfort | ch.7, 19 |
 | close-the-book-go-outside | retired | image | the-unnamed-thing | ch.68 coda; also Charioteer, First Fire |
 | counts-to-three-then-quits | own | joke | the-twin-spirits | ch.16 |
+| covering-laban | own | image | iron-rod | ch.4, rolled on his side and covered against the cold |
 | crowns-picked-up-to-throw-again | own | image | last-pictures | ch.10 |
 | cup-with-no-corners | own | image | the-one-thread | ch.9, 12 |
+| david-fourteen | own | echo | carpenter-1 | ch.5 |
 | death-keeps-a-guest-waiting | own | joke | the-closest-thing | ch.12-13 |
 | devil-quotes-the-safety-psalm | own | echo | songs-2 | ch.10 |
 | dig-the-well-again-call-it-room | own | image | tent-people | ch.15, 24 |
 | do-your-hammering-at-the-quarry | own | image | crown | ch.24 |
 | dogs-singing-hymns | own | image | the-closest-thing | ch.2 |
 | doors-that-open-by-themselves | own | image | open-doors | title, ch.4, 10, 11, 13, 20 |
+| doubled-words-comfort-peace-seven-sabbaths | own | echo | comfort | ch.1, 14, 21 |
 | dreams-come-in-twos | own | number | dreamer | ch.8 |
 | eleven-days-forty-years | own | number | wilderness | title, ch.1 |
-| everything-is-slippery | own | joke | banner-wall | ch.16: the other foundation is soap |
+| everything-is-slippery | own | image | banner-wall | ch.16: riches that slide from the hand, the foundation that will not stay |
 | fact-checking-with-a-stove | own | joke | weeping-2 | ch.8 |
 | feet-stick-out-of-the-blanket | own | image | burning-coal | ch.13, every substitute for God |
 | finger-and-moon | shared | image | the-wide-awake | ch.17; also Twin Spirits ch.14 |
@@ -57,7 +61,7 @@ None.
 | genesis-waters | own | echo | the-first-fire | ch.6 |
 | getting-off-the-wheel | own | image | the-ones-who-walked-out | ch.15 |
 | god-brings-up-the-ostrich | own | joke | whirlwind | ch.17, 22 |
-| god-is-buttoning-the-buttons | own | joke | far-country | ch.15, the book with no name of God |
+| god-is-buttoning-the-buttons | retired | joke | far-country | ch.15, the book with no name of God |
 | gods-cart-drops-things | own | image | songs-1 | ch.36 |
 | grasshoppers-in-your-own-eyes | own | image | wilderness | ch.6 |
 | hagar-names-god-first | own | image | tent-people | ch.4, 9, 12 |
@@ -65,8 +69,8 @@ None.
 | he-is-getting-the-horses-ready | own | joke | missions | ch.3, 7: what finishes Lamoni off |
 | head-in-the-palm-of-the-hand | own | image | the-one-name | ch.27 |
 | heard-far-off | own | echo | far-country | ch.2, 11: weeping and shouting, then joy |
-| heaven-does-the-sheepskin-twice | own | joke | in-between | ch.10 |
 | hevel-is-abels-name | own | echo | three-moods | ch.15, the first to die was called Breath |
+| hidden-in-every-fold | own | image | far-country | ch.15: God unnamed in Esther, present in timing and the sleepless night |
 | hillel-on-one-foot | own | echo | the-charioteer | ch.8 |
 | hole-in-the-wheel | own | image | the-unnamed-thing | ch.11 |
 | holy-soup-pot | own | image | ten-voices | Zechariah, the dented saucepan answers Haggai's soup |
@@ -76,7 +80,7 @@ None.
 | it-does-not-deliver | own | catchphrase | the-relay | ch.8 |
 | it-found-you-asleep-and-will-be-back | own | image | the-seven-rooms | ch.7 |
 | it-rains-where-nobody-lives | own | image | whirlwind | ch.21 |
-| joseph-asked-to-be-luggage | own | joke | dreamer | ch.15 |
+| joseph-asked-to-be-luggage | own | image | dreamer | ch.15 |
 | known-by-the-way-he-breaks-bread | own | image | carpenter-2 | ch.27 |
 | langar-unseen-kitchen | own | image | the-one-name | ch.10, 19 |
 | laughter-on-the-birth-certificate | own | joke | tent-people | title, ch.5, 6 |
@@ -87,7 +91,7 @@ None.
 | midwives-scheduling-excuse | own | joke | way-out | ch.1 |
 | mortar-pestle-husband | own | image | the-ones-who-walked-out | ch.1 |
 | mustard-seed-house-to-house | retired | image | the-ones-who-walked-out | ch.5; also Closest Thing, Wide-Awake |
-| my-father-dwelt-in-a-tent | own | joke | iron-rod | refrain, ch.2, 8, 11, 16 |
+| my-father-dwelt-in-a-tent | own | image | iron-rod | refrain, ch.2, 8, 11, 16 |
 | never-a-coincidence | retired | catchphrase | the-unnamed-thing | ch.2; also First Fire, Wide-Awake |
 | night-four | own | joke | the-one-thread | ch.2 |
 | no-hindu-no-muslim-both-houses-stand | own | catchphrase | the-one-name | ch.10 |
@@ -104,24 +108,25 @@ None.
 | parking-dispute-committees | own | joke | the-seven-rooms | ch.5 |
 | paul-loses-count-of-baptisms | own | joke | letters-1 | ch.14 |
 | paul-says-finally | own | joke | letters-2 | ch.10, 11 |
-| pray-for-zebedee | own | joke | carpenter-1 | ch.12 |
+| pray-for-zebedee | retired | joke | carpenter-1 | ch.12 |
 | pull-the-thread | shared | image | the-unnamed-thing | ch.14 |
 | rain-does-not-check-your-name | own | catchphrase | the-unnamed-thing | ch.5 |
+| ravens-manna-quail | own | echo | fire-prophets | ch.4: bread at dawn, meat at dusk, the wilderness again |
 | rebbe-nachman-narrow-bridge | own | image | the-twin-spirits | ch.13 |
 | rhoda-leaves-him-on-the-step | own | joke | open-doors | ch.10, 20 |
 | rizpah-keeps-the-birds-off | own | image | crown | ch.16 |
-| said-twice-because-the-first-bounces-off | own | joke | comfort | ch.1, 14, 21 and title |
+| same-log-ash-in-stove-and-on-altar | own | image | comfort | ch.6 |
 | sandwich-inside-the-vapor | own | image | three-moods | ch.22, the Preacher hands you lunch inside the vapor |
 | selah-vote-for-breathe | shared | joke | songs-1 | ch.23 |
 | selah-vote-for-breathe | shared | joke | songs-2 | ch.46 |
 | seven-rooms-one-breath | own | number | the-seven-rooms | whole book |
-| seven-thunders-we-do-not-get | own | joke | last-pictures | ch.15 |
+| seven-thunders-sealed | own | image | last-pictures | ch.15 |
 | seventeen-shekels-is-not-free | own | number | weeping-2 | ch.4 |
 | seventh-day-has-no-evening | own | echo | first-week | title, ch.2, 13 |
 | six-lamps-plus-one | own | number | the-twin-spirits | ch.9 |
 | sleepless-narrator | retired | joke | the-unnamed-thing | every book |
 | slow-mouth-fast-hands | shared | catchphrase | the-one-thread | ch.3; quoted in Relay ch.4 |
-| so-he-said-construction | own | joke | carpenter-2 | ch.2 |
+| so-he-said-construction | retired | joke | carpenter-2 | ch.2 |
 | somebody-elses-mail | own | image | letters-1 | title, ch.1, 34 |
 | somebody-listed-the-spoons | own | image | long-fall | ch.25 |
 | spare-it-a-little-longer | own | image | small-plates | ch.16, 17 |
@@ -131,7 +136,7 @@ None.
 | swords-still-bright-in-the-ground | own | image | missions | title, ch.10, 14 |
 | that-is-the-whole-book | retired | catchphrase | the-unnamed-thing | ch.47, 68; used across the set |
 | the-altar-was-your-mouth | own | image | the-twin-spirits | ch.11 |
-| the-angel-used-tongs | own | joke | burning-coal | ch.4, title, ending |
+| the-angel-used-tongs | own | image | burning-coal | ch.4, ending |
 | the-back-rows-got-it-in-writing | own | joke | tower-speech | ch.1: the reader is the back row |
 | the-blank-nameplate | own | image | open-doors | ch.14, unknown god |
 | the-box-with-a-hole-in-the-lid | own | image | long-fall | ch.9, 19: reform is a box nobody's hand comes out of |
@@ -142,17 +147,18 @@ None.
 | the-cow-files-a-complaint | own | image | the-twin-spirits | ch.2 |
 | the-driver-and-the-archer | own | name | the-charioteer | whole book |
 | the-father-who-runs | own | image | carpenter-2 | ch.7 |
+| the-fleece-answered-twice | own | image | in-between | ch.10 |
 | the-flood-starts-in-the-oven | own | image | first-week | ch.10 |
 | the-foot-hands-in-its-notice | own | image | letters-1 | ch.20 |
 | the-friend-on-the-edge-while-you-drown | own | image | songs-1 | ch.26 |
 | the-fruit-is-not-your-department | own | catchphrase | the-charioteer | ch.4 |
 | the-gardener-says-your-name | own | image | word | ch.16, 21 |
 | the-gate-with-no-doorman | own | image | small-plates | ch.7 |
-| the-god-is-brother-to-your-toast | own | joke | comfort | ch.6, the other half of the log |
+| the-god-is-brother-to-your-toast | retired | joke | comfort | ch.6 |
 | the-guest-room | own | image | letters-2 | ch.24, 25 |
 | the-hand-saved-for-the-fever | own | image | waters-of-alma | ch.11, 13: not stretched out to strike, stretched out to heal |
 | the-handrail-you-cannot-see | own | image | iron-rod | title, ch.8 |
-| the-jars-ran-out-not-the-oil | own | joke | fire-prophets | ch.19 |
+| the-jars-ran-out-not-the-oil | own | image | fire-prophets | ch.19 |
 | the-letter-spread-on-the-floor | own | image | burning-coal | ch.18, spread the mail before God |
 | the-light-is-not-tinted-the-glass-is | own | image | the-seven-rooms | ch.5 |
 | the-missing-page | own | joke | the-first-fire | ch.13, gambler's hymn |
@@ -175,25 +181,26 @@ None.
 | the-wide-awake-one | own | name | the-wide-awake | whole book |
 | there-was-never-any-distance | own | image | the-closest-thing | ch.18 ending |
 | they-lost-gods-book-indoors | own | joke | long-fall | ch.19 |
+| three-days-searching | own | echo | carpenter-1 | ch.10 |
 | three-twenty-fours | own | number | last-record | ch.4, 8: Mormon's age, survivors, plates |
 | time-is-not-hiring | own | catchphrase | the-charioteer | ch.11 |
-| told-lion-saw-lamb | own | joke | last-pictures | title, ch.11 |
+| told-lion-saw-lamb | own | image | last-pictures | ch.11 |
 | tomatoes-in-babylon | own | image | weeping-1 | ch.21, title |
 | trees-walking-half-healed | own | image | carpenter-1 | ch.28 ending |
-| tucking-in-laban | own | image | iron-rod | ch.4, rolled on his side and covered |
 | twenty-six-mercies | own | number | songs-2 | ch.35 |
 | two-birds-one-tree | own | image | the-closest-thing | ch.16 |
 | two-charcoal-fires | own | image | word | ch.19, 23 |
 | two-scrolls-one-empty-chair | own | image | the-one-thread | ch.11 |
 | unflipped-pancake | own | joke | ten-voices | Hosea, check your other side |
 | valley-and-low-water | own | image | the-unnamed-thing | ch.8 and "Water Again" |
+| walls-around-the-light | own | image | carpenter-2 | ch.2 |
 | wash-your-feet | own | catchphrase | the-ones-who-walked-out | ch.4 |
 | what-are-you-doing-here | own | catchphrase | fire-prophets | ch.12, 26: asked before the show and after it |
 | what-god-shall-we-adore | own | catchphrase | the-first-fire | ch.6 |
 | wheel-behind-the-ox | shared | image | the-wide-awake | ch.1; echoed in Twin Spirits ch.4 |
 | wheels-wheels-again | own | joke | the-first-fire | ch.8, 14 |
 | where-she-went-we-know-not | own | image | banner-wall | ch.6: the ship with no theory, leave a lamp on inside the sentence |
-| who-is-building-whom-a-house | own | joke | crown | ch.5, 13, 27, title |
+| who-is-building-whom-a-house | own | echo | crown | ch.5, 13, 27, title |
 | whoever-stays-by-the-baggage | own | image | shepherd | ch.6, 11, 19 |
 | wisdom-was-playing | own | echo | three-moods | ch.4, Lady Wisdom at play before the mountains |
 | write-it-on-your-hand | own | image | the-charioteer | ch.2 |

@@ -39,7 +39,7 @@ Source: `web` Isaiah 40-66 (slice b17). Order follows the source; 21 chapters. P
 
 ## Ledger
 echo | doubled-words-comfort-peace-seven-sabbaths | ch.1, 14, 21 | own
-retired | the-god-is-brother-to-your-toast | ch.6 | was a joke
+joke | the-god-is-brother-to-your-toast | ch.6 | retired
 image | same-log-ash-in-stove-and-on-altar | ch.6 | own
 image | clay-denies-the-hands-then-names-the-hand | ch.7, 19 | own
 image | ashes-rearranged-into-a-garland | ch.17, pe'er and efer | own
